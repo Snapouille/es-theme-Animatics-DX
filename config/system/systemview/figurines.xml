@@ -36,7 +36,8 @@
 		<text>${system.theme}</text>
 		<origin>0.5 0.5</origin>									
 		<size>0.3 0.1</size>									
-		<pos>0.18 0.155</pos>									
+		<pos>0.18 0.155</pos>
+		<pos ifSubset="system-description:Hide">0.18 0.1364815</pos>									
 		<color>ff0033</color>
 		<alignment>center</alignment>
 		<fontPath>${themePath}/art/fonts/charge-vector.otf</fontPath>
@@ -157,7 +158,8 @@
 		<path ifSubset="artworkregion:us">./../../../art/logos/us/${system.theme}.png</path>
 		<path ifSubset="artworkregion:jp">./../../../art/logos/jp/${system.theme}.png</path>
 		<origin>0.5 0.5</origin>									
-		<pos>0.1799479 0.1564815</pos>									
+		<pos>0.1799479 0.1564815</pos>
+		<pos ifSubset="system-description:Hide">0.1799479 0.1379630</pos>									
 		<maxSize>0.3057292 0.1240741</maxSize>									
 		<linearSmooth>true</linearSmooth>
 		<zIndex>21</zIndex>
@@ -676,6 +678,8 @@
 		<maxSize>0.25 0.23</maxSize>	
 		<maxSize ifHelpPrompts="false">0.25 0.25</maxSize>	
 		<pos>0.03 0.2785</pos>
+		<pos ifSubset="system-description:Hide">0.03 0.2988704</pos>
+		<pos ifSubset="system-description:Hide,InfoCustomView:nothing">0.03 0.2599815</pos>
     </video>
 		
 	

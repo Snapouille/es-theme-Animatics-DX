@@ -1598,15 +1598,87 @@ originally based on: "carbon"
 
 
 <!-- disposition si l'utilisateur n'affiche pas les descriptions -->
+
+<!-- Finitions graphiques avec description système -->
+<view name="system" ifSubset="SystemView:figurines,system-description:Show">
+	<image name="show_logo_corner_tl_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.0106354 0.0657407</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+	<image name="show_logo_corner_tl_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.0106354 0.0657407</pos>
+		<size>0.0031250 0.0388889</size>
+	</image>
+	<image name="show_logo_corner_br_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.3184479 0.2398148</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+	<image name="show_logo_corner_br_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.3481354 0.2064815</pos>
+		<size>0.0031250 0.0388889</size>
+	</image>
+	<image name="show_desc_corner_tl_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.3568229 0.0407407</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+	<image name="show_desc_corner_tl_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.3568229 0.0407407</pos>
+		<size>0.0031250 0.0388889</size>
+	</image>
+	<image name="show_desc_corner_br_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.9594271 0.3500000</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+	<image name="show_desc_corner_br_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<pos>0.9891146 0.3166667</pos>
+		<size>0.0031250 0.0388889</size>
+	</image>
+	
+</view>
+
 <view name="system" ifSubset="SystemView:figurines,system-description:Hide">
 
 <!-- Fond du bandeau des statistiques -->
 <image name="stats_banner_bg" ifSubset="InfoCustomView:total|detailed" extra="true">
 	<path>./../../art/divers/white.png</path>
 	<origin>0 0</origin>
-	<pos>0.013 0.0205556</pos>
-	<size>0.498 0.0351852</size>
-	<size ifSubset="InfoCustomView:total">0.3354167 0.0351852</size>
+	<pos>0.0129792 0.2333334</pos>
+	<size>0.7113541 0.0351852</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0351852</size>
+	<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0351852</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0351852</size>
 	<color>000000</color>
 	<opacity>0.85</opacity>
 	<zIndex>18</zIndex>
@@ -1616,7 +1688,7 @@ originally based on: "carbon"
 <image name="stats_banner_accent" ifSubset="InfoCustomView:total|detailed" extra="true">
 	<path>./../../art/divers/white.png</path>
 	<origin>0 0</origin>
-	<pos>0.013 0.0205556</pos>
+	<pos>0.0129792 0.2333334</pos>
 	<size>0.003125 0.0351852</size>
 	<color>${baseColor}</color>
 	<zIndex>19</zIndex>
@@ -1631,26 +1703,34 @@ originally based on: "carbon"
 </image>
 
 <image name="stats_banner_top" ifSubset="InfoCustomView:total|detailed" extra="true">
-	<pos>0.013 0.0205556</pos>
-	<size>0.498 0.0018519</size>
-	<size ifSubset="InfoCustomView:total">0.3354167 0.0018519</size>
+	<pos>0.0129792 0.2333334</pos>
+	<size>0.7113541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0018519</size>
+	<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0018519</size>
 </image>
 
 <image name="stats_banner_bottom" ifSubset="InfoCustomView:total|detailed" extra="true">
-	<pos>0.013 0.0538889</pos>
-	<size>0.498 0.0018519</size>
-	<size ifSubset="InfoCustomView:total">0.3354167 0.0018519</size>
+	<pos>0.0129792 0.2666667</pos>
+	<size>0.7113541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0018519</size>
+	<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0018519</size>
 </image>
 
 <image name="stats_banner_right" ifSubset="InfoCustomView:total|detailed" extra="true">
-	<pos>0.5099583 0.0205556</pos>
-	<pos ifSubset="InfoCustomView:total">0.347375 0.0205556</pos>
+	<pos>0.7232916 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5612916 0.2333334</pos>
+	<pos ifSubset="user-logo:none,user-username:none">0.5112916 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3481354 0.2333334</pos>
 	<size>0.0010417 0.0351852</size>
 </image>
 
 <image name="stats_banner_corner" ifSubset="InfoCustomView:total|detailed" extra="true">
-	<pos>0.489 0.0205556</pos>
-	<pos ifSubset="InfoCustomView:total">0.3264167 0.0205556</pos>
+	<pos>0.7023333 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5403333 0.2333334</pos>
+	<pos ifSubset="user-logo:none,user-username:none">0.4903333 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3271771 0.2333334</pos>
 	<size>0.022 0.0046296</size>
 </image>
 
@@ -1664,23 +1744,23 @@ originally based on: "carbon"
 
 <!-- Angle supérieur gauche -->
 <image name="logo_corner_tl_h" extra="true">
-	<pos>0.0121979 0.0699074</pos>
+	<pos>0.0121979 0.0513889</pos>
 	<size>0.0322917 0.0055556</size>
 </image>
 
 <image name="logo_corner_tl_v" extra="true">
-	<pos>0.0121979 0.0699074</pos>
+	<pos>0.0121979 0.0513889</pos>
 	<size>0.003125 0.0388889</size>
 </image>
 
 <!-- Angle inférieur droit -->
 <image name="logo_corner_br_h" extra="true">
-	<pos>0.3168854 0.2356481</pos>
+	<pos>0.3168854 0.2171296</pos>
 	<size>0.0322917 0.0055556</size>
 </image>
 
 <image name="logo_corner_br_v" extra="true">
-	<pos>0.3460521 0.2023148</pos>
+	<pos>0.3460521 0.1837963</pos>
 	<size>0.003125 0.0388889</size>
 </image>
 
@@ -1698,16 +1778,17 @@ originally based on: "carbon"
 	
 	<text name="systemInfoEx, systemInfoEx2, systemInfoEx3, systemInfoExNull, systemInfo" extra="static">
 		<fontSize>0.023</fontSize>
-		<size>0.45 0.28</size>
-		<pos>0.025 -0.102</pos>
-		<alignment>left</alignment>
+		<size>0.7113541 0.28</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.28</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4993541 0.28</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.28</size>
+		<pos>0.0129792 0.1107778</pos>
+		<alignment>center</alignment>
 	</text>
 
-	<!-- Centrage du nombre total de jeux -->
+	<!-- Ajustement vertical du nombre total de jeux -->
 	<text name="systemInfo" ifSubset="InfoCustomView:total" extra="static">
-		<size>0.3354167 0.28</size>
-		<pos>0.013 -0.103</pos>
-		<alignment>center</alignment>
+		<pos>0.0129792 0.1097778</pos>
 	</text>
 	
 	<!-- Ligne décorative sous les encadrements -->
@@ -1720,7 +1801,7 @@ originally based on: "carbon"
 
 	<!-- Ligne horizontale principale -->
 	<image name="header_bottom_line" extra="true">
-		<pos>0.0129792 0.2612593</pos>
+		<pos>0.0129792 0.2816297</pos>
 		<size>0.7113541 0.0018519</size>
 
 		<!-- Sans console ni contrôleur -->
@@ -1731,29 +1812,40 @@ originally based on: "carbon"
 
 		<!-- Logo système uniquement -->
 		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0018519</size>
-	</image>
+		<pos ifSubset="InfoCustomView:nothing">0.0129792 0.2427408</pos>
+</image>
 
 <!-- Renfort gauche -->
 <image name="header_bottom_left" extra="true">
-	<pos>0.0129792 0.2612593</pos>
+	<pos>0.0129792 0.2816297</pos>
 	<size>0.055 0.0055556</size>
+	<pos ifSubset="InfoCustomView:nothing">0.0129792 0.2427408</pos>
 </image>
 
 <!-- Renfort droit -->
 <image name="header_bottom_right" extra="true">
-	<pos>0.6693333 0.2612593</pos>
+	<pos>0.6693333 0.2816297</pos>
 	<size>0.055 0.0055556</size>
 
 	<!-- Sans console ni contrôleur -->
-	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5073333 0.2612593</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5073333 0.2816297</pos>
 
 	<!-- Sans profil utilisateur -->
-	<pos ifSubset="user-logo:none,user-username:none">0.4573333 0.2612593</pos>
+	<pos ifSubset="user-logo:none,user-username:none">0.4573333 0.2816297</pos>
 
 	<!-- Logo système uniquement -->
-	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.2941771 0.2612593</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.2941771 0.2816297</pos>
+	<pos ifSubset="InfoCustomView:nothing">0.6693333 0.2427408</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,InfoCustomView:nothing">0.5073333 0.2427408</pos>
+	<pos ifSubset="user-logo:none,user-username:none,InfoCustomView:nothing">0.4573333 0.2427408</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,InfoCustomView:nothing">0.2941771 0.2427408</pos>
 </image>
 	
+	<image name="up_Logo_line" extra="true"><pos>0.1806875 0.0541667</pos></image>
+	<image name="down_Logo_line" extra="true"><pos>0.1806875 0.2199074</pos></image>
+	<image name="left_Logo_line" extra="true"><pos>0.0137604 0.1370371</pos></image>
+	<image name="right_Logo_line" extra="true"><pos>0.3476146 0.1370371</pos></image>
+	<image name="fill_Logo" extra="true"><pos>0.1806875 0.1370371</pos></image>
 </view>
 
 
@@ -1832,27 +1924,27 @@ originally based on: "carbon"
 
 	<image name="up_Console_line" extra="true">
 		<size>0.15 0.0027778</size>
-		<pos>0.435 0.0726852</pos>
+		<pos>0.435 0.0541667</pos>
 	</image>
 
 	<image name="down_Console_line" extra="true">
 		<size>0.15 0.0027778</size>
-		<pos>0.435 0.2384259</pos>
+		<pos>0.435 0.2199074</pos>
 	</image>
 
 	<image name="left_Console_line" extra="true">
 		<size>0.0015625 0.1685185</size>
-		<pos>0.35921875 0.1555556</pos>
+		<pos>0.35921875 0.1370371</pos>
 	</image>
 
 	<image name="right_Console_line" extra="true">
 		<size>0.0015625 0.1685185</size>
-		<pos>0.51078125 0.1555556</pos>
+		<pos>0.51078125 0.1370371</pos>
 	</image>
 
 	<image name="fill_Console" extra="true">
 		<size>0.15 0.162963</size>
-		<pos>0.435 0.1555556</pos>
+		<pos>0.435 0.1370371</pos>
 		<color>000000</color>
 		<opacity>0.85</opacity>
 	</image>
@@ -1868,23 +1960,23 @@ originally based on: "carbon"
 
 	<!-- Angle supérieur gauche -->
 	<image name="console_corner_tl_h" extra="true">
-		<pos>0.35765625 0.0699074</pos>
+		<pos>0.35765625 0.0513889</pos>
 		<size>0.0322917 0.0055556</size>
 	</image>
 
 	<image name="console_corner_tl_v" extra="true">
-		<pos>0.35765625 0.0699074</pos>
+		<pos>0.35765625 0.0513889</pos>
 		<size>0.003125 0.0388889</size>
 	</image>
 
 	<!-- Angle inférieur droit -->
 	<image name="console_corner_br_h" extra="true">
-		<pos>0.4800521 0.2356481</pos>
+		<pos>0.4800521 0.2171296</pos>
 		<size>0.0322917 0.0055556</size>
 	</image>
 
 	<image name="console_corner_br_v" extra="true">
-		<pos>0.50921875 0.2023148</pos>
+		<pos>0.50921875 0.1837963</pos>
 		<size>0.003125 0.0388889</size>
 	</image>	
 
@@ -1928,12 +2020,12 @@ originally based on: "carbon"
 <view name="system" ifSubset="SystemView:figurines,system-description:Hide">
 
 	<image name="Consoles" extra="static">
-		<pos>0.435 0.1555556</pos>
+		<pos>0.435 0.1370371</pos>
 		<maxSize>0.13 0.135</maxSize>
 	</image>
 
 	<image name="controllers2" extra="true">
-		<pos>0.435 0.1555556</pos>
+		<pos>0.435 0.1370371</pos>
 		<maxSize>0.13 0.135</maxSize>
 	</image>
 
