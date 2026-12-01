@@ -78,7 +78,8 @@ originally based on: "carbon"
 	<figurine-description-delay>Figurine Description Delay</figurine-description-delay>
 	<delay-1-second>1 second</delay-1-second>
 	<delay-3-seconds>3 seconds</delay-3-seconds>
-	<delay-8-seconds>8 seconds</delay-8-seconds>	
+	<delay-8-seconds>8 seconds</delay-8-seconds>
+	<system-consoles>Console images</system-consoles>
 	<system-controllers>Controllers</system-controllers>
 	<show>Show</show>
 	<hide>Hide</hide>
@@ -433,6 +434,11 @@ originally based on: "carbon"
     <include name="smooth wallpaper" displayName="${systembackground.wallpaper}">./config/system/systembackground/smoothwallpaper.xml</include>
 </subset>
 
+<!-- Affichage des consoles -->
+<subset name="system-consoles" ifSubset="SystemView:figurines|grid" displayName="${system-consoles}">
+	<include name="Show" displayName="${show}"/>
+	<include name="Hide" displayName="${hide}"/>
+</subset>
   
 <!-- Affichage des Controlleurs-->
 <subset name="system-controllers" displayName="${system-controllers}">

@@ -574,7 +574,8 @@
 
 
 	<control name="systemInfoEx">
-		<storyboard repeat="forever">
+		<!-- Animation verticale avec description système -->
+		<storyboard ifSubset="system-description:Show" repeat="forever">
 			<animation property="offsetY" from="0" to="-0.018" begin="4000" duration="300" mode="easeIn" />
 			<animation property="opacity" from="1" to="0" begin="4100" duration="250" mode="easeOut" />
 
@@ -583,10 +584,22 @@
 
 			<animation property="opacity" from="1" to="1" begin="12000" duration="1" />
 		</storyboard>
+
+		<!-- Animation horizontale sans description système -->
+		<storyboard ifSubset="system-description:Hide" repeat="forever">
+			<animation property="offsetX" from="0" to="0.01" begin="4000" duration="300" mode="easeIn" />
+			<animation property="opacity" from="1" to="0" begin="4100" duration="250" mode="easeOut" />
+
+			<animation property="offsetX" from="-0.01" to="0" begin="11800" duration="200" mode="easeOut" />
+			<animation property="opacity" from="0" to="1" begin="11800" duration="200" mode="easeIn" />
+
+			<animation property="opacity" from="1" to="1" begin="12000" duration="1" />
+		</storyboard>
 	</control>
 
 	<control name="systemInfoEx2">
-		<storyboard repeat="forever">
+		<!-- Animation verticale avec description système -->
+		<storyboard ifSubset="system-description:Show" repeat="forever">
 			<animation property="offsetY" from="0.018" to="0" begin="4200" duration="400" mode="easeOut" />
 			<animation property="opacity" from="0" to="1" begin="4250" duration="300" mode="easeIn" />
 
@@ -595,10 +608,22 @@
 
 			<animation property="opacity" from="0" to="0" begin="12000" duration="1" />
 		</storyboard>
+
+		<!-- Animation horizontale sans description système -->
+		<storyboard ifSubset="system-description:Hide" repeat="forever">
+			<animation property="offsetX" from="-0.01" to="0" begin="4200" duration="400" mode="easeOut" />
+			<animation property="opacity" from="0" to="1" begin="4250" duration="300" mode="easeIn" />
+
+			<animation property="offsetX" from="0" to="0.01" begin="8000" duration="300" mode="easeIn" />
+			<animation property="opacity" from="1" to="0" begin="8100" duration="250" mode="easeOut" />
+
+			<animation property="opacity" from="0" to="0" begin="12000" duration="1" />
+		</storyboard>
 	</control>
 
 	<control name="systemInfoEx3">
-		<storyboard repeat="forever">
+		<!-- Animation verticale avec description système -->
+		<storyboard ifSubset="system-description:Show" repeat="forever">
 			<animation property="offsetY" from="0.018" to="0" begin="8200" duration="400" mode="easeOut" />
 			<animation property="opacity" from="0" to="1" begin="8250" duration="300" mode="easeIn" />
 
@@ -607,8 +632,18 @@
 
 			<animation property="opacity" from="0" to="0" begin="12000" duration="1" />
 		</storyboard>
-	</control>
 
+		<!-- Animation horizontale sans description système -->
+		<storyboard ifSubset="system-description:Hide" repeat="forever">
+			<animation property="offsetX" from="-0.01" to="0" begin="8200" duration="400" mode="easeOut" />
+			<animation property="opacity" from="0" to="1" begin="8250" duration="300" mode="easeIn" />
+
+			<animation property="offsetX" from="0" to="0.01" begin="11600" duration="300" mode="easeIn" />
+			<animation property="opacity" from="1" to="0" begin="11700" duration="250" mode="easeOut" />
+
+			<animation property="opacity" from="0" to="0" begin="12000" duration="1" />
+		</storyboard>
+	</control>
 
 
 		
@@ -640,7 +675,7 @@
 		
 		<maxSize>0.25 0.23</maxSize>	
 		<maxSize ifHelpPrompts="false">0.25 0.25</maxSize>	
-		<pos>0.03 0.26</pos>
+		<pos>0.03 0.2785</pos>
     </video>
 		
 	

@@ -1330,7 +1330,7 @@ originally based on: "carbon"
 	<image name="Consoles" extra="static">
       <tile>false</tile>
 	  <pos>0.55625 0.199537</pos>									
-	  <maxSize>0.178125 0.2527778</maxSize>									
+	  <maxSize>0.178125 0.26125937778</maxSize>									
       <origin>0.5 0.5</origin>
       <zIndex>13</zIndex>
 	  <scale>1</scale>
@@ -1366,11 +1366,15 @@ originally based on: "carbon"
 		<!-- <autoLayout>0 5</autoLayout> -->
 	</imagegrid>
 	
+	<image name="Consoles, controllers2" extra="true">
+		<visible>false</visible>
+	</image>
 	
-	<text name="systemInfoEx, systemInfoEx2,systemInfoExNull" extra="static">
+	
+	<text name="systemInfoEx, systemInfoEx2, systemInfoEx3, systemInfoExNull" extra="static">
 		<fontSize>0.023</fontSize>
 		<size>0.45 0.28</size>
-		<pos>0.5 -0.095</pos>
+		<pos>0.545 -0.119</pos>
 		<alignment>right</alignment>
     </text>
 </view>
@@ -1550,6 +1554,12 @@ originally based on: "carbon"
 		<size>0.407 0.189</size>									
 		<pos>0.5705 0.188</pos>	
 		<pos ifSubset="InfoCustomView:nothing">0.5705 0.205</pos>	
+		
+		<!-- Description élargie si aucun visuel console ou contrôleur -->
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.60 0.189</size>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.667 0.188</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,InfoCustomView:nothing">0.667 0.205</pos>
+
 		<alignment>left</alignment>
 		<color>${frameColor}</color>
 		<autoScroll>vertical</autoScroll>
@@ -1559,7 +1569,7 @@ originally based on: "carbon"
 	<image name="Consoles" extra="static">
       <tile>false</tile>
 	  <pos>0.88625 0.199537</pos>									
-	  <maxSize>0.178125 0.2527778</maxSize>									
+	  <maxSize>0.178125 0.26125937778</maxSize>									
       <origin>0.5 0.5</origin>
 	  <scale>1</scale>
 	  <linearSmooth>true</linearSmooth>
@@ -1590,11 +1600,95 @@ originally based on: "carbon"
 <!-- disposition si l'utilisateur n'affiche pas les descriptions -->
 <view name="system" ifSubset="SystemView:figurines,system-description:Hide">
 
+<!-- Fond du bandeau des statistiques -->
+<image name="stats_banner_bg" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<origin>0 0</origin>
+	<pos>0.013 0.0205556</pos>
+	<size>0.498 0.0351852</size>
+	<size ifSubset="InfoCustomView:total">0.3354167 0.0351852</size>
+	<color>000000</color>
+	<opacity>0.85</opacity>
+	<zIndex>18</zIndex>
+</image>
+
+<!-- Accent graphique du bandeau -->
+<image name="stats_banner_accent" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<origin>0 0</origin>
+	<pos>0.013 0.0205556</pos>
+	<size>0.003125 0.0351852</size>
+	<color>${baseColor}</color>
+	<zIndex>19</zIndex>
+</image>
+
+<!-- Finitions graphiques du bandeau des statistiques -->
+<image name="stats_banner_top, stats_banner_bottom, stats_banner_right, stats_banner_corner" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<origin>0 0</origin>
+	<color>${baseColor}</color>
+	<zIndex>19</zIndex>
+</image>
+
+<image name="stats_banner_top" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.013 0.0205556</pos>
+	<size>0.498 0.0018519</size>
+	<size ifSubset="InfoCustomView:total">0.3354167 0.0018519</size>
+</image>
+
+<image name="stats_banner_bottom" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.013 0.0538889</pos>
+	<size>0.498 0.0018519</size>
+	<size ifSubset="InfoCustomView:total">0.3354167 0.0018519</size>
+</image>
+
+<image name="stats_banner_right" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.5099583 0.0205556</pos>
+	<pos ifSubset="InfoCustomView:total">0.347375 0.0205556</pos>
+	<size>0.0010417 0.0351852</size>
+</image>
+
+<image name="stats_banner_corner" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.489 0.0205556</pos>
+	<pos ifSubset="InfoCustomView:total">0.3264167 0.0205556</pos>
+	<size>0.022 0.0046296</size>
+</image>
+
+<!-- Renforts graphiques des angles du cadre Logo -->
+<image name="logo_corner_tl_h, logo_corner_tl_v, logo_corner_br_h, logo_corner_br_v" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<color>${baseColor}</color>
+	<origin>0 0</origin>
+	<zIndex>19</zIndex>
+</image>
+
+<!-- Angle supérieur gauche -->
+<image name="logo_corner_tl_h" extra="true">
+	<pos>0.0121979 0.0699074</pos>
+	<size>0.0322917 0.0055556</size>
+</image>
+
+<image name="logo_corner_tl_v" extra="true">
+	<pos>0.0121979 0.0699074</pos>
+	<size>0.003125 0.0388889</size>
+</image>
+
+<!-- Angle inférieur droit -->
+<image name="logo_corner_br_h" extra="true">
+	<pos>0.3168854 0.2356481</pos>
+	<size>0.0322917 0.0055556</size>
+</image>
+
+<image name="logo_corner_br_v" extra="true">
+	<pos>0.3460521 0.2023148</pos>
+	<size>0.003125 0.0388889</size>
+</image>
+
 	<text name="system_description, releaseYyear, manufacturerName">
 		<visible>false</visible>
 	</text>
 	
-	<image name="up_Frame_border, down_Frame_border, left_Frame_border, right_Frame_border, manufacturer-icon, date-icon, stats-icon, Consoles, bg_Frame" extra="true">
+	<image name="up_Frame_border, down_Frame_border, left_Frame_border, right_Frame_border, manufacturer-icon, date-icon, stats-icon, bg_Frame" extra="true">
 		<visible>false</visible>
 	</image>
 	
@@ -1602,20 +1696,71 @@ originally based on: "carbon"
 		<visible>false</visible>
     </screenshader>
 	
-	<text name="systemInfoEx, systemInfoEx2, systemInfoExNull, systemInfo" extra="static">
+	<text name="systemInfoEx, systemInfoEx2, systemInfoEx3, systemInfoExNull, systemInfo" extra="static">
 		<fontSize>0.023</fontSize>
 		<size>0.45 0.28</size>
-		<pos>0.03 -0.095</pos>
+		<pos>0.025 -0.102</pos>
 		<alignment>left</alignment>
-    </text>
+	</text>
+
+	<!-- Centrage du nombre total de jeux -->
+	<text name="systemInfo" ifSubset="InfoCustomView:total" extra="static">
+		<size>0.3354167 0.28</size>
+		<pos>0.013 -0.103</pos>
+		<alignment>center</alignment>
+	</text>
+	
+	<!-- Ligne décorative sous les encadrements -->
+	<image name="header_bottom_line, header_bottom_left, header_bottom_right" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0 0.5</origin>
+		<zIndex>19</zIndex>
+	</image>
+
+	<!-- Ligne horizontale principale -->
+	<image name="header_bottom_line" extra="true">
+		<pos>0.0129792 0.2612593</pos>
+		<size>0.7113541 0.0018519</size>
+
+		<!-- Sans console ni contrôleur -->
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0018519</size>
+
+		<!-- Sans profil utilisateur -->
+		<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0018519</size>
+
+		<!-- Logo système uniquement -->
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0018519</size>
+	</image>
+
+<!-- Renfort gauche -->
+<image name="header_bottom_left" extra="true">
+	<pos>0.0129792 0.2612593</pos>
+	<size>0.055 0.0055556</size>
+</image>
+
+<!-- Renfort droit -->
+<image name="header_bottom_right" extra="true">
+	<pos>0.6693333 0.2612593</pos>
+	<size>0.055 0.0055556</size>
+
+	<!-- Sans console ni contrôleur -->
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5073333 0.2612593</pos>
+
+	<!-- Sans profil utilisateur -->
+	<pos ifSubset="user-logo:none,user-username:none">0.4573333 0.2612593</pos>
+
+	<!-- Logo système uniquement -->
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.2941771 0.2612593</pos>
+</image>
 	
 </view>
 
 
 
 
-<!-- disposition si l'utilisateur affiche les controlleurs -->
-<view name="system" ifSubset="SystemView:figurines,system-controllers:Show">
+<!-- Alternance console et contrôleur -->
+<view name="system" ifSubset="SystemView:figurines,system-consoles:Show,system-controllers:Show">
 
 <image name="Consoles" extra="static">
 	<storyboard repeat="forever">
@@ -1675,6 +1820,124 @@ originally based on: "carbon"
 </view>
 
 
+<!-- Encadrement console et contrôleur sans description -->
+<view name="system" ifSubset="SystemView:figurines,system-description:Hide">
+
+	<image name="up_Console_line, down_Console_line, left_Console_line, right_Console_line, fill_Console" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>18</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+
+	<image name="up_Console_line" extra="true">
+		<size>0.15 0.0027778</size>
+		<pos>0.435 0.0726852</pos>
+	</image>
+
+	<image name="down_Console_line" extra="true">
+		<size>0.15 0.0027778</size>
+		<pos>0.435 0.2384259</pos>
+	</image>
+
+	<image name="left_Console_line" extra="true">
+		<size>0.0015625 0.1685185</size>
+		<pos>0.35921875 0.1555556</pos>
+	</image>
+
+	<image name="right_Console_line" extra="true">
+		<size>0.0015625 0.1685185</size>
+		<pos>0.51078125 0.1555556</pos>
+	</image>
+
+	<image name="fill_Console" extra="true">
+		<size>0.15 0.162963</size>
+		<pos>0.435 0.1555556</pos>
+		<color>000000</color>
+		<opacity>0.85</opacity>
+	</image>
+	
+	<!-- Renforts graphiques des angles du cadre Console -->
+	<image name="console_corner_tl_h, console_corner_tl_v, console_corner_br_h, console_corner_br_v" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0 0</origin>
+		<zIndex>19</zIndex>
+		<visible ifSubset="system-consoles:Hide,system-controllers:Hide">false</visible>
+	</image>
+
+	<!-- Angle supérieur gauche -->
+	<image name="console_corner_tl_h" extra="true">
+		<pos>0.35765625 0.0699074</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+
+	<image name="console_corner_tl_v" extra="true">
+		<pos>0.35765625 0.0699074</pos>
+		<size>0.003125 0.0388889</size>
+	</image>
+
+	<!-- Angle inférieur droit -->
+	<image name="console_corner_br_h" extra="true">
+		<pos>0.4800521 0.2356481</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+
+	<image name="console_corner_br_v" extra="true">
+		<pos>0.50921875 0.2023148</pos>
+		<size>0.003125 0.0388889</size>
+	</image>	
+
+	<!-- Masquage du cadre si aucun visuel -->
+	<image name="up_Console_line, down_Console_line, left_Console_line, right_Console_line, fill_Console" ifSubset="system-consoles:Hide,system-controllers:Hide" extra="true">
+		<visible>false</visible>
+	</image>
+
+</view>
+
+
+<!-- Masquage de la console -->
+<view name="system" ifSubset="SystemView:figurines,system-consoles:Hide">
+	<image name="Consoles" extra="static">
+		<visible>false</visible>
+	</image>
+</view>
+
+<!-- Masquage du contrôleur -->
+<view name="system" ifSubset="SystemView:figurines,system-controllers:Hide">
+	<image name="controllers2" extra="true">
+		<visible>false</visible>
+	</image>
+</view>
+
+<!-- Affichage du contrôleur seul -->
+<view name="system" ifSubset="SystemView:figurines,system-consoles:Hide,system-controllers:Show">
+	<image name="controllers2" extra="true">
+		<visible>true</visible>
+		<pos>0.88625 0.19</pos>
+		<maxSize>0.17 0.23</maxSize>
+		<origin>0.5 0.5</origin>
+		<zIndex>2000</zIndex>
+		<scale>1</scale>
+		<rotation>0</rotation>
+		<opacity>1</opacity>
+	</image>
+</view>
+
+<!-- Repositionnement des visuels sans description -->
+<view name="system" ifSubset="SystemView:figurines,system-description:Hide">
+
+	<image name="Consoles" extra="static">
+		<pos>0.435 0.1555556</pos>
+		<maxSize>0.13 0.135</maxSize>
+	</image>
+
+	<image name="controllers2" extra="true">
+		<pos>0.435 0.1555556</pos>
+		<maxSize>0.13 0.135</maxSize>
+	</image>
+
+</view>
 
 	
 	

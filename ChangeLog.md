@@ -1,3 +1,22 @@
+## V 2.59 - (01 12 2026)
+System View – Figurines :
+- Redesigned the interface when the system description is hidden.
+- Added an independent option to show or hide console images.
+- Improved dynamic display and alternation between consoles and controllers.
+- Expanded the system description area when both consoles and controllers are hidden.
+- Added a dedicated frame for consoles and controllers.
+- Redesigned and repositioned the user profile frame.
+- Added a RetroAchievements banner with a visual indicator of system compatibility (gold or grey).
+- Added graphical corner accents to the frames.
+- Added a decorative line that dynamically adjusts its length to the displayed elements.
+- Redesigned the statistics banner with dynamic width and centered text when only the total game count is displayed.
+- Added horizontal transitions for statistics when the system description is hidden.
+- Adjusted the position of the random video preview.
+- Fixed incorrect positioning of the last played date.
+- Fixed a RetroAchievements avatar display issue.
+
+
+
 ## V 2.58 - (26 11 2026)
 - Added PSX Arcade system
 - Added Playdia system

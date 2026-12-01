@@ -224,23 +224,217 @@ originally based on: "carbon"
 </view> 
 
 
-<view name="system" ifSubset="SystemView:figurines, system-description:Hide">
-  
-  	<image name="encadrement" extra="true">
-		<pos>0.975 0.075</pos>	
+<!-- Profil utilisateur sans description système -->
+<view name="system" ifSubset="SystemView:figurines,system-description:Hide">
+
+	<!-- Encadrement du profil -->
+	<image name="up_User_line, down_User_line, left_User_line, right_User_line, fill_User" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>18</zIndex>
+		<origin>0.5 0.5</origin>
+		<visible ifSubset="user-logo:none,user-username:none">false</visible>
 	</image>
-	
+
+	<image name="up_User_line" extra="true">
+		<size>0.20 0.0027778</size>
+		<pos>0.622 0.0726852</pos>
+	</image>
+
+	<image name="down_User_line" extra="true">
+		<size>0.20 0.0027778</size>
+		<pos>0.622 0.2384259</pos>
+	</image>
+
+	<image name="left_User_line" extra="true">
+		<size>0.0015625 0.1685185</size>
+		<pos>0.52121875 0.1555556</pos>
+	</image>
+
+	<image name="right_User_line" extra="true">
+		<size>0.0015625 0.1685185</size>
+		<pos>0.72278125 0.1555556</pos>
+	</image>
+
+	<image name="fill_User" extra="true">
+		<size>0.20 0.162963</size>
+		<pos>0.622 0.1555556</pos>
+		<color>000000</color>
+		<opacity>0.85</opacity>
+	</image>
+
+	<!-- Encadrement de l'avatar -->
+	<image name="encadrement" extra="true">
+		<size>0.0677083 0.1203704</size>
+		<pos>0.565 0.1555556</pos>
+	</image>
+
+	<!-- Avatar utilisateur -->
 	<image name="fond-encadrement, logo-user" extra="true">
-		<pos>0.975 0.075</pos>									
+		<size>0.0645833 0.1148148</size>
+		<pos>0.565 0.1555556</pos>
 	</image>
 	
+	<webimage name="logo-user" extra="static" if="{global.cheevos} == true" ifSubset="user-logo:cheevos">
+		<path>https://media.retroachievements.org/UserPic/${global.cheevos.username}.png</path>
+	</webimage>
+
+	<!-- Nickname -->
 	<text name="nickname" extra="true">
-		<pos>0.8 0.06</pos>									
-		<alignment>right</alignment>		 
+		<pos>0.607 0.1355556</pos>
+		<size>0.105 0.04</size>
+		<alignment>left</alignment>
+		<fontSize>0.022</fontSize>
 	</text>
-  
-</view> 
-  
+	
+	<!-- Bandeau RetroAchievements -->
+<image name="RA_banner_bg, RA_banner_accent" extra="true">
+	<path>${themePath}/art/divers/white.png</path>
+	<origin>0 0.5</origin>
+	<color>777777</color>
+	<color if="{system.cheevos} == true">FFD700</color>
+	<visible>false</visible>
+	<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
+	<visible ifSubset="user-username:cheevos">true</visible>
+	<zIndex>5000</zIndex>
+</image>
+
+<image name="RA_banner_bg" extra="true">
+	<pos>0.603 0.1143</pos>
+	<size>0.112 0.03</size>
+	<opacity>0.15</opacity>
+</image>
+
+<image name="RA_banner_accent" extra="true">
+	<pos>0.603 0.1143</pos>
+	<size>0.0015625 0.03</size>
+</image>
+
+<text name="RA_banner_title" extra="true">
+	<text>RETROACHIEVEMENTS</text>
+	<pos>0.631 0.1143</pos>
+	<origin>0 0.5</origin>
+	<size>0.081 0.03</size>
+	<fontPath>${themePath}/art/fonts/BarlowCondensed-Regular.ttf</fontPath>
+	<fontSize>0.017</fontSize>
+	<alignment>left</alignment>
+	<color>777777</color>
+	<color if="{system.cheevos} == true">FFD700</color>
+	<zIndex>5001</zIndex>
+	<visible>false</visible>
+	<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
+	<visible ifSubset="user-username:cheevos">true</visible>
+</text>
+	
+	<!-- Coupe RetroAchievements -->
+	<image name="RA_trophy" extra="true">
+		<path>${themePath}/resources/fontoverrides/F091.png</path>
+		<origin>0 0.5</origin>
+		<pos>0.607 0.1143</pos>
+		<maxSize>0.0145833 0.0259259</maxSize>
+		<color>777777</color>
+		<color if="{system.cheevos} == true">FFD700</color>
+		<zIndex>5001</zIndex>
+		<visible>false</visible>
+		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
+		<visible ifSubset="user-username:cheevos">true</visible>
+	</image>
+	
+	<!-- Renforts graphiques des angles du cadre utilisateur -->
+	<image name="user_corner_tl_h, user_corner_tl_v, user_corner_br_h, user_corner_br_v" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0 0</origin>
+		<zIndex>19</zIndex>
+		<visible ifSubset="user-logo:none,user-username:none">false</visible>
+	</image>
+
+	<!-- Angle supérieur gauche -->
+	<image name="user_corner_tl_h" extra="true">
+		<pos>0.51965625 0.0699074</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+
+	<image name="user_corner_tl_v" extra="true">
+		<pos>0.51965625 0.0699074</pos>
+		<size>0.003125 0.0388889</size>
+	</image>
+
+	<!-- Angle inférieur droit -->
+	<image name="user_corner_br_h" extra="true">
+		<pos>0.6920521 0.2356481</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+
+	<image name="user_corner_br_v" extra="true">
+		<pos>0.72121875 0.2023148</pos>
+		<size>0.003125 0.0388889</size>
+	</image>
+	
+</view>  
+
+
+<!-- Repositionnement du profil si aucun visuel console ou contrôleur -->
+<view name="system" ifSubset="SystemView:figurines,system-description:Hide,system-consoles:Hide,system-controllers:Hide">
+
+	<image name="RA_banner_bg, RA_banner_accent" extra="true">
+		<pos>0.441 0.1143</pos>
+	</image>
+
+	<text name="RA_banner_title" extra="true">
+		<pos>0.469 0.1143</pos>
+	</text>
+
+	<image name="up_User_line, down_User_line" extra="true">
+		<pos>0.46 0.0726852</pos>
+	</image>
+
+	<image name="down_User_line" extra="true">
+		<pos>0.46 0.2384259</pos>
+	</image>
+
+	<image name="left_User_line" extra="true">
+		<pos>0.35921875 0.1555556</pos>
+	</image>
+
+	<image name="right_User_line" extra="true">
+		<pos>0.56078125 0.1555556</pos>
+	</image>
+
+	<image name="fill_User" extra="true">
+		<pos>0.46 0.1555556</pos>
+	</image>
+
+	<image name="encadrement, fond-encadrement, logo-user" extra="true">
+		<pos>0.403 0.1555556</pos>
+	</image>
+	
+<webimage name="logo-user" extra="static" if="{global.cheevos} == true" ifSubset="user-logo:cheevos">
+	<path>https://media.retroachievements.org/UserPic/${global.cheevos.username}.png</path>
+</webimage>
+
+	<text name="nickname" extra="true">
+		<pos>0.445 0.1355556</pos>
+	</text>
+	
+	<image name="RA_trophy" extra="true">
+		<pos>0.445 0.1143</pos>
+	</image>	
+	
+	<!-- Repositionnement des renforts graphiques -->
+	<image name="user_corner_tl_h, user_corner_tl_v" extra="true">
+		<pos>0.35765625 0.0699074</pos>
+	</image>
+
+	<image name="user_corner_br_h" extra="true">
+		<pos>0.5300521 0.2356481</pos>
+	</image>
+
+	<image name="user_corner_br_v" extra="true">
+		<pos>0.55921875 0.2023148</pos>
+	</image>
+
+</view>
   
   
 </theme>
