@@ -225,107 +225,10 @@ originally based on: "carbon"
 
 
 <!-- RetroAchievements avec description système -->
-<view name="system" ifSubset="SystemView:figurines,system-description:Show">
-	
-
-
-	
-	<!-- Coupe RetroAchievements -->
-	<image name="show_RA_back" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0.5 0.5</origin>
-		<pos>0.73937499 0.02532408</pos>
-		<pos ifSubset="user-logo:none">0.78000000 0.02532408</pos>
-		<size>0.02916667 0.04472223</size>
-		<color>000000</color>
-		<zIndex>5000</zIndex>
-		<visible>false</visible>
-		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
-		<visible ifSubset="user-username:cheevos">true</visible>
-	</image>
-	<image name="show_RA_bg" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0.5 0.5</origin>
-		<pos>0.73937499 0.02532408</pos>
-		<pos ifSubset="user-logo:none">0.78000000 0.02532408</pos>
-		<size>0.02708333 0.04101853</size>
-		<color>FF3030</color>
-		<color if="{system.cheevos} == true">30E060</color>
-		<opacity>0.25</opacity>
-		<zIndex>5001</zIndex>
-		<visible>false</visible>
-		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
-		<visible ifSubset="user-username:cheevos">true</visible>
-	</image>
-	<image name="show_RA_border_top" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0.5 0.5</origin>
-		<pos>0.73937499 0.00388889</pos>
-		<pos ifSubset="user-logo:none">0.78000000 0.00388889</pos>
-		<size>0.02916667 0.00185185</size>
-		<color>${baseColor}</color>
-		<zIndex>5002</zIndex>
-		<visible>false</visible>
-		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
-		<visible ifSubset="user-username:cheevos">true</visible>
-	</image>
-	<image name="show_RA_border_bottom" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0.5 0.5</origin>
-		<pos>0.73937499 0.04675927</pos>
-		<pos ifSubset="user-logo:none">0.78000000 0.04675927</pos>
-		<size>0.02916667 0.00185185</size>
-		<color>${baseColor}</color>
-		<zIndex>5002</zIndex>
-		<visible>false</visible>
-		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
-		<visible ifSubset="user-username:cheevos">true</visible>
-	</image>
-	<image name="show_RA_border_left" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0.5 0.5</origin>
-		<pos>0.72531249 0.02532408</pos>
-		<pos ifSubset="user-logo:none">0.76593750 0.02532408</pos>
-		<size>0.00104167 0.04101853</size>
-		<color>${baseColor}</color>
-		<zIndex>5002</zIndex>
-		<visible>false</visible>
-		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
-		<visible ifSubset="user-username:cheevos">true</visible>
-	</image>
-	<image name="show_RA_border_right" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0.5 0.5</origin>
-		<pos>0.75343749 0.02532408</pos>
-		<pos ifSubset="user-logo:none">0.79406250 0.02532408</pos>
-		<size>0.00104167 0.04101853</size>
-		<color>${baseColor}</color>
-		<zIndex>5002</zIndex>
-		<visible>false</visible>
-		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
-		<visible ifSubset="user-username:cheevos">true</visible>
-	</image>
-	<image name="show_RA_trophy" extra="true">
-		<path>${themePath}/resources/fontoverrides/F091.png</path>
-		<origin>0.5 0.5</origin>
-		<pos>0.73937499 0.02532408</pos>
-		<pos ifSubset="user-logo:none">0.78000000 0.02532408</pos>
-		<maxSize>0.01875000 0.03333333</maxSize>
-		
-		<color>777777</color>
-		<color if="{system.cheevos} == true">FFD700</color>
-		<zIndex>5003</zIndex>
-		<visible>false</visible>
-		<visible ifSubset="user-logo:cheevos|retroachievements">true</visible>
-		<visible ifSubset="user-username:cheevos">true</visible>
-	</image>
-	
-	
 
-</view>
 
 <!-- Profil utilisateur sans description système -->
-<view name="system" ifSubset="SystemView:figurines,system-description:Hide">
+<view name="system" ifSubset="SystemView:figurines">
 
 	<!-- Encadrement du profil -->
 	<image name="up_User_line, down_User_line, left_User_line, right_User_line, fill_User" extra="true">
@@ -475,7 +378,7 @@ originally based on: "carbon"
 
 
 <!-- Repositionnement du profil si aucun visuel console ou contrôleur -->
-<view name="system" ifSubset="SystemView:figurines,system-description:Hide,system-consoles:Hide,system-controllers:Hide">
+<view name="system" ifSubset="SystemView:figurines,system-consoles:Hide,system-controllers:Hide">
 
 	<image name="RA_banner_bg, RA_banner_accent" extra="true">
 		<pos>0.441 0.0957815</pos>

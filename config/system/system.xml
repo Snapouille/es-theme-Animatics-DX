@@ -1600,75 +1600,9 @@ originally based on: "carbon"
 <!-- disposition si l'utilisateur n'affiche pas les descriptions -->
 
 <!-- Finitions graphiques avec description système -->
-<view name="system" ifSubset="SystemView:figurines,system-description:Show">
-	<image name="show_logo_corner_tl_h" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.0106354 0.0657407</pos>
-		<size>0.0322917 0.0055556</size>
-	</image>
-	<image name="show_logo_corner_tl_v" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.0106354 0.0657407</pos>
-		<size>0.0031250 0.0388889</size>
-	</image>
-	<image name="show_logo_corner_br_h" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.3184479 0.2398148</pos>
-		<size>0.0322917 0.0055556</size>
-	</image>
-	<image name="show_logo_corner_br_v" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.3481354 0.2064815</pos>
-		<size>0.0031250 0.0388889</size>
-	</image>
-	<image name="show_desc_corner_tl_h" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.3568229 0.0407407</pos>
-		<size>0.0322917 0.0055556</size>
-	</image>
-	<image name="show_desc_corner_tl_v" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.3568229 0.0407407</pos>
-		<size>0.0031250 0.0388889</size>
-	</image>
-	<image name="show_desc_corner_br_h" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.9594271 0.3500000</pos>
-		<size>0.0322917 0.0055556</size>
-	</image>
-	<image name="show_desc_corner_br_v" extra="true">
-		<path>${themePath}/art/divers/white.png</path>
-		<origin>0 0</origin>
-		<color>${baseColor}</color>
-		<zIndex>19</zIndex>
-		<pos>0.9891146 0.3166667</pos>
-		<size>0.0031250 0.0388889</size>
-	</image>
-	
-</view>
 
-<view name="system" ifSubset="SystemView:figurines,system-description:Hide">
+
+<view name="system" ifSubset="SystemView:figurines">
 
 <!-- Fond du bandeau des statistiques -->
 <image name="stats_banner_bg" ifSubset="InfoCustomView:total|detailed" extra="true">
@@ -1913,7 +1847,7 @@ originally based on: "carbon"
 
 
 <!-- Encadrement console et contrôleur sans description -->
-<view name="system" ifSubset="SystemView:figurines,system-description:Hide">
+<view name="system" ifSubset="SystemView:figurines">
 
 	<image name="up_Console_line, down_Console_line, left_Console_line, right_Console_line, fill_Console" extra="true">
 		<path>./../../art/divers/white.png</path>
@@ -2017,7 +1951,7 @@ originally based on: "carbon"
 </view>
 
 <!-- Repositionnement des visuels sans description -->
-<view name="system" ifSubset="SystemView:figurines,system-description:Hide">
+<view name="system" ifSubset="SystemView:figurines">
 
 	<image name="Consoles" extra="static">
 		<pos>0.435 0.1370371</pos>
@@ -2033,6 +1967,308 @@ originally based on: "carbon"
 
 	
 	
+
+<view name="system" ifSubset="SystemView:figurines,system-description:Show">
+	<image name="desc_new_bg" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.0541667</pos>
+		<size>0.2545938 0.3298333</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.4165938 0.2968500</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4665938 0.2803583</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6286438 0.2473750</size>
+		<color>000000</color>
+		<zIndex>16</zIndex>
+		<opacity>0.85</opacity>
+	</image>
+	<image name="desc_new_top" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.0541667</pos>
+		<size>0.2545938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.4165938 0.0027778</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4665938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6286438 0.0027778</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_bottom" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.3812222</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.3482389</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.3317472</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.2987639</pos>
+		<size>0.2545938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.4165938 0.0027778</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4665938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6286438 0.0027778</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_left" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.0541667</pos>
+		<size>0.0015625 0.3298333</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0015625 0.2968500</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0015625 0.2803583</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0015625 0.2473750</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_right" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.9870313 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9870313 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.9870313 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9870313 0.0541667</pos>
+		<size>0.0015625 0.3298333</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0015625 0.2968500</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0015625 0.2803583</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0015625 0.2473750</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_tl_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7324400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5704400 0.0527767</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5204400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3583900 0.0527767</pos>
+		<size>0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0322900 0.0055600</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_tl_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7324400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5704400 0.0527767</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5204400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3583900 0.0527767</pos>
+		<size>0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0031250 0.0388900</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_br_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.9578638 0.3798300</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9578638 0.3468467</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.9578638 0.3303550</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9578638 0.2973717</pos>
+		<size>0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0322900 0.0055600</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_br_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.9870338 0.3465000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9870338 0.3135167</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.9870338 0.2970250</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9870338 0.2640417</pos>
+		<size>0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0031250 0.0388900</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_separator" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7460000 0.1077037</pos>
+		<size>0.2305938 0.0018519</size>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5840000 0.1117037</pos>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.3925938 0.0018519</size>
+		<pos ifSubset="user-logo:none,user-username:none">0.5340000 0.1127037</pos>
+		<size ifSubset="user-logo:none,user-username:none">0.4425938 0.0018519</size>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3719500 0.1177037</pos>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6046438 0.0018519</size>
+		<color>${baseColor}</color>
+		<opacity>0.65</opacity>
+		<zIndex>2000</zIndex>
+	</image>
+	<text name="system_description">
+		<visible>true</visible>
+		<origin>0 0</origin>
+		<verticalAlignment>top</verticalAlignment>
+		<fontSize>0.024</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.027</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none">0.028</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.028</fontSize>
+		<pos>0.7460000 0.1157037</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5840000 0.1193037</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5340000 0.1205037</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3719500 0.1253037</pos>
+		<size>0.2305938 0.2542963</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.3925938 0.2177130</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4425938 0.2000213</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6046438 0.1696454</size>
+	</text>
+	<text name="desc_new_year" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<alignment>left</alignment>
+		<verticalAlignment>center</verticalAlignment>
+		<fontPath>${themePath}/art/fonts/charge-vector.otf</fontPath>
+		<text>${system.releaseYearOrNull}</text>
+		<color>${baseColor}</color>
+		<visible>false</visible>
+		<visible if="${system.releaseYear} &gt; '1958'">true</visible>
+		<fontSize>0.0190000</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.0213750</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none">0.0221670</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0253330</fontSize>
+		<pos>0.7650000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6053750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5561673 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3972827 0.0880000</pos>
+		<size>0.0520000 0.0360000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0585000 0.0405000</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0606684 0.0420012</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0693316 0.0479988</size>
+	</text>
+	<text name="desc_new_manufacturer" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<alignment>left</alignment>
+		<verticalAlignment>center</verticalAlignment>
+		<fontPath>${themePath}/art/fonts/charge-vector.otf</fontPath>
+		<text>{system:manufacturer}</text>
+		<color>${infoColor}</color>
+		<visible>{system:manufacturer} != '' &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg") &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png")</visible>
+		<fontSize>0.0190000</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.0213750</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none">0.0221670</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0253330</fontSize>
+		<pos>0.8400000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6897500 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6436698 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4972802 0.0880000</pos>
+		<pos if="${system.releaseYear} &lt; '1958'">0.7650000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.6053750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5561673 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3972827 0.0880000</pos>
+		<size>0.1075938 0.0360000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.2549688 0.0405000</size>
+		<size ifSubset="user-logo:none,user-username:none">0.3000910 0.0420012</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4426466 0.0479988</size>
+		<size if="${system.releaseYear} &lt; '1958'">0.1825938 0.0360000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.3393438 0.0405000</size>
+		<size ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3875935 0.0420012</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5426441 0.0479988</size>
+	</text>
+	<image name="desc_new_date_icon" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<path>${themePath}/art/icons/rvgm-date-icon.png</path>
+		<color>FFFFFF</color>
+		<visible>false</visible>
+		<visible if="${system.releaseYear} &gt; '1958'">true</visible>
+		<pos>0.7460000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5840000 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5340000 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3719500 0.0880000</pos>
+		<size>0.0130208 0.0212963</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0146484 0.0239583</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0151914 0.0248464</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0173606 0.0283944</size>
+	</image>
+	<image name="desc_new_manufacturer_icon" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<path>${themePath}/art/icons/rvgm-publisher-icon.png</path>
+		<color>FFFFFF</color>
+		<visible>{system:manufacturer} != '' &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg") &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png")</visible>
+		<pos>0.8210000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6683750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6215025 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4719475 0.0880000</pos>
+		<pos if="${system.releaseYear} &lt; '1958'">0.7460000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.5840000 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5340000 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3719500 0.0880000</pos>
+		<size>0.0119792 0.0212963</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0134766 0.0239583</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0139761 0.0248464</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0159719 0.0283944</size>
+	</image>
+	<image name="desc_new_manufacturer_logo" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<path>firstfile("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg","${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png")</path>
+		<color>FFFFFF</color>
+		<visible>{system:manufacturer} != '' &amp;&amp; (exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg") || exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png"))</visible>
+		<pos>0.8210000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6683750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6215025 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4719475 0.0880000</pos>
+		<pos if="${system.releaseYear} &lt; '1958'">0.7460000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.5840000 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5340000 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3719500 0.0880000</pos>
+		<maxSize>0.0950000 0.0320000</maxSize>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.1068750 0.0360000</maxSize>
+		<maxSize ifSubset="user-logo:none,user-username:none">0.1108365 0.0373344</maxSize>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.1266635 0.0426656</maxSize>
+	</image>
+	<image name="desc_new_country_flag" extra="true">
+		<origin>1 0.5</origin>
+		<zIndex>2001</zIndex>
+		<color>FFFFFF</color>
+		<path>(lower({system:manufacturer}) == 'nintendo' || lower({system:manufacturer}) == 'sega' || lower({system:manufacturer}) == 'sony' || lower({system:manufacturer}) == 'nec' || lower({system:manufacturer}) == 'snk' || lower({system:manufacturer}) == 'capcom' || lower({system:manufacturer}) == 'bandai' || lower({system:manufacturer}) == 'epoch co' || lower({system:manufacturer}) == 'sharp' || lower({system:manufacturer}) == 'namco' || lower({system:manufacturer}) == 'casio' || lower({system:manufacturer}) == 'fujitsu' || lower({system:manufacturer}) == 'cave' || lower({system:manufacturer}) == 'pioneer' || lower({system:manufacturer}) == 'sammy' || lower({system:manufacturer}) == 'tomy' || lower({system:manufacturer}) == 'othello') ? "${themePath}/art/flags/jp.svg" : (lower({system:manufacturer}) == 'atari' || lower({system:manufacturer}) == 'microsoft' || lower({system:manufacturer}) == 'commodore' || lower({system:manufacturer}) == 'apple' || lower({system:manufacturer}) == 'coleco' || lower({system:manufacturer}) == 'mattel' || lower({system:manufacturer}) == 'adobe' || lower({system:manufacturer}) == 'sun' || lower({system:manufacturer}) == 'worlds of wonder' || lower({system:manufacturer}) == '3do company' || lower({system:manufacturer}) == 'fairchild' || lower({system:manufacturer}) == 'spectravideo' || lower({system:manufacturer}) == 'mb' || lower({system:manufacturer}) == 'amazon' || lower({system:manufacturer}) == 'valve' || lower({system:manufacturer}) == 'epic games' || lower({system:manufacturer}) == 'electronic arts' || lower({system:manufacturer}) == 'entex' || lower({system:manufacturer}) == 'kevin bates' || lower({system:manufacturer}) == 'atmel' || lower({system:manufacturer}) == 'tiger electronics' || lower({system:manufacturer}) == 'apf electronics inc.' || lower({system:manufacturer}) == 'emerson' || lower({system:manufacturer}) == 'bally' || lower({system:manufacturer}) == 'texas instruments' || lower({system:manufacturer}) == 'tandy' || lower({system:manufacturer}) == 'magnavox - philips') ? "${themePath}/art/flags/us.svg" : (lower({system:manufacturer}) == 'acorn computers' || lower({system:manufacturer}) == 'acorn' || lower({system:manufacturer}) == 'amstrad' || lower({system:manufacturer}) == 'sinclair' || lower({system:manufacturer}) == 'enterprise computers' || lower({system:manufacturer}) == 'oric' || lower({system:manufacturer}) == 'mgt' || lower({system:manufacturer}) == 'dragon data' || lower({system:manufacturer}) == 'camputers') ? "${themePath}/art/flags/gb.svg" : (lower({system:manufacturer}) == 'thomson') ? "${themePath}/art/flags/fr.svg" : (lower({system:manufacturer}) == 'hartung' || lower({system:manufacturer}) == 'interton') ? "${themePath}/art/flags/de.svg" : (lower({system:manufacturer}) == 'philips') ? "${themePath}/art/flags/nl.svg" : (lower({system:manufacturer}) == 'gaelco') ? "${themePath}/art/flags/es.svg" : (lower({system:manufacturer}) == 'cd projekt') ? "${themePath}/art/flags/pl.svg" : (lower({system:manufacturer}) == 'nokia') ? "${themePath}/art/flags/fi.svg" : (lower({system:manufacturer}) == 'game park') ? "${themePath}/art/flags/kr.svg" : (lower({system:manufacturer}) == 'bit corporation' || lower({system:manufacturer}) == 'dunhuang technology') ? "${themePath}/art/flags/tw.svg" : (lower({system:manufacturer}) == 'vtech' || lower({system:manufacturer}) == 'watara') ? "${themePath}/art/flags/hk.svg" : (lower({system:manufacturer}) == 'aamber') ? "${themePath}/art/flags/nz.svg" : (lower({system:manufacturer}) == 'elektronika') ? "${themePath}/art/flags/su.svg" : ""</path>
+		<visible>exists((lower({system:manufacturer}) == 'nintendo' || lower({system:manufacturer}) == 'sega' || lower({system:manufacturer}) == 'sony' || lower({system:manufacturer}) == 'nec' || lower({system:manufacturer}) == 'snk' || lower({system:manufacturer}) == 'capcom' || lower({system:manufacturer}) == 'bandai' || lower({system:manufacturer}) == 'epoch co' || lower({system:manufacturer}) == 'sharp' || lower({system:manufacturer}) == 'namco' || lower({system:manufacturer}) == 'casio' || lower({system:manufacturer}) == 'fujitsu' || lower({system:manufacturer}) == 'cave' || lower({system:manufacturer}) == 'pioneer' || lower({system:manufacturer}) == 'sammy' || lower({system:manufacturer}) == 'tomy' || lower({system:manufacturer}) == 'othello') ? "${themePath}/art/flags/jp.svg" : (lower({system:manufacturer}) == 'atari' || lower({system:manufacturer}) == 'microsoft' || lower({system:manufacturer}) == 'commodore' || lower({system:manufacturer}) == 'apple' || lower({system:manufacturer}) == 'coleco' || lower({system:manufacturer}) == 'mattel' || lower({system:manufacturer}) == 'adobe' || lower({system:manufacturer}) == 'sun' || lower({system:manufacturer}) == 'worlds of wonder' || lower({system:manufacturer}) == '3do company' || lower({system:manufacturer}) == 'fairchild' || lower({system:manufacturer}) == 'spectravideo' || lower({system:manufacturer}) == 'mb' || lower({system:manufacturer}) == 'amazon' || lower({system:manufacturer}) == 'valve' || lower({system:manufacturer}) == 'epic games' || lower({system:manufacturer}) == 'electronic arts' || lower({system:manufacturer}) == 'entex' || lower({system:manufacturer}) == 'kevin bates' || lower({system:manufacturer}) == 'atmel' || lower({system:manufacturer}) == 'tiger electronics' || lower({system:manufacturer}) == 'apf electronics inc.' || lower({system:manufacturer}) == 'emerson' || lower({system:manufacturer}) == 'bally' || lower({system:manufacturer}) == 'texas instruments' || lower({system:manufacturer}) == 'tandy' || lower({system:manufacturer}) == 'magnavox - philips') ? "${themePath}/art/flags/us.svg" : (lower({system:manufacturer}) == 'acorn computers' || lower({system:manufacturer}) == 'acorn' || lower({system:manufacturer}) == 'amstrad' || lower({system:manufacturer}) == 'sinclair' || lower({system:manufacturer}) == 'enterprise computers' || lower({system:manufacturer}) == 'oric' || lower({system:manufacturer}) == 'mgt' || lower({system:manufacturer}) == 'dragon data' || lower({system:manufacturer}) == 'camputers') ? "${themePath}/art/flags/gb.svg" : (lower({system:manufacturer}) == 'thomson') ? "${themePath}/art/flags/fr.svg" : (lower({system:manufacturer}) == 'hartung' || lower({system:manufacturer}) == 'interton') ? "${themePath}/art/flags/de.svg" : (lower({system:manufacturer}) == 'philips') ? "${themePath}/art/flags/nl.svg" : (lower({system:manufacturer}) == 'gaelco') ? "${themePath}/art/flags/es.svg" : (lower({system:manufacturer}) == 'cd projekt') ? "${themePath}/art/flags/pl.svg" : (lower({system:manufacturer}) == 'nokia') ? "${themePath}/art/flags/fi.svg" : (lower({system:manufacturer}) == 'game park') ? "${themePath}/art/flags/kr.svg" : (lower({system:manufacturer}) == 'bit corporation' || lower({system:manufacturer}) == 'dunhuang technology') ? "${themePath}/art/flags/tw.svg" : (lower({system:manufacturer}) == 'vtech' || lower({system:manufacturer}) == 'watara') ? "${themePath}/art/flags/hk.svg" : (lower({system:manufacturer}) == 'aamber') ? "${themePath}/art/flags/nz.svg" : (lower({system:manufacturer}) == 'elektronika') ? "${themePath}/art/flags/su.svg" : "")</visible>
+		<pos>0.9765938 0.0840000</pos>
+		<maxSize>0.0230000 0.0306667</maxSize>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9765938 0.0855000</pos>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.0258750 0.0345000</maxSize>
+		<pos ifSubset="user-logo:none,user-username:none">0.9765938 0.0860000</pos>
+		<maxSize ifSubset="user-logo:none,user-username:none">0.0268330 0.0357773</maxSize>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9765938 0.0880000</pos>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0306670 0.0408893</maxSize>
+	</image>
+</view>
 </feature>
   
 </theme>

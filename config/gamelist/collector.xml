@@ -196,6 +196,700 @@
 		<pos>0.8619792 0.9657407</pos>									
 	</image>
 	
+
+	<!-- Renfort droit textlist -->
+	<image name="renfort_textlist_corps" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>59</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<pos>0.9802083 0.7601852</pos>
+		<size>0.0072917 0.2111111</size>
+	</image>
+
+	<image name="renfort_textlist_segment_01" extra="true">
+		<pos>0.9802083 0.6668210</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_01_light" extra="true">
+		<pos>0.9802083 0.6668210</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3210" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3410" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="8590" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="8790" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="101" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="280" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="211" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="390" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_02" extra="true">
+		<pos>0.9802083 0.6837963</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_02_light" extra="true">
+		<pos>0.9802083 0.6837963</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3070" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3270" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="8730" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="8930" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="111" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="290" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="201" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="380" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_03" extra="true">
+		<pos>0.9802083 0.7007716</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_03_light" extra="true">
+		<pos>0.9802083 0.7007716</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2930" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3130" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="8870" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9070" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="121" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="300" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="191" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="370" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_04" extra="true">
+		<pos>0.9802083 0.7177469</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_04_light" extra="true">
+		<pos>0.9802083 0.7177469</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2790" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="2990" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9010" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9210" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="131" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="310" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="181" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="360" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_05" extra="true">
+		<pos>0.9802083 0.7347222</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_05_light" extra="true">
+		<pos>0.9802083 0.7347222</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2650" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="2850" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9150" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9350" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="141" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="320" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="171" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="350" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_06" extra="true">
+		<pos>0.9802083 0.7516975</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_06_light" extra="true">
+		<pos>0.9802083 0.7516975</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2510" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="2710" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9290" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9490" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="151" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="330" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="161" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="340" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_07" extra="true">
+		<pos>0.9802083 0.7686729</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_07_light" extra="true">
+		<pos>0.9802083 0.7686729</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2510" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="2710" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9290" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9490" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="161" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="340" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="151" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="330" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_08" extra="true">
+		<pos>0.9802083 0.7856482</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_08_light" extra="true">
+		<pos>0.9802083 0.7856482</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2650" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="2850" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9150" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9350" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="171" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="350" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="141" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="320" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_09" extra="true">
+		<pos>0.9802083 0.8026235</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_09_light" extra="true">
+		<pos>0.9802083 0.8026235</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2790" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="2990" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9010" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9210" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="181" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="360" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="131" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="310" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_10" extra="true">
+		<pos>0.9802083 0.8195988</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_10_light" extra="true">
+		<pos>0.9802083 0.8195988</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="2930" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3130" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="8870" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9070" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="191" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="370" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="121" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="300" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_11" extra="true">
+		<pos>0.9802083 0.8365741</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_11_light" extra="true">
+		<pos>0.9802083 0.8365741</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3070" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3270" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="8730" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="8930" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="201" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="380" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="111" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="290" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_12" extra="true">
+		<pos>0.9802083 0.8535494</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_12_light" extra="true">
+		<pos>0.9802083 0.8535494</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="10">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="3210" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="3410" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="8590" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="8790" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="211" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="390" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="1000">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="101" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="280" duration="90" mode="linear"/>
+			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
+			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
+			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+
+
+
+
+	<!-- Double bordure intérieure : textlist -->
+	<image name="textlist_interieur_gauche" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.7453125 0.0388889</pos>
+		<size>0.0010417 0.9212963</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+	<image name="textlist_interieur_droit" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.9776042 0.0388889</pos>
+		<size>0.0010417 0.9212963</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+	<image name="textlist_interieur_haut" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.7463542 0.0388889</pos>
+		<size>0.2312500 0.0018519</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+	<image name="textlist_interieur_bas" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.7463542 0.9583333</pos>
+		<size>0.2312500 0.0018519</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
 	<rating name="md_rating">
 		<size>0.1 0.03</size>									
 		<pos>0.015 0.3</pos>
@@ -253,8 +947,47 @@
     <size>0.1394 0.006</size>
 </image>
 
+	<!-- Double bordure intérieure : stats -->
+	<image name="stats_interieur_gauche" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.0322917 0.1000000</pos>
+		<size>0.0010417 0.2972222</size>
+	</image>
+	<image name="stats_interieur_droit" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.1598958 0.1000000</pos>
+		<size>0.0010417 0.2972222</size>
+	</image>
+	<image name="stats_interieur_haut" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.0333333 0.1000000</pos>
+		<size>0.1265625 0.0018519</size>
+	</image>
+	<image name="stats_interieur_bas" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.0333333 0.3953704</pos>
+		<size>0.1265625 0.0018519</size>
+	</image>
+
 <!-- Angle du Cadre -->
 <image name="AngleCadre" extra="static">
+    <zIndex>58</zIndex>
     <origin>0.5 0.5</origin>
     <size>0.0302083 0.0546296</size>
     <pos>0.0418667 0.3791667</pos>
@@ -1150,6 +1883,49 @@
 </image>
 
 							
+	
+
+
+
+
+<!-- Double bordure intérieure : desc -->
+	<image name="desc_interieur_gauche" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.1682292 0.0564815</pos>
+		<size>0.0010417 0.2546296</size>
+	</image>
+	<image name="desc_interieur_droit" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.7151042 0.0564815</pos>
+		<size>0.0010417 0.2546296</size>
+	</image>
+	<image name="desc_interieur_haut" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.1692708 0.0564815</pos>
+		<size>0.5458333 0.0018519</size>
+	</image>
+	<image name="desc_interieur_bas" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.1692708 0.3092593</pos>
+		<size>0.5458333 0.0018519</size>
+	</image>
+
 <image name="desc_fond_black" extra="true">
 	<path>./../../art/divers/white.png</path>
 	<color>000000</color>
@@ -1936,6 +2712,29 @@
 	
 	
 	
+	
+
+
+
+
+<!-- Double bordure intérieure : desc -->
+	<image name="desc_interieur_gauche" extra="true">
+		<pos>0.1682292 0.0564815</pos>
+		<size>0.0010417 0.3194444</size>
+	</image>
+	<image name="desc_interieur_droit" extra="true">
+		<pos>0.4609375 0.0564815</pos>
+		<size>0.0010417 0.3194444</size>
+	</image>
+	<image name="desc_interieur_haut" extra="true">
+		<pos>0.1692708 0.0564815</pos>
+		<size>0.2916667 0.0018519</size>
+	</image>
+	<image name="desc_interieur_bas" extra="true">
+		<pos>0.1692708 0.3740741</pos>
+		<size>0.2916667 0.0018519</size>
+	</image>
+
 </customView>
 
 
@@ -2160,17 +2959,17 @@
 <!-- Nouvel Encadrement de la zone Description -->
 	 
 	<image name="desc_cadre_droit" extra="true">
-		<h>0.2324074</h>									
+		<h>0.2694444</h>									
 	</image>
 	
 	<image name="desc_cadre_bas" extra="true">
-		<y>0.2777778</y>	
+		<y>0.3148148</y>	
 		<!-- <pos ifHelpPrompts="false">0.1661458 0.3148148</pos>									 -->
 	</image>
 	
 	<image name="desc_fond_black" extra="true">
 		<y>0.0527778</y>
-		<h>0.225</h>
+		<h>0.262037</h>
 	</image>
 	
 	<text name="description_Id" extra="true">
@@ -2178,6 +2977,29 @@
 		<h>0.115</h>
 	</text>
 	
+	
+
+
+
+
+<!-- Double bordure intérieure : desc -->
+	<image name="desc_interieur_gauche" extra="true">
+		<pos>0.1682292 0.0564815</pos>
+		<size>0.0010417 0.2546296</size>
+	</image>
+	<image name="desc_interieur_droit" extra="true">
+		<pos>0.7151042 0.0564815</pos>
+		<size>0.0010417 0.2546296</size>
+	</image>
+	<image name="desc_interieur_haut" extra="true">
+		<pos>0.1692708 0.0564815</pos>
+		<size>0.5458333 0.0018519</size>
+	</image>
+	<image name="desc_interieur_bas" extra="true">
+		<pos>0.1692708 0.3092593</pos>
+		<size>0.5458333 0.0018519</size>
+	</image>
+
 </customView>
 
 

@@ -1,3 +1,11 @@
+## V 2.60 - (02 12 2026)
+System View – Figurines :
+- Automatic resizing and repositioning of frames based on the selected options.
+- Redesigned system descriptions with dynamic width, height, and font size.
+- Added manufacturer logos with SVG and PNG support.
+- Added a dedicated folder for manufacturer logos.
+- Added country flags indicating manufacturers' origins.  
+
 ## V 2.59 - (01 12 2026)
 System View – Figurines :
 - Redesigned the interface when the system description is hidden.

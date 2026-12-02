@@ -32,11 +32,18 @@
 	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 	<!--                   ROOM                               -->
 	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<!-- Position du décor de la room -->
+	<image name="background-room" extra="true">
+		<pos>0.5 0.461</pos>
+		<pos ifHelpPrompts="false">0.5 0.5</pos>
+	</image>
+
 	<!-- Position et dimensions du cadre de la room -->
 	<image name="fanart-room, background-default-fanart" extra="true">
 		<size>0.3020833 0.2972222</size>
-		<pos>0.0442708 0.3546296</pos>
-	</image>	
+		<pos>0.0442708 0.3156296</pos>
+		<pos ifHelpPrompts="false">0.0442708 0.3546296</pos>
+	</image>
 	
 </view>
 
@@ -81,12 +88,18 @@
 	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 	<!--                   ROOM                               -->
 	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+	<!-- Position du décor de la room -->
+	<image name="background-room" extra="true">
+		<pos>0.5 0.461</pos>
+		<pos ifHelpPrompts="false">0.5 0.5</pos>
+	</image>
+
 	<!-- Position et dimensions du cadre de la room -->
 	<image name="fanart-room, background-default-fanart" extra="true">
 		<size>0.3020833 0.2972222</size>
-		<pos>0.0442708 0.3546296</pos>
-	</image>	
-	
+		<pos>0.0442708 0.3156296</pos>
+		<pos ifHelpPrompts="false">0.0442708 0.3546296</pos>
+	</image>
 	
 </customView>
 
