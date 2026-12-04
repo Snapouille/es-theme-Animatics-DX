@@ -1770,6 +1770,15 @@
 		</storyboard>		
 	</text>
 	
- </customView>
+ 
+	<!-- Masquer le publisher hérité de detailed -->
+	<image name="publisher_logo" extra="true">
+		<visible>false</visible>
+	</image>
+	<text name="publisher_text" extra="true">
+		<visible>false</visible>
+	</text>
+
+</customView>
      
 </theme>

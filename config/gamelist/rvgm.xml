@@ -1042,7 +1042,21 @@
 		</storyboard>
 	</image>
 	
- </customView>
+ 
+	<!-- Logo publisher sous le temps de jeu -->
+	<image name="publisher_logo" extra="true">
+		<origin>0 0</origin>
+		<pos>0.219 0.894259259</pos>
+		<maxSize>0.11 0.058333333</maxSize>
+		<horizontalAlignment>left</horizontalAlignment>
+		<verticalAlignment>top</verticalAlignment>
+		<zIndex>55</zIndex>
+	</image>
+	<text name="publisher_text" extra="true">
+		<visible>false</visible>
+	</text>
+
+</customView>
  
  
 </theme>

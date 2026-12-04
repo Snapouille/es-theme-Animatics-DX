@@ -144,4 +144,41 @@
 			<lineSpacing ifSubset="descriptionFontSize:auto">1.21</lineSpacing>
 		</text>
 	</view>
+	<!-- Boxes - dimensions propres aux quatre vues -->
+	<customView name="boxes_big">
+		<text name="md_description">
+			<pos>0.011 0.520</pos>
+			<size>0.310 0.305</size>
+			<size ifHelpPrompts="false">0.300 0.388</size>
+			<lineSpacing>1.3</lineSpacing>
+			<fontSize>0.023</fontSize>
+		</text>
+	</customView>
+	<customView name="boxes_medium">
+		<text name="md_description">
+			<pos>0.011 0.520</pos>
+			<size>0.310 0.305</size>
+			<size ifHelpPrompts="false">0.300 0.388</size>
+			<lineSpacing>1.3</lineSpacing>
+			<fontSize>0.023</fontSize>
+		</text>
+	</customView>
+	<customView name="boxes_small">
+		<text name="md_description">
+			<pos>0.011 0.520</pos>
+			<size>0.310 0.305</size>
+			<size ifHelpPrompts="false">0.300 0.388</size>
+			<lineSpacing>1.3</lineSpacing>
+			<fontSize>0.023</fontSize>
+		</text>
+	</customView>
+	<customView name="boxes_gameName">
+		<text name="md_description">
+			<pos>0.011 0.520</pos>
+			<size>0.310 0.305</size>
+			<size ifHelpPrompts="false">0.300 0.388</size>
+			<lineSpacing>1.3</lineSpacing>
+			<fontSize>0.023</fontSize>
+		</text>
+	</customView>
 </theme>

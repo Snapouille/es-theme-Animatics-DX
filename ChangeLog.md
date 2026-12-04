@@ -1,10 +1,12 @@
+## V 2.62 - (04 12 2026)
+- Bugs fixed
+
 ## V 2.61 - (04 12 2026)
 - Added Nefleplay-Adventure custom collection
 - Added Supervison 8000 system
 - Redesigned collector view
 - Redesigned gamecarousel view
 - Redesigned fanart view
-
 
 ## V 2.60 - (02 12 2026)
 System View – Figurines :

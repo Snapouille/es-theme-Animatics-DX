@@ -5,7 +5,7 @@ Theme for Emulation Station compatible with
 - [Batocera](https://batocera.org/)
 - [RetroBat](https://www.retrobat.org/)
 
-**V 2.61 - (2026 12 04) - See the changelog for details ---> [ChangeLog.md](/ChangeLog.md)** 
+**V 2.62 - (2026 12 04) - See the changelog for details ---> [ChangeLog.md](/ChangeLog.md)** 
 
 Features :
 
