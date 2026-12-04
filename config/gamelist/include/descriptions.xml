@@ -1,0 +1,147 @@
+<theme>
+	<formatVersion>7</formatVersion>
+	<!-- detailed.xml - Standard -->
+	<view name="detailed">
+		<text name="md_description">
+			<size>0.4552083 0.226</size>
+			<pos>0.2546875 0.745</pos>
+		</text>
+	</view>
+	<!-- rvgm.xml - Standard -->
+	<customView name="rvgm" inherits="detailed">
+		<text name="md_description">
+			<size>0.37 0.226</size>
+			<pos>0.533 0.83</pos>
+		</text>
+	</customView>
+	<!-- videofull.xml - Standard -->
+	<customView name="videofull" inherits="detailed">
+		<text name="md_description">
+			<size>0.37 0.226</size>
+			<pos>0.533 0.83</pos>
+		</text>
+	</customView>
+	<!-- gamecarousel.xml - Standard -->
+	<view name="gamecarousel">
+		<text name="description_Id" extra="true">
+			<fontSize>0.021</fontSize>
+			<fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize>
+			<fontSize ifSubset="descriptionFontSize:small">0.020</fontSize>
+			<fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize>
+			<fontSize ifSubset="descriptionFontSize:large">0.026</fontSize>
+			<fontSize ifSubset="descriptionFontSize:maxi">0.032</fontSize>
+			<fontSize ifSubset="descriptionFontSize:auto">0.021</fontSize>
+			<pos>0.18 0.146</pos>
+			<size>0.565 0.15</size>
+			<size ifSubset="descriptionFontSize:mini">0.565 0.157407407</size>
+			<size ifSubset="descriptionFontSize:small">0.565 0.145370370</size>
+			<size ifSubset="descriptionFontSize:medium">0.565 0.159259259</size>
+			<size ifSubset="descriptionFontSize:maxi">0.565 0.145370370</size>
+			<pos ifSubset="descriptionFontSize:auto">0.18 0.148777778</pos>
+		</text>
+	</view>
+	<!-- gamecarousel.xml - Vertical -->
+	<view name="gamecarousel" if="${system.theme} == 'arduboy' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' || ${system.theme} == 'fm7' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor' || ${system.theme} == 'supervision' || ${system.theme} == 'vectrex' || ${system.theme} == 'wasm4' || ${system.theme} == 'x1'" extra="true">
+		<text name="description_Id" extra="true">
+			<size>0.268 0.24</size>
+			<pos>0.18 0.135</pos>
+		</text>
+	</view>
+	<!-- gamecarousel.xml - Arcade -->
+	<view name="gamecarousel" if="${system.theme} == 'arcade' || ${system.theme} == 'nelfeplay-scoring' || ${system.theme} == 'nelfeplay-adventure' || ${system.theme} == 'nelfeplay-multiplayer' || ${system.theme} == 'nelfeplay-challenges' || ${system.theme} == 'auto-verticalarcade' || ${system.theme} == 'auto-lightgun' || ${system.theme} == 'auto-wheel' || ${system.theme} == 'alphadenshi' || ${system.theme} == 'atari' || ${system.theme} == 'atlus' || ${system.theme} == 'openbor' || ${system.theme} == 'banpresto' || ${system.theme} == 'capcom' || ${system.theme} == 'cave' || ${system.theme} == 'centurye' || ${system.theme} == 'comad' || ${system.theme} == 'cps1' || ${system.theme} == 'cps2' || ${system.theme} == 'cps3' || ${system.theme} == 'dataeast' || ${system.theme} == 'eighting' || ${system.theme} == 'fbneo' || ${system.theme} == 'gaelco' || ${system.theme} == 'gottlieb' || ${system.theme} == 'hikaru' || ${system.theme} == 'igs' || ${system.theme} == 'incredibletech' || ${system.theme} == 'irem' || ${system.theme} == 'jaleco' || ${system.theme} == 'kaneko' || ${system.theme} == 'konami' || ${system.theme} == 'mame' || ${system.theme} == 'midway' || ${system.theme} == 'mitchell' || ${system.theme} == 'model2' || ${system.theme} == 'model3' || ${system.theme} == 'namco' || ${system.theme} == 'neogeo64' || ${system.theme} == 'nichibutsu' || ${system.theme} == 'nintendo' || ${system.theme} == 'nmk' || ${system.theme} == 'psikyo' || ${system.theme} == 'sammy' || ${system.theme} == 'sega' || ${system.theme} == 'segastv' || ${system.theme} == 'seibukaihatsu' || ${system.theme} == 'semicom' || ${system.theme} == 'snk' || ${system.theme} == 'taito' || ${system.theme} == 'taitox' || ${system.theme} == 'technos' || ${system.theme} == 'tecmo' || ${system.theme} == 'toaplan' || ${system.theme} == 'universal' || ${system.theme} == 'visco' || ${system.theme} == 'vsc' || ${system.theme} == 'williams' || ${system.theme} == 'atomiswave' || ${system.theme} == 'fbneo' || ${system.theme} == 'hbmame' || ${system.theme} == 'mame' || ${system.theme} == 'teknoparrot' || ${system.theme} == 'daphne' || ${system.theme} == 'singe' || ${system.theme} == 'naomi' || ${system.theme} == 'naomi2'" extra="true">
+		<text name="description_Id" extra="true">
+			<pos>0.18 0.133</pos>
+			<size>0.575 0.097407452</size>
+			<pos ifHelpPrompts="false">0.18 0.146</pos>
+			<size ifHelpPrompts="false">0.565 0.15</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:mini">0.565 0.155555556</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:small">0.565 0.145370370</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:medium">0.565 0.156481481</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:maxi">0.565 0.144444444</size>
+			<pos ifHelpPrompts="false" ifSubset="descriptionFontSize:auto">0.18 0.150629630</pos>
+		</text>
+	</view>
+	<!-- collector.xml - Standard -->
+	<customView name="collector" inherits="detailed">
+		<text name="description_Id" extra="true">
+			<pos>0.18 0.146</pos>
+			<size>0.525 0.15</size>
+			<size ifSubset="descriptionFontSize:mini">0.525 0.157407407</size>
+			<size ifSubset="descriptionFontSize:small">0.525 0.138888889</size>
+			<size ifSubset="descriptionFontSize:medium">0.525 0.159259259</size>
+			<size ifSubset="descriptionFontSize:maxi">0.525 0.145370370</size>
+		</text>
+	</customView>
+	<!-- collector.xml - Vertical -->
+	<customView name="collector" if="${system.theme} == 'arduboy' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' || ${system.theme} == 'fm7' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor' || ${system.theme} == 'supervision' || ${system.theme} == 'vectrex' || ${system.theme} == 'wasm4' || ${system.theme} == 'x1'" extra="true">
+		<text name="description_Id" extra="true">
+			<size>0.268 0.232</size>
+			<pos>0.18 0.143</pos>
+		</text>
+	</customView>
+	<!-- collector.xml - Arcade -->
+	<customView name="collector" if="${system.theme} == 'arcade' || ${system.theme} == 'auto-verticalarcade' || ${system.theme} == 'auto-lightgun' || ${system.theme} == 'auto-wheel' || ${system.theme} == 'alphadenshi' || ${system.theme} == 'atari' || ${system.theme} == 'atlus' || ${system.theme} == 'openbor' || ${system.theme} == 'banpresto' || ${system.theme} == 'capcom' || ${system.theme} == 'cave' || ${system.theme} == 'centurye' || ${system.theme} == 'comad' || ${system.theme} == 'cps1' || ${system.theme} == 'cps2' || ${system.theme} == 'cps3' || ${system.theme} == 'dataeast' || ${system.theme} == 'eighting' || ${system.theme} == 'fbneo' || ${system.theme} == 'gaelco' || ${system.theme} == 'gottlieb' || ${system.theme} == 'hikaru' || ${system.theme} == 'igs' || ${system.theme} == 'incredibletech' || ${system.theme} == 'irem' || ${system.theme} == 'jaleco' || ${system.theme} == 'kaneko' || ${system.theme} == 'konami' || ${system.theme} == 'mame' || ${system.theme} == 'midway' || ${system.theme} == 'mitchell' || ${system.theme} == 'model2' || ${system.theme} == 'model3' || ${system.theme} == 'namco' || ${system.theme} == 'neogeo64' || ${system.theme} == 'nichibutsu' || ${system.theme} == 'nintendo' || ${system.theme} == 'nmk' || ${system.theme} == 'psikyo' || ${system.theme} == 'sammy' || ${system.theme} == 'sega' || ${system.theme} == 'segastv' || ${system.theme} == 'seibukaihatsu' || ${system.theme} == 'semicom' || ${system.theme} == 'snk' || ${system.theme} == 'taito' || ${system.theme} == 'taitox' || ${system.theme} == 'technos' || ${system.theme} == 'tecmo' || ${system.theme} == 'toaplan' || ${system.theme} == 'universal' || ${system.theme} == 'visco' || ${system.theme} == 'vsc' || ${system.theme} == 'williams' || ${system.theme} == 'atomiswave' || ${system.theme} == 'fbneo' || ${system.theme} == 'hbmame' || ${system.theme} == 'mame' || ${system.theme} == 'teknoparrot' || ${system.theme} == 'daphne' || ${system.theme} == 'singe' || ${system.theme} == 'naomi' || ${system.theme} == 'naomi2'" extra="true">
+		<text name="description_Id" extra="true">
+			<y>0.156666666</y>
+			<h>0.105740741</h>
+			<h ifSubset="descriptionFontSize:mini">0.111296297</h>
+			<h ifSubset="descriptionFontSize:small">0.110370371</h>
+			<h ifSubset="descriptionFontSize:medium">0.101111111</h>
+			<h ifSubset="descriptionFontSize:large">0.109444445</h>
+			<h ifSubset="descriptionFontSize:maxi">0.101111111</h>
+			<h ifSubset="descriptionFontSize:auto">0.116851852</h>
+		</text>
+	</customView>
+	<!-- include/gamelistParameters.xml - police -->
+	<view name="detailed">
+		<text name="md_description">
+			<fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize>
+			<fontSize ifSubset="descriptionFontSize:small">0.020</fontSize>
+			<fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize>
+			<fontSize ifSubset="descriptionFontSize:large">0.026</fontSize>
+			<fontSize ifSubset="descriptionFontSize:maxi">0.032</fontSize>
+			<fontSize ifSubset="descriptionFontSize:auto">0.023</fontSize>
+		</text>
+	</view>
+	<!-- include/gamelistParameters.xml - police -->
+	<customView name="collector" inherits="detailed">
+		<text name="description_Id" extra="true">
+			<fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize>
+			<fontSize ifSubset="descriptionFontSize:small">0.020</fontSize>
+			<fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize>
+			<fontSize ifSubset="descriptionFontSize:large">0.026</fontSize>
+			<fontSize ifSubset="descriptionFontSize:maxi">0.032</fontSize>
+			<fontSize ifSubset="descriptionFontSize:auto">0.021</fontSize>
+		</text>
+	</customView>
+	<!-- Legendary - restauration des paramètres initiaux avant les layouts système -->
+	<customView name="legendary">
+		<text name="md_description">
+			<size>0.001 0.001</size>
+			<pos>0.70 0.775</pos>
+			<fontSize>0.022</fontSize>
+		</text>
+	</customView>
+
+	<!-- Grid - taille de la police de description -->
+	<view name="grid">
+		<text name="md_description">
+			<fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize>
+			<fontSize ifSubset="descriptionFontSize:small">0.020</fontSize>
+			<fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize>
+			<fontSize ifSubset="descriptionFontSize:large">0.026</fontSize>
+			<fontSize ifSubset="descriptionFontSize:maxi">0.032</fontSize>
+			<fontSize ifSubset="descriptionFontSize:auto">0.023</fontSize>
+			<size ifSubset="descriptionFontSize:mini">0.57 0.207518519</size>
+			<size ifSubset="descriptionFontSize:small">0.57 0.202888889</size>
+			<size ifSubset="descriptionFontSize:medium">0.57 0.207518519</size>
+			<size ifSubset="descriptionFontSize:large">0.57 0.193629630</size>
+			<size ifSubset="descriptionFontSize:maxi">0.57 0.204740741</size>
+			<size ifSubset="descriptionFontSize:auto">0.57 0.207518519</size>
+			<lineSpacing ifSubset="descriptionFontSize:mini">1.21</lineSpacing>
+			<lineSpacing ifSubset="descriptionFontSize:small">1.21</lineSpacing>
+			<lineSpacing ifSubset="descriptionFontSize:medium">1.21</lineSpacing>
+			<lineSpacing ifSubset="descriptionFontSize:auto">1.21</lineSpacing>
+		</text>
+	</view>
+</theme>

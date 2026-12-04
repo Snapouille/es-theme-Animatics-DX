@@ -59,6 +59,10 @@
 		<offsetX>0.008</offsetX>									
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>									
 	</image>
+
+	<image name="overlay_gamelist" extra="true">
+		<path>./../../art/divers/white.png</path>
+	</image>
 	
 	<image name="md_manual,md_nomanual, ghost_manual, 
 	             md_savestate,md_nosavestate,ghost_savestate
@@ -182,14 +186,34 @@
 	</image>
 
 	<image name="textlist_droit" extra="true">
-		<size>0.0020833 0.9342593</size>									
-		<pos>0.9817708 0.500463</pos>									
+		<size>0.003125000 0.892592593</size>									
+		<pos>0.981250000 0.521296296</pos>									
 	</image>
 
 	<image name="textlist_haut" extra="true">
-		<size>0.2416667 0.0037037</size>									
-		<pos>0.8619792 0.0333333</pos>									
+		<size>0.1338334 0.0055556</size>									
+		<pos>0.8080625 0.0333333</pos>									
 	</image>
+	<image name="textlist_haut_fragment" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>57</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<size>0.041145833 0.005555556</size>									
+		<pos>0.937239583 0.033333333</pos>									
+	</image>
+	<image name="textlist_haut_segment1" extra="true">
+		<path>${themePath}/art/divers/collector_tech_join.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>57</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<size>0.0208333 0.0111111</size>									
+		<pos>0.8947188 0.0333333</pos>									
+	</image>
+	
+	
 
 	<image name="textlist_bas" extra="true">
 		<size>0.2416667 0.0037037</size>									
@@ -197,7 +221,31 @@
 	</image>
 	
 
-	<!-- Renfort droit textlist -->
+	<image name="collector_tech_corner_list" extra="true">
+    <path>${themePath}/art/divers/collector_list_corner_hd.png</path>
+    <color>${baseColor}</color>
+    <origin>0 0</origin>
+    <pos>0.957812500 0.030555556</pos>
+    <size>0.025000000 0.044444444</size>
+    <zIndex>58</zIndex>
+    <offsetY ifHelpPrompts="true">-0.02</offsetY>
+    <linearSmooth>true</linearSmooth>
+</image>
+
+
+	<image name="collector_list_corner_info" extra="true">
+		<path>${themePath}/art/divers/collector_list_corner_info_hd.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<pos>0.957812500 0.030555556</pos>
+		<size>0.025 0.044444444</size>
+		<opacity>0.6</opacity>
+		<linearSmooth>true</linearSmooth>
+		<zIndex>58</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
+	</image>
+<!-- Renfort droit textlist -->
 	<image name="renfort_textlist_corps" extra="true">
 		<path>./../../art/divers/white.png</path>
 		<color>${baseColor}</color>
@@ -228,36 +276,65 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3210" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3410" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="8590" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="8790" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="600" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="730" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16580" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19325" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19395" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22000" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22130" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="101" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="280" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="600" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="730" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16580" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19325" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19395" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22000" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22130" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="211" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="390" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="600" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="730" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16580" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19325" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19395" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22000" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22130" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -281,36 +358,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3070" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3270" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="8730" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="8930" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="720" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="850" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16680" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16760" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19250" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19320" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22110" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22240" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="111" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="290" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="720" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="850" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16680" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16760" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19250" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19320" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22110" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22240" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="201" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="380" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="720" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="850" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16680" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16760" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19250" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19320" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22110" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22240" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -334,36 +452,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2930" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3130" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="8870" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9070" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="840" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="970" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16848" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16928" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19175" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19245" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22220" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22350" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="121" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="300" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="840" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="970" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16848" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16928" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19175" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19245" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22220" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22350" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="191" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="370" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="840" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="970" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16848" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16928" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19175" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19245" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22220" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22350" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -387,36 +546,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2790" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="2990" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9010" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9210" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="960" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1090" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17004" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17084" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19100" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19170" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22330" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22460" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="131" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="310" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="960" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1090" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17004" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17084" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19100" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19170" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22330" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22460" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="181" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="360" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="960" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1090" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17004" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17084" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19100" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19170" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22330" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22460" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -440,36 +640,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2650" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="2850" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9150" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9350" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1080" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1210" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17148" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17228" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19025" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19095" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22570" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="141" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="320" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1080" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1210" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17148" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17228" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19025" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19095" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22570" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="171" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="350" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1080" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1210" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17148" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17228" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19025" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19095" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22570" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -493,36 +734,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2510" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="2710" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9290" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9490" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1200" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1330" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17280" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17360" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18950" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19020" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22550" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22680" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="151" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="330" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1200" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1330" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17280" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17360" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18950" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19020" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22550" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22680" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="161" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="340" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1200" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1330" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17280" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17360" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18950" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19020" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22550" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22680" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -546,36 +828,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2510" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="2710" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9290" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9490" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1450" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17400" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17480" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18875" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18945" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23450" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="161" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="340" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1450" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17400" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17480" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18875" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18945" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23450" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="151" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="330" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3500" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3700" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10280" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10480" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1450" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17400" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17480" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18875" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18945" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23450" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -599,36 +922,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2650" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="2850" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9150" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9350" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1570" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17508" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17588" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18800" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18870" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23430" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23560" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="171" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="350" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1570" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17508" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17588" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18800" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18870" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23430" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23560" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="141" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="320" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3640" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3840" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10140" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10340" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1570" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17508" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17588" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18800" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18870" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23430" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23560" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -652,36 +1016,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2790" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="2990" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9010" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9210" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1560" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1690" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17604" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17684" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18725" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18795" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23540" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23670" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="181" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="360" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1560" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1690" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17604" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17684" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18725" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18795" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23540" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23670" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="131" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="310" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3780" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3980" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="10000" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10200" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1560" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1690" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17604" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17684" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18725" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18795" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23540" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23670" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -705,36 +1110,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="2930" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3130" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="8870" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9070" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1680" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1810" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17688" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17768" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18650" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18720" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23650" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23780" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="191" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="370" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1680" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1810" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17688" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17768" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18650" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18720" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23650" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23780" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="121" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="300" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3920" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4120" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9860" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="10060" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1680" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1810" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17688" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17768" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18650" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18720" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23650" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23780" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -758,36 +1204,77 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3070" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3270" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="8730" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="8930" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1800" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1930" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17760" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18575" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18645" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23760" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23890" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="201" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="380" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1800" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1930" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17760" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18575" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18645" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23760" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23890" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="111" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="290" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4060" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4260" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9720" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9920" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1800" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1930" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17760" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18575" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18645" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23760" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23890" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -811,36 +1298,65 @@
 		<zIndex>61</zIndex>
 		<opacity>0</opacity>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
-		<storyboard event="activate" repeatAt="10">
+		<storyboard event="activate" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="0" begin="10" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="3210" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="3410" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="8590" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="8790" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="17669" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1920" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="2050" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17820" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17900" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18500" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18570" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23870" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="24000" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activateNext" repeatAt="1000">
+		<storyboard event="activateNext" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="211" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="390" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1920" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="2050" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17820" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17900" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18500" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18570" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23870" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="24000" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
-		<storyboard event="activatePrev" repeatAt="1000">
+		<storyboard event="activatePrev" repeatAt="600">
 			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="101" duration="35" mode="linear"/>
-			<animation property="opacity" to="0" begin="280" duration="90" mode="linear"/>
-			<animation property="opacity" to="0" begin="1000" duration="1" mode="linear"/>
-			<animation property="opacity" to="1" begin="4200" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="4400" duration="180" mode="linear"/>
-			<animation property="opacity" to="1" begin="9580" duration="100" mode="linear"/>
-			<animation property="opacity" to="0" begin="9780" duration="180" mode="linear"/>
-			<animation property="opacity" to="0" begin="18659" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1920" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="2050" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17820" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17900" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18500" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18570" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23870" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="24000" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
 		</storyboard>
 	</image>
 
@@ -855,19 +1371,22 @@
 		<origin>0 0</origin>
 		<zIndex>57</zIndex>
 		<opacity>0.6</opacity>
-		<pos>0.7453125 0.0388889</pos>
-		<size>0.0010417 0.9212963</size>
+		<pos>0.7453125 0.039814815</pos>
+		<size>0.0010417 0.920370370</size>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
 	</image>
+	
 	<image name="textlist_interieur_droit" extra="true">
 		<path>./../../art/divers/white.png</path>
 		<color>${infoColor}</color>
 		<origin>0 0</origin>
 		<zIndex>57</zIndex>
 		<opacity>0.6</opacity>
-		<pos>0.9776042 0.0388889</pos>
-		<size>0.0010417 0.9212963</size>
+		<pos>0.977083333 0.075000000</pos>
+		<size>0.001041667 0.885185185</size>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
 	</image>
 	<image name="textlist_interieur_haut" extra="true">
 		<path>./../../art/divers/white.png</path>
@@ -875,9 +1394,10 @@
 		<origin>0 0</origin>
 		<zIndex>57</zIndex>
 		<opacity>0.6</opacity>
-		<pos>0.7463542 0.0388889</pos>
-		<size>0.2312500 0.0018519</size>
+		<pos>0.746354167 0.039814815</pos>
+		<size>0.211458333 0.000925926</size>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
 	</image>
 	<image name="textlist_interieur_bas" extra="true">
 		<path>./../../art/divers/white.png</path>
@@ -888,15 +1408,21 @@
 		<pos>0.7463542 0.9583333</pos>
 		<size>0.2312500 0.0018519</size>
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
 	</image>
+	
+	
+	
+	
 
 	<rating name="md_rating">
 		<size>0.1 0.03</size>									
-		<pos>0.015 0.3</pos>
+		<pos>0.605 0.115</pos>
+		<origin>0 0.5</origin>
 		<color>FFFF00</color>
 		<color ifSubset="backgroundAmbience:Light">fffc00</color>
 		<horizontalAlignment>right</horizontalAlignment>
-		<rotation>90</rotation>
+		<rotation>0</rotation>
 		<unfilledColor>606060</unfilledColor>
 		<unfilledPath>:/star_filled.svg</unfilledPath>
 		<zIndex>99</zIndex>
@@ -920,7 +1446,7 @@
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
 
 <!-- Encadrement des stats sur les jeux -->
-<image name="cadre_gauche, cadre_droit, cadre_haut, cadre_bas, AngleCadre">
+<image name="cadre_gauche, cadre_droit, cadre_haut, cadre_bas">
 	<path>./../../art/divers/white.png</path>
 	<color>${baseColor}</color>
 	<origin>0 0</origin>
@@ -928,83 +1454,94 @@
 </image>
  
 <image name="cadre_gauche" extra="true">
-    <pos>0.0268 0.09</pos>
-    <size>0.0031 0.315</size>
+ <path>${themePath}/art/divers/collector_stats_left_b.png</path>
+ <pos>0.026800000 0.032592600</pos>
+ <size>0.033333333 0.374074074</size>
+ <linearSmooth>true</linearSmooth>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_stats_left_opening_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0.5 0.5</origin>
+ <pos>0.030966667 0.219629637</pos>
+ <size>0.00937500 0.06290370</size>
+ <rotation>180</rotation>
+ <zIndex>58</zIndex>
 </image>
 
 <image name="cadre_droit" extra="true">
-    <pos>0.163 0.09</pos>
-    <size>0.0031 0.315</size>
+    <pos>0.1630208 0.3185185</pos>
+    <size>0.003125 0.0884815</size>
 </image>
 
 <image name="cadre_haut" extra="true">
-    <pos>0.0268 0.09</pos>
-    <size>0.1394 0.006</size>
+ <pos>0.060133333 0.032592600</pos>
+ <size>0.106066667 0.005555556</size>
 </image>
+	
+	
+
+
+
+
+	
+	
 
 <image name="cadre_bas" extra="true">
-    <pos>0.0268 0.401</pos>
-    <size>0.1394 0.006</size>
+ <pos>0.060133333 0.401111119</pos>
+ <size>0.106066667 0.005555556</size>
 </image>
 
 	<!-- Double bordure intérieure : stats -->
-	<image name="stats_interieur_gauche" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.0322917 0.1000000</pos>
-		<size>0.0010417 0.2972222</size>
-	</image>
-	<image name="stats_interieur_droit" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.1598958 0.1000000</pos>
-		<size>0.0010417 0.2972222</size>
-	</image>
-	<image name="stats_interieur_haut" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.0333333 0.1000000</pos>
-		<size>0.1265625 0.0018519</size>
-	</image>
-	<image name="stats_interieur_bas" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.0333333 0.3953704</pos>
-		<size>0.1265625 0.0018519</size>
-	</image>
+	
+	
+	
+	
+	
+
+
 
 <!-- Angle du Cadre -->
-<image name="AngleCadre" extra="static">
-    <zIndex>58</zIndex>
-    <origin>0.5 0.5</origin>
-    <size>0.0302083 0.0546296</size>
-    <pos>0.0418667 0.3791667</pos>
-    <path>./../../art/divers/AngleCadre.png</path>
-</image> 
+ 
 
 	
 <!-- Quadrillage au niveau des metadata (Nombre de parties, Dernier jeu, ...)  -->
+<image name="stats_fond_black" extra="true">
+ <path>${themePath}/art/divers/collector_stats_background_white.png</path>
+ <origin>0 0</origin>
+ <pos>0.026800000 0.032592600</pos>
+ <size>0.139345800 0.374074074</size>
+ <linearSmooth>true</linearSmooth>
+ <zIndex>5</zIndex>
+</image>
+
 <image name="info_background" extra="true">
-	 <origin>0 0</origin>
-	 <pos>0.03 0.09</pos>
-	 <size>0.135 0.311</size>
-	 <tile>true</tile>
-	 <path>./../../art/divers/bg_square.png</path>
-	 <zIndex>10</zIndex>
+	<visible>false</visible>
 </image>
   
+
+<!-- Séparateurs discrets des statistiques -->
+<image name="stats_separateur_1" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <opacity>0.25</opacity>
+    <origin>0 0</origin>
+    <pos>0.053 ${statsSeparator1Y}</pos>
+    <size>0.099895833 0.0009259</size>
+    <zIndex>57</zIndex>
+</image>
+<image name="stats_separateur_2" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <opacity>0.25</opacity>
+    <origin>0 0</origin>
+    <pos>0.053 ${statsSeparator2Y}</pos>
+    <size>0.099895833 0.0009259</size>
+    <zIndex>57</zIndex>
+</image>
+
 <!-- LABEL des metadata (Nombre de parties, dernier jeu, ...) -->
 <text name="md_lbl_playcount, md_lbl_lastplayed, md_lbl_gametime">
 	<size>0.115 0.03</size>
@@ -1015,15 +1552,15 @@
 </text>
 
 <text name="md_lbl_playcount">
-	<pos>0.04 0.105</pos>
+	<pos>0.04 ${statsLabel1Y}</pos>
 </text>
 
 <text name="md_lbl_lastplayed">
-	<pos>0.04 0.178</pos>
+	<pos>0.04 ${statsLabel2Y}</pos>
 </text>
 
 <text name="md_lbl_gametime">
-	<pos>0.04 0.255</pos>
+	<pos>0.04 ${statsLabel3Y}</pos>
 </text>
 
 <text name="md_lbl_players">
@@ -1043,22 +1580,22 @@
 </text>
 
 <text name="md_playcount">
-	<y>0.148</y>
+	<y>${statsValue1Y}</y>
 </text>
 
 <datetime name="md_lastplayed">
-	<y>0.221</y>
+	<y>${statsValue2Y}</y>
 </datetime>
 
 <text name="md_gametime">
-	<y>0.298</y>	
+	<y>${statsValue3Y}</y>	
 </text>
 
 <text name="md_players">
 	<origin>0.5 0.5</origin>
 	<fontPath>./../../art/fonts/players_snap.ttf</fontPath>
 	<size>0.123 0.103</size>
-	<pos>0.093 0.36</pos>
+	<pos>${statsPlayersPos}</pos>
 	<alignment>right</alignment>
 	<fontSize>0.043</fontSize>
 	<color>dddddd</color>
@@ -1076,162 +1613,32 @@
 
 
 <!-- Barre and Round en dessous cadre stats -->
-<image name="BarAndRound" extra="static">
-	<origin>0.5 0.5</origin>									
-	<size>0.0510417 0.312963</size>									
-	<path>./../../art/divers/BarAndRound.png</path>
-	<color>${baseColor}</color>
-	<zIndex>7</zIndex>
-	<opacity>0</opacity>
-	<pos>0.0765625 0.289</pos>	
-	<storyboard event="open">
-		<animation property="y" to="0.2481481" duration="1" mode="linear"/>
-		<animation property="x" to="0.0554167" duration="1" mode="linear"/>
-		<animation property="opacity" to="1" begin="500" duration="10" mode="linear"/>
-		<animation property="y" to="0.289" begin="500" duration="200" mode="linear"/>
-		<animation property="x" to="0.0765625" begin="700" duration="300" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetX" to="-0.005" duration="50" autoreverse="true" mode="linear"/>
-		<animation property="opacity" to="1" duration="10" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>
-</image>
+
 
 <!-- Animation barre diagonales -->
 <!-- Diago de base qui s'affiche que à l'ouverture -->
-<image name="diagobase1, diagobase2, diagobase3, diagobase4, diagobase5, diagoyellow1, diagoyellow2, diagoyellow3, diagoyellow4, diagoyellow5">
-	<path>./../../art/divers/diago.png</path>
-	<flipX>true</flipX>
-	<origin>0.5 0.5</origin>					
-	<size>0.015625 0.0259259</size>									
-	<color>${baseColor}</color>
-	<zIndex>13</zIndex>
-	<opacity>0</opacity>
-</image>
 
-<image name="diagobase1" extra="static">
-	<pos>0.1192708 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="800" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase2" extra="static">
-	<pos>0.1348958 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="900" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase3" extra="static">
-	<pos>0.1505208 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1000" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase4" extra="static">
-	<pos>0.1661458 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1100" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase5" extra="static">
-	<pos>0.1817708 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1200" duration="100" mode="linear"/>
-	</storyboard>
-</image>
+
+
+
+
+
+
 
 <!-- Diago qui clignote à chaque changement -->
-<image name="diagoyellow1" extra="static">
-	<pos>0.1192708 0.4324074</pos>
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1400" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1900" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="100" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="700" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow2" extra="static">
-	<pos>0.1348958 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1500" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2000" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="200" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="800" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow3" extra="static">
-	<pos>0.1505208 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1600" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2100" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="300" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="900" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow4" extra="static">
-	<pos>0.1661458 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1700" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2200" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="400" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1000" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow5" extra="static">
-	<pos>0.1817708 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1800" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2300" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="500" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1100" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
+
+
+
+
+
 
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
 <!--   LOGOS PUBLISHERS    -->
@@ -1244,34 +1651,11 @@
 	<visible>false</visible>
 </text>
 
-<image name="publisher_logo" extra="true">
-	<maxSize>0.0822917 0.0564815</maxSize>									
-	<verticalAlignment>bottom</verticalAlignment>
-	<horizontalAlignment>right</horizontalAlignment>
-	<storyboard event="open">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="1" mode="linear"/>
-	</storyboard>
-</image>
+
 
 	
 <!-- on affiche le publisher en texte si on trouve pas de logo -->
-<text name="publisher_text" extra="true">
-	<storyboard event="open">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="1" mode="linear"/>
-	</storyboard>
-</text>	
+	
 
 
 
@@ -1569,9 +1953,8 @@
 	<pos>0.5 0.5</pos>
 	<minSize>1 1</minSize>
 	<origin>0.5 0.5</origin>
-	<color>000000</color>
-	<colorEnd>727272</colorEnd>
-	<gradientType>horizontal</gradientType>
+	<color>FFFFFF</color>
+	<colorEnd>FFFFFF</colorEnd>
 	<linearSmooth>true</linearSmooth>
 	<zIndex>3</zIndex>
 	<!-- si on trouve pas de fanart on met le legacy par défaut -->
@@ -1584,6 +1967,18 @@
 		</storyboard>
 </image>
 	
+<!-- Overlay fanart plein écran : opacité indépendante -->
+<image name="collector_fanart_overlay" extra="true">
+    <path>${themePath}/art/divers/white.png</path>
+    <color>000000</color>
+    <origin>0.5 0.5</origin>
+    <pos>0.5 0.5</pos>
+    <size>1 1</size>
+    <zIndex>3.5</zIndex>
+    <visible>true</visible>
+    <visible ifSubset="roomDisplay:room">!exists("${themePath}/art/room/" + {system:theme} + ".png")</visible>
+</image>
+
 <image name="background-art" ifSubset="backgroundDisplay:legacy" extra="true">
 	<path>${themePath}/system/${system.theme}/background.png</path>
 	<path>${themePath}/system/${system.theme}/background.jpg</path>
@@ -1784,7 +2179,7 @@
 		<fontSize>0.021</fontSize>
 		<fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
 		<forceUppercase>1</forceUppercase>
-		<size>0.48 0.03</size>
+		<size>0.36 0.03</size>
 		<pos>0.235 0.100</pos>
 		<alignment>left</alignment>
 		<singleLineScroll>true</singleLineScroll>
@@ -1840,14 +2235,22 @@
 	<verticalAlignment>top</verticalAlignment>
 </text>
 
+<!-- Separation titre / description -->
+<image name="collector_title_separator" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <origin>0 0</origin>
+    <pos>0.18 0.134</pos>
+    <size>0.525 0.000925926</size>
+    <opacity>0.4</opacity>
+    <zIndex>57</zIndex>
+</image>
+
 <text name="description_Id" extra="true">
 	<text>{game:desc}</text>
 	<origin>0 0</origin>
 	<color>928e94D0</color>
-	<fontSize>0.021</fontSize>
 	<fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
-	<pos>0.18 0.146</pos>
-	<size>0.525 0.15</size>
 	<linearSmooth>true</linearSmooth>
 	<alignment>left</alignment>
 	<verticalAlignment>top</verticalAlignment>
@@ -1865,12 +2268,22 @@
 <image name="desc_cadre_gauche" extra="true">
 	<size>0.003125 0.237037</size>									
 	<pos>0.1630208 0.0490741</pos>									
+
+	<visible>false</visible>
 </image>
 
 <image name="desc_cadre_haut" extra="true">
-	<size>0.5552083 0.0037037</size>									
-	<pos>0.1661458 0.0490741</pos>	
+	<size>0.5552083 0.0055556</size>									
+	<pos>0.1661458 0.0483333</pos>
 </image>
+	
+	
+
+
+
+
+	
+	
 
 <image name="desc_cadre_bas" extra="true">
 	<size>0.5552083 0.0037037</size>									
@@ -1878,8 +2291,8 @@
 </image>
 
 <image name="desc_cadre_droit" extra="true">
-	<size>0.003125 0.2694444</size>									
-	<pos>0.7182292 0.0490741</pos>									
+	<size>0.003125 0.1072074</size>									
+	<pos>0.7182292 0.0483333</pos>
 </image>
 
 							
@@ -1889,51 +2302,19 @@
 
 
 <!-- Double bordure intérieure : desc -->
-	<image name="desc_interieur_gauche" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.1682292 0.0564815</pos>
-		<size>0.0010417 0.2546296</size>
-	</image>
-	<image name="desc_interieur_droit" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.7151042 0.0564815</pos>
-		<size>0.0010417 0.2546296</size>
-	</image>
-	<image name="desc_interieur_haut" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.1692708 0.0564815</pos>
-		<size>0.5458333 0.0018519</size>
-	</image>
-	<image name="desc_interieur_bas" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${infoColor}</color>
-		<origin>0 0</origin>
-		<zIndex>57</zIndex>
-		<opacity>0.6</opacity>
-		<pos>0.1692708 0.3092593</pos>
-		<size>0.5458333 0.0018519</size>
-	</image>
+	
+	
+	
+	
+	
+	
 
 <image name="desc_fond_black" extra="true">
 	<path>./../../art/divers/white.png</path>
-	<color>000000</color>
 	<origin>0 0</origin>
 	<zIndex>5</zIndex>
-	<opacity>0.7</opacity>
-	<size>0.55625 0.2675926</size>									
-	<pos>0.1640625 0.05</pos>									
+	<size>0.5520834 0.2609259</size>									
+	<pos>0.1661458 0.0538889</pos>
 </image>
 
 	
@@ -2592,6 +2973,82 @@
 
 
 
+
+<image name="cadre_droit" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.3185185</pos>
+ <size>0.0031250 0.0884815</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.0985185</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.7182292 0.2184444</pos>
+ <size>0.0031250 0.1000741</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.16302080 0.31481480</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+</image>
+<image name="collector_top_step" extra="true">
+ <path>${themePath}/art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.0325926</pos>
+ <size>0.003125 0.0212963</size>
+ <zIndex>57</zIndex>
+</image>
 </customView>
 
 
@@ -2651,8 +3108,13 @@
 </text>
 	
 
+<rating name="md_rating">
+	<pos>0.348 0.115</pos>
+	<size>0.1 0.03</size>
+</rating>
+
 <text name="genre_Id" extra="true">
-	<size>0.215 0.03</size>
+	<size>0.103 0.03</size>
 		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
 		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
 		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
@@ -2660,9 +3122,11 @@
 		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
 </text>
 	
+<image name="collector_title_separator" extra="true">
+    <size>0.268 0.000925926</size>
+</image>
+
 <text name="description_Id" extra="true">
-	<size>0.268 0.24</size>									
-	<pos>0.18 0.135</pos>	
 	<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
 	<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
 	<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
@@ -2683,16 +3147,26 @@
 <image name="desc_cadre_gauche" extra="true">
 	<size>0.003125 0.237037</size>									
 	<pos>0.1630208 0.0490741</pos>									
+
+	<visible>false</visible>
 </image>
 
 <image name="desc_cadre_haut" extra="true">
-	<size>0.3010417 0.0037037</size>									
-	<pos>0.1661458 0.0490741</pos>									
+	<size>0.3010417 0.0055556</size>									
+	<pos>0.1661458 0.0483333</pos>
 </image>
+	
+	
+
+
+
+
+	
+	
 
 <image name="desc_cadre_droit" extra="true">
-	<size>0.0036458 0.3342593</size>									
-	<pos>0.4635417 0.0490741</pos>									
+	<size>0.003125 0.1422074</size>									
+	<pos>0.4640625 0.0483333</pos>
 </image>
 
 <image name="desc_cadre_bas" extra="true">
@@ -2701,8 +3175,8 @@
 </image>
 
 <image name="desc_fond_black" extra="true">
-	<size>0.3010417 0.3305556</size>									
-	<pos>0.1640625 0.0509259</pos>									
+	<size>0.2979167 0.3257407</size>									
+	<pos>0.1661458 0.0538889</pos>
 </image>
 	
 	
@@ -2718,23 +3192,81 @@
 
 
 <!-- Double bordure intérieure : desc -->
-	<image name="desc_interieur_gauche" extra="true">
-		<pos>0.1682292 0.0564815</pos>
-		<size>0.0010417 0.3194444</size>
-	</image>
-	<image name="desc_interieur_droit" extra="true">
-		<pos>0.4609375 0.0564815</pos>
-		<size>0.0010417 0.3194444</size>
-	</image>
-	<image name="desc_interieur_haut" extra="true">
-		<pos>0.1692708 0.0564815</pos>
-		<size>0.2916667 0.0018519</size>
-	</image>
-	<image name="desc_interieur_bas" extra="true">
-		<pos>0.1692708 0.3740741</pos>
-		<size>0.2916667 0.0018519</size>
-	</image>
+	
+	
+	
+	
+	
+	
 
+
+<image name="cadre_droit" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.3833333</pos>
+ <size>0.0031250 0.0236667</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.1633333</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.4640625 0.2534444</pos>
+ <size>0.0031250 0.1298889</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.45781250 0.19054070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.45781250 0.19054070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.16302080 0.37962960</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+</image>
 </customView>
 
 
@@ -2829,6 +3361,11 @@
 
 
 <!-- Fond fanart uniquement dans le mode Fanart -->
+<image name="collector_fanart_overlay" extra="true">
+    <visible ifSubset="barType:fanart">true</visible>
+    <visible ifSubset="barType:classic|modern|artdeco|retro80s|scandinavian|steampunk">false</visible>
+</image>
+
 <image name="background-art, thumbnail-gamecarousel" extra="true">
 	<visible ifSubset="barType:fanart">true</visible>
 	<visible ifSubset="barType:classic|modern|artdeco|retro80s|scandinavian|steampunk">false</visible>
@@ -2959,8 +3496,17 @@
 <!-- Nouvel Encadrement de la zone Description -->
 	 
 	<image name="desc_cadre_droit" extra="true">
-		<h>0.2694444</h>									
-	</image>
+        <visible>false</visible>
+</image>
+<!-- Arcade : segment indépendant pour éviter la bordure héritée derrière le décrochement -->
+<image name="collector_arcade_right_upper" extra="true">
+        <path>./../../art/divers/white.png</path>
+        <color>${baseColor}</color>
+        <origin>0 0</origin>
+        <pos>0.7182292 0.0483333</pos>
+        <size>0.0031250 0.1072074</size>
+        <zIndex>57</zIndex>
+</image>
 	
 	<image name="desc_cadre_bas" extra="true">
 		<y>0.3148148</y>	
@@ -2968,14 +3514,10 @@
 	</image>
 	
 	<image name="desc_fond_black" extra="true">
-		<y>0.0527778</y>
-		<h>0.262037</h>
-	</image>
+		<y>0.0538889</y>
+		<h>0.2609259</h>
+</image>
 	
-	<text name="description_Id" extra="true">
-		<y>0.14</y>
-		<h>0.115</h>
-	</text>
 	
 	
 
@@ -2983,26 +3525,116 @@
 
 
 <!-- Double bordure intérieure : desc -->
-	<image name="desc_interieur_gauche" extra="true">
-		<pos>0.1682292 0.0564815</pos>
-		<size>0.0010417 0.2546296</size>
-	</image>
-	<image name="desc_interieur_droit" extra="true">
-		<pos>0.7151042 0.0564815</pos>
-		<size>0.0010417 0.2546296</size>
-	</image>
-	<image name="desc_interieur_haut" extra="true">
-		<pos>0.1692708 0.0564815</pos>
-		<size>0.5458333 0.0018519</size>
-	</image>
-	<image name="desc_interieur_bas" extra="true">
-		<pos>0.1692708 0.3092593</pos>
-		<size>0.5458333 0.0018519</size>
-	</image>
+	
+	
+	
+	
+	
+	
 
+
+<image name="cadre_droit" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.2611111</pos>
+ <pos ifHelpPrompts="false">0.1630208 0.3185185</pos>
+ <size>0.0031250 0.1458889</size>
+ <size ifHelpPrompts="false">0.0031250 0.0884815</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.0524074</size>
+ <size ifHelpPrompts="false">0.0008000 0.0985185</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.7182292 0.2184444</pos>
+ <size>0.0031250 0.0426667</size>
+ <size ifHelpPrompts="false">0.0031250 0.1000741</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.16302080 0.25740740</pos>
+ <pos ifHelpPrompts="false">0.16302080 0.31481480</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+</image>
 </customView>
 
 
 <include>./include/publishers.xml</include>
+
+<!-- Publisher : position fixe, au-dessus du fond -->
+<customView name="collector">
+    <image name="publisher_logo" extra="true">
+        <origin>0.5 0.5</origin>
+        <pos>${statsPublisherPos}</pos>
+        <maxSize>${statsPublisherMaxSize}</maxSize>
+        <offsetY>0</offsetY>
+        <zIndex>59</zIndex>
+        <opacity>1</opacity>
+        <storyboard event="open"/>
+        <storyboard event="activate"/>
+        <storyboard event="deactivate"/>
+    </image>
+    <text name="publisher_text" extra="true">
+        <origin>0.5 0.5</origin>
+        <pos>${statsPublisherPos}</pos>
+        <size>${statsPublisherTextSize}</size>
+        <alignment>center</alignment>
+        <offsetY>0</offsetY>
+        <zIndex>59</zIndex>
+        <opacity>1</opacity>
+        <storyboard event="open"/>
+        <storyboard event="activate"/>
+        <storyboard event="deactivate"/>
+    </text>
+</customView>
 
 </theme>

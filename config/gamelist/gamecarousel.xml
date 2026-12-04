@@ -3,8 +3,7 @@ Theme: Animatix-DX for Retrobat / Batocera / Emuelec
 author: Snapouille
 license: creative commons CC-BY-NC-SA
 originally based on: "carbon"
--->
-<theme>
+--><theme>
 <formatVersion>7</formatVersion>
 
 
@@ -69,9 +68,7 @@ originally based on: "carbon"
 	
 <!-- les ICONES du gameinfobar en md  -->
 <!-- il ne faut pas mettre de extra="true" sinon ça bug -->
-<image name="md_manual,md_nomanual, md_map, md_nomap
-			 md_savestate, md_nosavestate, md_kidgame, md_notkidgame
-			 md_cheevos, md_notcheevos, md_hidden">
+<image name="md_manual,md_nomanual, md_map, md_nomap     md_savestate, md_nosavestate, md_kidgame, md_notkidgame     md_cheevos, md_notcheevos, md_hidden">
 	<origin>0.5 0.5</origin>
 	<maxSize>0.02 0.03</maxSize>
 	<color>dddddd</color>
@@ -199,7 +196,7 @@ originally based on: "carbon"
 	<rotation>90</rotation>
 	  <storyboard>
 		<animation property="scale" from="0" to="0.55" begin="" duration="300" mode="Linear"/>
-		<animation property="offsetY"  to="0.03" begin="5000" duration="500" autoreverse="true" mode="Linear"/>
+		<animation property="offsetY" to="0.03" begin="5000" duration="500" autoreverse="true" mode="Linear"/>
 	  </storyboard>
 </image>
 
@@ -217,7 +214,7 @@ originally based on: "carbon"
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
 
 <!-- Encadrement des stats sur les jeux -->
-<image name="cadre_gauche, cadre_droit, cadre_haut, cadre_bas, AngleCadre">
+<image name="cadre_gauche, cadre_droit, cadre_haut, cadre_bas">
 	<path>./../../art/divers/white.png</path>
 	<color>${baseColor}</color>
 	<origin>0 0</origin>
@@ -225,44 +222,76 @@ originally based on: "carbon"
 </image>
  
 <image name="cadre_gauche" extra="true">
-    <pos>0.0268 0.09</pos>
-    <size>0.0031 0.315</size>
+ <path>${themePath}/art/divers/collector_stats_left_b.png</path>
+ <pos>0.026800000 0.032592600</pos>
+ <size>0.033333333 0.374074074</size>
+ <linearSmooth>true</linearSmooth>
+ <zIndex>58</zIndex>
 </image>
 
 <image name="cadre_droit" extra="true">
-    <pos>0.163 0.09</pos>
-    <size>0.0031 0.315</size>
+    <pos>0.1630208 0.3185185</pos>
+    <size>0.003125 0.0884815</size>
 </image>
 
 <image name="cadre_haut" extra="true">
-    <pos>0.0268 0.09</pos>
-    <size>0.1394 0.006</size>
+ <pos>0.060133333 0.032592600</pos>
+ <size>0.106066667 0.005555556</size>
 </image>
+	
+	
+
+
+
+
+	
+	
 
 <image name="cadre_bas" extra="true">
-    <pos>0.0268 0.401</pos>
-    <size>0.1394 0.006</size>
+ <pos>0.060133333 0.401111119</pos>
+ <size>0.106066667 0.005555556</size>
+</image>
+
+	<image name="collector_stats_left_opening_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0.5 0.5</origin>
+ <pos>0.030966667 0.219629637</pos>
+ <size>0.00937500 0.06290370</size>
+ <rotation>180</rotation>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="stats_fond_black" extra="true">
+ <path>${themePath}/art/divers/collector_stats_background_white.png</path>
+ <origin>0 0</origin>
+ <pos>0.026800000 0.032592600</pos>
+ <size>0.139345800 0.374074074</size>
+ <linearSmooth>true</linearSmooth>
+ <zIndex>5</zIndex>
+</image>
+
+<image name="stats_separateur_1" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <opacity>0.25</opacity>
+    <origin>0 0</origin>
+    <pos>0.040 ${statsSeparator1Y}</pos>
+    <size>0.113 0.0009259</size>
+    <zIndex>57</zIndex>
+</image>
+<image name="stats_separateur_2" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <opacity>0.25</opacity>
+    <origin>0 0</origin>
+    <pos>0.040 ${statsSeparator2Y}</pos>
+    <size>0.113 0.0009259</size>
+    <zIndex>57</zIndex>
 </image>
 
 <!-- Angle du Cadre -->
-<image name="AngleCadre" extra="static">
-    <origin>0.5 0.5</origin>
-    <size>0.0302083 0.0546296</size>
-    <pos>0.0418667 0.3791667</pos>
-    <path>./../../art/divers/AngleCadre.png</path>
-</image> 
-
-	
 <!-- Quadrillage au niveau des metadata (Nombre de parties, Dernier jeu, ...)  -->
-<image name="info_background" extra="true">
-	 <origin>0 0</origin>
-	 <pos>0.03 0.09</pos>
-	 <size>0.135 0.311</size>
-	 <tile>true</tile>
-	 <path>./../../art/divers/bg_square.png</path>
-	 <zIndex>10</zIndex>
-</image>
-  
 <!-- LABEL des metadata (Nombre de parties, dernier jeu, ...) -->
 <text name="md_lbl_playcount, md_lbl_lastplayed, md_lbl_gametime">
 	<size>0.115 0.03</size>
@@ -273,15 +302,15 @@ originally based on: "carbon"
 </text>
 
 <text name="md_lbl_playcount">
-	<pos>0.04 0.105</pos>
+	<pos>0.04 ${statsLabel1Y}</pos>
 </text>
 
 <text name="md_lbl_lastplayed">
-	<pos>0.04 0.178</pos>
+	<pos>0.04 ${statsLabel2Y}</pos>
 </text>
 
 <text name="md_lbl_gametime">
-	<pos>0.04 0.255</pos>
+	<pos>0.04 ${statsLabel3Y}</pos>
 </text>
 
 <text name="md_lbl_players">
@@ -298,7 +327,7 @@ originally based on: "carbon"
 </text>
 
 <text name="md_playcount">
-	<pos>0.035 0.135</pos>
+	<pos>0.035 0.158888889</pos>
 		<storyboard event="open">
 			<animation property="color" to="FFFF00" begin="3000" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="scale" to="1.5" begin="3000" duration="250" autoreverse="true" mode="linear"/>
@@ -315,7 +344,7 @@ originally based on: "carbon"
 </text>
 
 <datetime name="md_lastplayed">
-	<pos>0.035 0.208</pos>
+	<pos>0.035 0.227444444</pos>
 		<storyboard event="open">
 			<animation property="color" to="FFFF00" begin="4000" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
@@ -328,7 +357,7 @@ originally based on: "carbon"
 </datetime>
 
 <text name="md_gametime">
-	<pos>0.035 0.285</pos>	
+	<pos>0.035 0.296000</pos>	
 		<storyboard event="open">
 			<animation property="color" to="FFFF00" begin="5000" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
@@ -344,7 +373,7 @@ originally based on: "carbon"
 	<origin>0.5 0.5</origin>
 	<fontPath>./../../art/fonts/players_snap.ttf</fontPath>
 	<size>0.123 0.103</size>
-	<pos>0.093 0.36</pos>
+	<pos>${statsPlayersPos}</pos>
 	<alignment>right</alignment>
 	<fontSize>0.043</fontSize>
 	<color>dddddd</color>
@@ -362,163 +391,9 @@ originally based on: "carbon"
 
 
 <!-- Barre and Round en dessous cadre stats -->
-<image name="BarAndRound" extra="static">
-	<origin>0.5 0.5</origin>									
-	<size>0.0510417 0.312963</size>									
-	<path>./../../art/divers/BarAndRound.png</path>
-	<color>${baseColor}</color>
-	<zIndex>7</zIndex>
-	<opacity>0</opacity>
-	<pos>0.0765625 0.289</pos>	
-	<storyboard event="open">
-		<animation property="y" to="0.2481481" duration="1" mode="linear"/>
-		<animation property="x" to="0.0554167" duration="1" mode="linear"/>
-		<animation property="opacity" to="1" begin="500" duration="10" mode="linear"/>
-		<animation property="y" to="0.289" begin="500" duration="200" mode="linear"/>
-		<animation property="x" to="0.0765625" begin="700" duration="300" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetX" to="-0.005" duration="50" autoreverse="true" mode="linear"/>
-		<animation property="opacity" to="1" duration="10" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>
-</image>
-
 <!-- Animation barre diagonales -->
 <!-- Diago de base qui s'affiche que à l'ouverture -->
-<image name="diagobase1, diagobase2, diagobase3, diagobase4, diagobase5, diagoyellow1, diagoyellow2, diagoyellow3, diagoyellow4, diagoyellow5">
-	<path>./../../art/divers/diago.png</path>
-	<flipX>true</flipX>
-	<origin>0.5 0.5</origin>					
-	<size>0.015625 0.0259259</size>									
-	<color>${baseColor}</color>
-	<zIndex>13</zIndex>
-	<opacity>0</opacity>
-</image>
-
-<image name="diagobase1" extra="static">
-	<pos>0.1192708 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="800" duration="100" mode="linear"/>
-	</storyboard>
-</image>
-
-<image name="diagobase2" extra="static">
-	<pos>0.1348958 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="900" duration="100" mode="linear"/>
-	</storyboard>
-</image>
-
-<image name="diagobase3" extra="static">
-	<pos>0.1505208 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1000" duration="100" mode="linear"/>
-	</storyboard>
-</image>
-
-<image name="diagobase4" extra="static">
-	<pos>0.1661458 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1100" duration="100" mode="linear"/>
-	</storyboard>
-</image>
-
-<image name="diagobase5" extra="static">
-	<pos>0.1817708 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1200" duration="100" mode="linear"/>
-	</storyboard>
-</image>
-
 <!-- Diago qui clignote à chaque changement -->
-<image name="diagoyellow1" extra="static">
-	<pos>0.1192708 0.4324074</pos>
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1400" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1900" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="100" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="700" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
-
-<image name="diagoyellow2" extra="static">
-	<pos>0.1348958 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1500" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2000" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="200" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="800" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
-
-<image name="diagoyellow3" extra="static">
-	<pos>0.1505208 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1600" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2100" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="300" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="900" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
-
-<image name="diagoyellow4" extra="static">
-	<pos>0.1661458 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1700" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2200" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="400" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1000" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
-
-<image name="diagoyellow5" extra="static">
-	<pos>0.1817708 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1800" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2300" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="500" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1100" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
-
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
 <!--   LOGOS PUBLISHERS    -->
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
@@ -531,32 +406,11 @@ originally based on: "carbon"
 </text>
 
 <image name="publisher_logo" extra="true">
-	<maxSize>0.0822917 0.0564815</maxSize>									
-	<verticalAlignment>bottom</verticalAlignment>
-	<horizontalAlignment>right</horizontalAlignment>
-	<storyboard event="open">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="1" mode="linear"/>
-	</storyboard>
 </image>
 
 	
 <!-- on affiche le publisher en texte si on trouve pas de logo -->
 <text name="publisher_text" extra="true">
-	<storyboard event="open">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="1" mode="linear"/>
-	</storyboard>
 </text>	
 
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
@@ -595,25 +449,7 @@ originally based on: "carbon"
 
 
 <!-- Système nécessitant un bureau plus profond -->
-<image name="bureau" if="${system.theme} == 'amstradcpc' 
-					|| 	 ${system.theme} == 'amiga' 
-					|| 	 ${system.theme} == 'amiga500' 
-					|| 	 ${system.theme} == 'amiga1200' 
-					|| 	 ${system.theme} == 'amiga4000' 
-					|| 	 ${system.theme} == 'amigademos' 
-					|| 	 ${system.theme} == 'atari8bit' 
-					|| 	 ${system.theme} == 'atari800' 
-					|| 	 ${system.theme} == 'atari5200' 
-					|| 	 ${system.theme} == 'bbcmicro' 
-					|| 	 ${system.theme} == 'electron' 
-					|| 	 ${system.theme} == 'msx1' 
-					|| 	 ${system.theme} == 'msx' 
-					|| 	 ${system.theme} == 'camplynx' 
-					|| 	 ${system.theme} == 'dreamcast' 
-					|| 	 ${system.theme} == 'fm7' 
-					|| 	 ${system.theme} == 'thomson' 
-					|| 	 ${system.theme} == 'x1' 
-					|| 	 ${system.theme} == 'pet'" extra="true">
+<image name="bureau" if="${system.theme} == 'amstradcpc'       ||   ${system.theme} == 'amiga'       ||   ${system.theme} == 'amiga500'       ||   ${system.theme} == 'amiga1200'       ||   ${system.theme} == 'amiga4000'       ||   ${system.theme} == 'amigademos'       ||   ${system.theme} == 'atari8bit'       ||   ${system.theme} == 'atari800'       ||   ${system.theme} == 'atari5200'       ||   ${system.theme} == 'bbcmicro'       ||   ${system.theme} == 'electron'       ||   ${system.theme} == 'msx1'       ||   ${system.theme} == 'msx'       ||   ${system.theme} == 'camplynx'       ||   ${system.theme} == 'dreamcast'       ||   ${system.theme} == 'fm7'       ||   ${system.theme} == 'thomson'       ||   ${system.theme} == 'x1'       ||   ${system.theme} == 'pet'" extra="true">
 	<path ifSubset="deskType:wood1">${themePath}/art/desk/wood1-wide.png</path>
 	<path ifSubset="deskType:wood2">${themePath}/art/desk/wood2-wide.png</path>
 	<path ifSubset="deskType:wood3">${themePath}/art/desk/wood3-wide.png</path>
@@ -639,14 +475,7 @@ originally based on: "carbon"
 
 
 <!-- Système nécessitant un bureau très profond -->
-<image name="bureau" if="${system.theme} == 'atarist' 
-					|| 	 ${system.theme} == 'c20' 
-					|| 	 ${system.theme} == 'c64' 
-					|| 	 ${system.theme} == 'c128' 
-					|| 	 ${system.theme} == 'cplus4' 
-					|| 	 ${system.theme} == 'msx2' 
-					|| 	 ${system.theme} == 'msx2+' 
-					|| 	 ${system.theme} == 'msxturbor'" extra="true">
+<image name="bureau" if="${system.theme} == 'atarist'       ||   ${system.theme} == 'c20'       ||   ${system.theme} == 'c64'       ||   ${system.theme} == 'c128'       ||   ${system.theme} == 'cplus4'       ||   ${system.theme} == 'msx2'       ||   ${system.theme} == 'msx2+'       ||   ${system.theme} == 'msxturbor'" extra="true">
 	<path ifSubset="deskType:wood1">${themePath}/art/desk/wood1-wide.png</path>
 	<path ifSubset="deskType:wood2">${themePath}/art/desk/wood2-wide.png</path>
 	<path ifSubset="deskType:wood3">${themePath}/art/desk/wood3-wide.png</path>
@@ -786,12 +615,12 @@ originally based on: "carbon"
 <!-- animation des figurines  -->
 <image name="figurines,shadow_figurines" ifSubset="figurineAnimation:yes">
 	<storyboard event="activate" repeatAt="10">
-		<animation property="offsetY"  	to="-0.02" 	begin="6000"  duration="300" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="-3" 	begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="3" 		begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="-3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-		<animation property="offsetX"  	to="0.01"   begin="12000" duration="400" mode="Bump" autoreverse="true"/>
+		<animation property="offsetY" to="-0.02" begin="6000" duration="300" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="-3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="-3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+		<animation property="offsetX" to="0.01" begin="12000" duration="400" mode="Bump" autoreverse="true"/>
 	</storyboard>
 	<storyboard event="deactivate">
 		<animation property="opacity" to="0" duration="1" mode="linear"/>
@@ -921,8 +750,8 @@ originally based on: "carbon"
 	<default>${themePath}/system/${system.theme}/background.jpg</default>
 	<default>${themePath}/system/${system.theme}/background-grid.jpg</default>
 		<storyboard ifSubset="backgroundMove:yes" repeat="forever">
-				<animation property="scale" from="1.2" to="1.1" duration="15000" autoreverse="true" mode="easeInOut" />
-				<animation property="offsetX" to="-0.05" duration="15000" autoreverse="true" mode="easeInOut" />
+				<animation property="scale" from="1.2" to="1.1" duration="15000" autoreverse="true" mode="easeInOut"/>
+				<animation property="offsetX" to="-0.05" duration="15000" autoreverse="true" mode="easeInOut"/>
 		</storyboard>
 </image>
 	
@@ -1104,9 +933,9 @@ originally based on: "carbon"
 		<logoRotation ifSubset="wheelshape:curved,logos.displayed:eleven">-4.5</logoRotation>
 		<logoRotation ifSubset="wheelshape:curved,logos.displayed:thirteen">-3.5</logoRotation>
 		
-		<pos 				ifSubset="wheelshape:vertical">0.787 0</pos>
+		<pos ifSubset="wheelshape:vertical">0.787 0</pos>
 		<logoRotationOrigin ifSubset="wheelshape:vertical">100 0</logoRotationOrigin>
-		<logoAlignment 		ifSubset="wheelshape:vertical">left</logoAlignment>	
+		<logoAlignment ifSubset="wheelshape:vertical">left</logoAlignment>	
 		
 		<logoRotation ifSubset="wheelshape:vertical,logos.displayed:auto">-0.38</logoRotation>
 		<logoRotation ifSubset="wheelshape:vertical,logos.displayed:five">-0.55</logoRotation>
@@ -1261,7 +1090,7 @@ originally based on: "carbon"
 
 
 <!-- Affiche le nom du system -->
-<text name="WhatSystemGAME" extra="static">
+<text name="WhatSystemGAME" if="{system.sortedBy} == 'Collections'" extra="static">
 	<origin>0.5 0.5</origin>									
 	<size>0.4 0.03</size>									
 	<pos>0.5 0.0335</pos>
@@ -1343,14 +1172,36 @@ originally based on: "carbon"
 		</storyboard>
 </text>
 
+<image name="gamecarousel_title_separator" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <origin>0 0</origin>
+    <pos>0.18 0.134</pos>
+    <size>0.565 0.000925926</size>
+    <opacity>0.4</opacity>
+    <zIndex>57</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open">
+			<animation enabled="exists({game:cartridge})" property="w" to="0.37" begin="1300" duration="450" mode="EaseInOut"/>
+		</storyboard>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext">     
+			<animation enabled="exists({game:cartridge})" property="w" to="0.37" begin="1300" duration="450" mode="EaseInOut"/>
+		</storyboard>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev">     
+			<animation enabled="exists({game:cartridge})" property="w" to="0.37" begin="1300" duration="450" mode="EaseInOut"/>
+		</storyboard>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext">
+			<animation property="opacity" to="0" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev">
+			<animation property="opacity" to="0" duration="1" mode="linear"/>
+		</storyboard>
+</image>
+
 <text name="description_Id" extra="true">
 	<text>{game:desc}</text>
 	<origin>0 0</origin>
 	<color>928e94D0</color>
-	<fontSize>0.021</fontSize>
 	<fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
-	<pos>0.18 0.146</pos>
-	<size>0.565 0.15</size>
 	<linearSmooth>true</linearSmooth>
 	<alignment>left</alignment>
 	<verticalAlignment>top</verticalAlignment>
@@ -1373,21 +1224,21 @@ originally based on: "carbon"
 </text>
 	
 <!-- Encadrement de la zone Description -->
-<image name="desc_cadre_gauche, desc_cadre_droit, desc_cadre_haut, desc_cadre_bas">
+<image name="gc_modern_desc_cadre_gauche, gc_modern_desc_cadre_droit, gc_modern_desc_cadre_haut, gc_modern_desc_cadre_bas">
 	<path>./../../art/divers/white.png</path>
 	<color>${baseColor}</color>
 	<origin>0 0</origin>
 	<zIndex>57</zIndex>
 </image>
  
-<image name="desc_cadre_gauche" extra="true">
+<image name="gc_modern_desc_cadre_gauche" extra="true">
 	<size>0.003125 0.237037</size>									
 	<pos>0.1630208 0.0490741</pos>									
-</image>
+<visible>false</visible></image>
 
-<image name="desc_cadre_haut" extra="true">
-	<size>0.5952083 0.0037037</size>									
-	<pos>0.1661458 0.0490741</pos>	
+<image name="gc_modern_desc_cadre_haut" extra="true">
+	<size>0.5952083 0.0055556</size>									
+	<pos>0.1661458 0.0483333</pos>	
 		<storyboard ifSubset="cartridgeDisplay:Show" event="open">
 			<animation enabled="exists({game:cartridge})" property="w" to="0.3984375" begin="1300" duration="450" mode="EaseInOut"/>
 		</storyboard>
@@ -1405,7 +1256,7 @@ originally based on: "carbon"
 		</storyboard>
 </image>
 
-<image name="desc_cadre_bas" extra="true">
+<image name="gc_modern_desc_cadre_bas" extra="true">
 	<size>0.5952083 0.0037037</size>									
 	<pos>0.1661458 0.3148148</pos>									
 		<storyboard ifSubset="cartridgeDisplay:Show" event="open">
@@ -1425,9 +1276,9 @@ originally based on: "carbon"
 		</storyboard>
 </image>
 
-<image name="desc_cadre_droit" extra="true">
-	<size>0.003125 0.2694444</size>									
-	<pos>0.7582292 0.0490741</pos>									
+<image name="gc_modern_desc_cadre_droit" extra="true">
+	<size>0.003125 0.107207400</size>									
+	<pos>0.758229200 0.0483333</pos>									
 		<storyboard ifSubset="cartridgeDisplay:Show" event="open">
 			<animation enabled="exists({game:cartridge})" property="x" to="0.5614583" begin="1300" duration="450" mode="EaseInOut"/>
 		</storyboard>
@@ -1446,22 +1297,22 @@ originally based on: "carbon"
 </image>
 
 							
-<image name="desc_fond_black" extra="true">
+<image name="gc_modern_desc_fond_black" extra="true">
 	<path>./../../art/divers/white.png</path>
-	<color>000000</color>
+	
 	<origin>0 0</origin>
 	<zIndex>5</zIndex>
-	<opacity>0.7</opacity>
-	<size>0.59625 0.2675926</size>									
-	<pos>0.1640625 0.05</pos>									
+	
+	<size>0.5920834 0.2609259</size>									
+	<pos>0.1661458 0.0538889</pos>									
 		<storyboard ifSubset="cartridgeDisplay:Show" event="open">
-			<animation enabled="exists({game:cartridge})" property="w" to="0.3989583" begin="1300" duration="450" mode="EaseInOut"/>
+			<animation enabled="exists({game:cartridge})" property="w" to="0.3953125" begin="1300" duration="450" mode="EaseInOut"/>
 		</storyboard>
 		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext">     
-			<animation enabled="exists({game:cartridge})" property="w" to="0.3989583" begin="1300" duration="450" mode="EaseInOut"/>
+			<animation enabled="exists({game:cartridge})" property="w" to="0.3953125" begin="1300" duration="450" mode="EaseInOut"/>
 		</storyboard>
 		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev">     
-			<animation enabled="exists({game:cartridge})" property="w" to="0.3989583" begin="1300" duration="450" mode="EaseInOut"/>
+			<animation enabled="exists({game:cartridge})" property="w" to="0.3953125" begin="1300" duration="450" mode="EaseInOut"/>
 		</storyboard>      
 		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext">
 			<animation property="opacity" to="0" duration="1" mode="linear"/>
@@ -1509,19 +1360,7 @@ originally based on: "carbon"
 	
 	
 	<!-- Système avec un CD taille normale qui tourne -->
-	<image name="cartridge_ID" if="${system.theme} == '3do' || 
-								   ${system.theme} == 'daphne' ||								   
-								   ${system.theme} == 'gc' || 				   
-								   ${system.theme} == 'naomi' ||
-								   ${system.theme} == 'naomi2' ||
-								   ${system.theme} == 'ps2' || 
-								   ${system.theme} == 'ps3' || 
-								   ${system.theme} == 'singe' ||	
-								   ${system.theme} == 'triforce' || 
-								   ${system.theme} == 'wii' || 
-								   ${system.theme} == 'wiiu' || 
-								   ${system.theme} == 'xbox' || 
-								   ${system.theme} == 'xbox360' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == '3do' ||             ${system.theme} == 'daphne' ||                       ${system.theme} == 'gc' ||                    ${system.theme} == 'naomi' ||            ${system.theme} == 'naomi2' ||            ${system.theme} == 'ps2' ||             ${system.theme} == 'ps3' ||             ${system.theme} == 'singe' ||             ${system.theme} == 'triforce' ||             ${system.theme} == 'wii' ||             ${system.theme} == 'wiiu' ||             ${system.theme} == 'xbox' ||             ${system.theme} == 'xbox360' " extra="true">
 		<origin>0.5 0.5</origin>
 		<pos>0.6875 0.153</pos>
 		<maxSize>0.26845 0.26845</maxSize>
@@ -1553,21 +1392,7 @@ originally based on: "carbon"
     </image>
 	
 	<!-- Système avec un CD taille normale qui tourne -->
-	<image name="cartridge_ID" if="${system.theme} == 'amigacd32' || 
-								   ${system.theme} == 'amigacdtv' || 
-								   ${system.theme} == 'atarijaguarcd' || 
-								   ${system.theme} == 'cdi' ||
-								   ${system.theme} == 'dreamcast' || 
-								   ${system.theme} == 'fmtowns' || 								   
-								   ${system.theme} == 'neogeocd' || 
-								   ${system.theme} == 'pce-cd' || 
-								   ${system.theme} == 'pcfx' || 
-								   ${system.theme} == 'psx' || 
-								   ${system.theme} == 'saturn' || 
-								   ${system.theme} == 'segacd' || 
-								   ${system.theme} == 'megacd' || 
-								   ${system.theme} == 'snes-msu1' || 
-								   ${system.theme} == 'windows' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'amigacd32' ||             ${system.theme} == 'amigacdtv' ||             ${system.theme} == 'atarijaguarcd' ||             ${system.theme} == 'cdi' ||            ${system.theme} == 'dreamcast' ||             ${system.theme} == 'fmtowns' ||                        ${system.theme} == 'neogeocd' ||             ${system.theme} == 'pce-cd' ||             ${system.theme} == 'pcfx' ||             ${system.theme} == 'psx' ||             ${system.theme} == 'saturn' ||             ${system.theme} == 'segacd' ||             ${system.theme} == 'megacd' ||             ${system.theme} == 'snes-msu1' ||             ${system.theme} == 'windows' " extra="true">
 		<origin>0.5 0.5</origin>
 		<pos>0.6875 0.153</pos>
 		<maxSize>0.28392 0.28392</maxSize>
@@ -1602,12 +1427,12 @@ originally based on: "carbon"
 	<!--====-->
 
 		<!-- Adventure Vision -->
-	<image name="cartridge_ID"  if="${system.theme} == 'advision' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'advision' " extra="true">
 		<maxSize>0.188689 0.091085</maxSize>						
     </image>
 	
 		<!-- ScummVM -->
-	<image name="cartridge_ID"  if="${system.theme} == 'scummvm' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'scummvm' " extra="true">
 		<maxSize>0.28392 0.27</maxSize>
     </image>
 		
@@ -1617,45 +1442,23 @@ originally based on: "carbon"
     </image>
 	
 		<!-- Commodore VIC-20 -->
-	<image name="cartridge_ID"  if="${system.theme} == 'c20' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'c20' " extra="true">
 		<maxSize>0.279543 0.158877</maxSize>						
     </image>
 	
 		<!-- WonderSwan / WonderSwan Color -->
-	<image name="cartridge_ID" if="${system.theme} == 'wonderswan' ||
-								   ${system.theme} == 'wonderswancolor' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'wonderswan' ||            ${system.theme} == 'wonderswancolor' " extra="true">
 		<maxSize>0.21 0.15</maxSize>									
     </image>
 		
 		<!-- AMSTRAD CPC / Acorn Electron / Astrocade / Atom / BBC Micro / Camputers Lynx / Commodore PET / Laser 310 / Sharp X1 / ZX81 /
 		MSX TURBOR / MSX / MSX 1 / MSX 2 / MSX 2+ / ADAM / COLECOVISION / ZX SPECTRUM / COMMODORE 128 / COMMODORE 64 / COMMODORE PLUS 4 / Casio PV-1000 -->
-	<image name="cartridge_ID" if="${system.theme} == 'amstradcpc' ||
-								   ${system.theme} == 'electron' ||
-								   ${system.theme} == 'astrocade' ||
-								   ${system.theme} == 'atom' ||
-								   ${system.theme} == 'bbcmicro' ||
-								   ${system.theme} == 'camplynx' ||
-								   ${system.theme} == 'pet' ||
-								   ${system.theme} == 'laser310' ||
-								   ${system.theme} == 'x1' ||
-								   ${system.theme} == 'zx81' ||
-								   ${system.theme} == 'adam' ||	
-								   ${system.theme} == 'colecovision' ||
-								   ${system.theme} == 'zxspectrum' ||		
-								   ${system.theme} == 'c128' ||
-								   ${system.theme} == 'c64' ||
-								   ${system.theme} == 'cplus4' ||
-								   ${system.theme} == 'pv1000' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'amstradcpc' ||            ${system.theme} == 'electron' ||            ${system.theme} == 'astrocade' ||            ${system.theme} == 'atom' ||            ${system.theme} == 'bbcmicro' ||            ${system.theme} == 'camplynx' ||            ${system.theme} == 'pet' ||            ${system.theme} == 'laser310' ||            ${system.theme} == 'x1' ||            ${system.theme} == 'zx81' ||            ${system.theme} == 'adam' ||             ${system.theme} == 'colecovision' ||            ${system.theme} == 'zxspectrum' ||              ${system.theme} == 'c128' ||            ${system.theme} == 'c64' ||            ${system.theme} == 'cplus4' ||            ${system.theme} == 'pv1000' " extra="true">
 		<maxSize>0.185 0.236600</maxSize>	<!-- VALEURS VOLONTAIREMENT INVERSEES -->					
     </image>
 	
 		<!-- MSX / MSX 1 / MSX 2 / MSX 2+  -->
-	<image name="cartridge_ID" if="${system.theme} == 'msxturbor' ||	
-								   ${system.theme} == 'fm7' ||	
-								   ${system.theme} == 'msx' ||	
-								   ${system.theme} == 'msx1' ||	
-								   ${system.theme} == 'msx2' ||	
-								   ${system.theme} == 'msx2+' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'msxturbor' ||             ${system.theme} == 'fm7' ||             ${system.theme} == 'msx' ||             ${system.theme} == 'msx1' ||             ${system.theme} == 'msx2' ||             ${system.theme} == 'msx2+' " extra="true">
 		<pos>0.625 0.153</pos>
 		<maxSize>0.185 0.19</maxSize>						
     </image>
@@ -1663,11 +1466,7 @@ originally based on: "carbon"
 	
 	
 		<!-- MASTER SYSTEM / MEGADRIVE / Tutor / MSU-MD / TI-99 -->
-	<image name="cartridge_ID"  if="${system.theme} == 'mastersystem' ||
-								    ${system.theme} == 'megadrive' ||	
-									${system.theme} == 'tutor' ||	
-									${system.theme} == 'msu-md' ||
-									${system.theme} == 'ti99' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'mastersystem' ||             ${system.theme} == 'megadrive' ||           ${system.theme} == 'tutor' ||           ${system.theme} == 'msu-md' ||          ${system.theme} == 'ti99' " extra="true">
 		<maxSize>0.28 0.19</maxSize>									
     </image>
 	
@@ -1677,24 +1476,22 @@ originally based on: "carbon"
     </image>
 	
 		<!-- N64 -->
-	<image name="cartridge_ID"  if="${system.theme} == 'n64' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'n64' " extra="true">
 		<maxSize>0.256159 0.169153</maxSize>						
     </image>
 	
 		<!-- SNES -->
-	<image name="cartridge_ID"  if="${system.theme} == 'snes' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'snes' " extra="true">
 		<maxSize>0.262922 0.178042</maxSize>						
     </image>
 	
 		<!-- SATELLAVIEW -->
-	<image name="cartridge_ID"  if="${system.theme} == 'satellaview'	" extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'satellaview' " extra="true">
 		<maxSize>0.1533656943 0.2431768794</maxSize>						
     </image>
 	
 		<!-- Color Computer / Super A'Can / Interton VC 4000 -->
-	<image name="cartridge_ID"  if="${system.theme} == 'coco' ||
-								    ${system.theme} == 'supracan' ||	
-									${system.theme} == 'vc4000' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'coco' ||             ${system.theme} == 'supracan' ||           ${system.theme} == 'vc4000' " extra="true">
 		<maxSize>0.247010 0.173822</maxSize>									
     </image>
 	
@@ -1704,66 +1501,63 @@ originally based on: "carbon"
     </image>
 	
 		<!-- Neo-Geo Pocket / Neo-Geo Pocket Color -->
-	<image name="cartridge_ID"  if="${system.theme} == 'ngp' ||	
-									${system.theme} == 'ngpc' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'ngp' ||           ${system.theme} == 'ngpc' " extra="true">
 		<maxSize>0.168775 0.141834</maxSize>									
     </image>
 	
 		<!-- JAGUAR -->
-	<image name="cartridge_ID"  if="${system.theme} == 'atarijaguar' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'atarijaguar' " extra="true">
 		<maxSize>0.240652 0.198292</maxSize>						
     </image>
 	
 		<!-- Pokémon Mini -->
-	<image name="cartridge_ID"  if="${system.theme} == 'pokemini' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'pokemini' " extra="true">
 		<maxSize>0.119601 0.115981</maxSize>						
     </image>
 	
 		<!-- Game.com -->
-	<image name="cartridge_ID"  if="${system.theme} == 'gamecom' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'gamecom' " extra="true">
 		<maxSize>0.141112 0.134073</maxSize>						
     </image>
 	
 		<!-- Game Master -->
-	<image name="cartridge_ID"  if="${system.theme} == 'gmaster' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'gmaster' " extra="true">
 		<maxSize>0.159409 0.143143</maxSize>						
     </image>
 	
 		<!-- Game Pocket Computer -->
-	<image name="cartridge_ID"  if="${system.theme} == 'gamepock' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'gamepock' " extra="true">
 		<maxSize>0.179851 0.168335</maxSize>						
     </image>
 
 		<!-- Epoch Super Cassette Vision / Virtual Boy -->
-	<image name="cartridge_ID" if="${system.theme} == 'scv' ||
-								   ${system.theme} == 'virtualboy' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'scv' ||            ${system.theme} == 'virtualboy' " extra="true">
 		<maxSize>0.194361 0.181691</maxSize>									
     </image>
 		
 		<!-- ATOMISWAVE -->
-	<image name="cartridge_ID"  if="${system.theme} == 'atomiswave' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'atomiswave' " extra="true">
 		<maxSize>0.234234 0.217672</maxSize>								
     </image>
 		
 		<!-- Atari 5200 -->
-	<image name="cartridge_ID"  if="${system.theme} == 'atari5200' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'atari5200' " extra="true">
 		<maxSize>0.250638 0.232736</maxSize>								
     </image>
 		
 		<!-- Supervision -->
-	<image name="cartridge_ID"  if="${system.theme} == 'supervision' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'supervision' " extra="true">
 		<pos>0.62 0.14</pos>
 		<maxSize>0.169248 0.173771</maxSize>								
     </image>
 	
 		<!-- PSP / GAME GEAR -->
-	<image name="cartridge_ID" if="${system.theme} == 'psp' ||
-								   ${system.theme} == 'gamegear' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'psp' ||            ${system.theme} == 'gamegear' " extra="true">
 		<maxSize>0.184233 0.184233</maxSize>									
     </image>
 		
 		<!-- Socrates -->
-	<image name="cartridge_ID"  if="${system.theme} == 'socrates' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'socrates' " extra="true">
 		<maxSize>0.193223 0.193223</maxSize>								
     </image>
 	
@@ -1778,19 +1572,12 @@ originally based on: "carbon"
     </image>
 
 		<!-- V.Smile / GX4000 -->
-	<image name="cartridge_ID" if="${system.theme} == 'vsmile' ||
-								   ${system.theme} == 'gx4000' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'vsmile' ||            ${system.theme} == 'gx4000' " extra="true">
 		<maxSize>0.204422 0.208662</maxSize>									
     </image>
 	
 		<!-- Amiga AGA / AMIGA / Amiga OCS/ECS / Archimedes / Atari ST / Macintosh / SAM Coupé -->
-	<image name="cartridge_ID"  if="${system.theme} == 'amiga' ||
-									${system.theme} == 'amiga1200' ||	
-									${system.theme} == 'amiga500' ||	
-									${system.theme} == 'archimedes' ||	
-									${system.theme} == 'atarist' ||	
-									${system.theme} == 'macintosh' ||	
-									${system.theme} == 'samcoupe' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'amiga' ||          ${system.theme} == 'amiga1200' ||           ${system.theme} == 'amiga500' ||           ${system.theme} == 'archimedes' ||           ${system.theme} == 'atarist' ||           ${system.theme} == 'macintosh' ||           ${system.theme} == 'samcoupe' " extra="true">
 		<maxSize>0.214715 0.222349</maxSize>
     </image>
 	
@@ -1810,20 +1597,12 @@ originally based on: "carbon"
     </image>
 	
 		<!-- Apple II / Apple IIGS / Dos/ PC-8800 / PC-9800 / Sharp X68000 / Tandy Video Information System / Thomson MO/TO-->
-	<image name="cartridge_ID"  if="${system.theme} == 'apple2' ||	
-									${system.theme} == 'apple2gs' ||	
-									${system.theme} == 'pc' ||	
-									${system.theme} == 'pc88' ||	
-									${system.theme} == 'pc98' ||	
-									${system.theme} == 'x68000' ||	
-									${system.theme} == 'vis' ||	
-									${system.theme} == 'thomson' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'apple2' ||           ${system.theme} == 'apple2gs' ||           ${system.theme} == 'pc' ||           ${system.theme} == 'pc88' ||           ${system.theme} == 'pc98' ||           ${system.theme} == 'x68000' ||           ${system.theme} == 'vis' ||           ${system.theme} == 'thomson' " extra="true">
 		<maxSize>0.25 0.25</maxSize>
     </image>
 	
 		<!-- 3DS / NDS -->
-	<image name="cartridge_ID"  if="${system.theme} == '3ds' ||
-									${system.theme} == 'nds' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == '3ds' ||          ${system.theme} == 'nds' " extra="true">
 		<maxSize>0.115816 0.122835</maxSize>						
     </image>
 	
@@ -1833,10 +1612,7 @@ originally based on: "carbon"
     </image>
 	
 		<!-- Game Boy / Game Boy (2 players) / Game Boy Color / Game Boy Color (2 players) -->
-	<image name="cartridge_ID" if="${system.theme} == 'gb' ||	
-									${system.theme} == 'gb2players' ||	
-									${system.theme} == 'gbc' ||	
-									${system.theme} == 'gbc2players' " extra="true">	
+	<image name="cartridge_ID" if="${system.theme} == 'gb' ||           ${system.theme} == 'gb2players' ||           ${system.theme} == 'gbc' ||           ${system.theme} == 'gbc2players' " extra="true">	
 		<maxSize>0.161834 0.184548</maxSize>								
     </image>
 	
@@ -1861,17 +1637,12 @@ originally based on: "carbon"
     </image>
 	
 		<!-- Atari 800 / Atari 8 Bit / Spectravideo SV-328 / Atari XE Game System / CreatiVision -->
-	<image name="cartridge_ID"  if="${system.theme} == 'atari800' ||	
-									${system.theme} == 'atari8bit' ||	
-									${system.theme} == 'spectravideo' ||	
-									${system.theme} == 'xegs' ||
-									${system.theme} == 'crvision' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'atari800' ||           ${system.theme} == 'atari8bit' ||           ${system.theme} == 'spectravideo' ||           ${system.theme} == 'xegs' ||          ${system.theme} == 'crvision' " extra="true">
 		<maxSize>0.168656 0.203515</maxSize>								
     </image>
 	
 		<!-- Atari 2600 / Atari 7800 -->
-	<image name="cartridge_ID"  if="${system.theme} == 'atari2600' ||	
-									${system.theme} == 'atari7800' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'atari2600' ||           ${system.theme} == 'atari7800' " extra="true">
 		<maxSize>0.192395 0.226416</maxSize>							
     </image>
 	
@@ -1891,45 +1662,42 @@ originally based on: "carbon"
     </image>
 		
 		<!-- SG-1000 / Othello Multivision -->
-	<image name="cartridge_ID"  if="${system.theme} == 'sg-1000' ||
-									${system.theme} == 'multivision' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'sg-1000' ||          ${system.theme} == 'multivision' " extra="true">
 		<maxSize>0.188874 0.241687</maxSize>								
     </image>
 	
 		<!-- PS VITA -->
-	<image name="cartridge_ID"  if="${system.theme} == 'psvita' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'psvita' " extra="true">
 		<maxSize>0.09 0.13</maxSize>								
     </image>	
 	
 		<!-- Channel-F -->
-	<image name="cartridge_ID"  if="${system.theme} == 'channelf' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'channelf' " extra="true">
 		<maxSize>0.207290 0.285297</maxSize>								
     </image>	
 	
 		<!-- SWITCH -->
-	<image name="cartridge_ID"  if="${system.theme} == 'switch' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'switch' " extra="true">
 		<maxSize>0.10 0.15</maxSize>								
     </image>	
 	
 		<!-- Arcadia 2001 -->
-	<image name="cartridge_ID"  if="${system.theme} == 'arcadia' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'arcadia' " extra="true">
 		<maxSize>0.185000 0.282776</maxSize>								
     </image>	
 	
 		<!-- PC Engine / SuperGrafx -->
-	<image name="cartridge_ID" if="${system.theme} == 'pcengine' ||
-								   ${system.theme} == 'supergrafx' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'pcengine' ||            ${system.theme} == 'supergrafx' " extra="true">
 		<maxSize>0.133235 0.211166</maxSize>									
     </image>	
 	
 		<!-- Gamate -->
-	<image name="cartridge_ID"  if="${system.theme} == 'gamate' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'gamate' " extra="true">
 		<maxSize>0.133904 0.212532</maxSize>								
     </image>	
 	
 		<!-- Odyssey 2 / Videopac+ G7400 -->
-	<image name="cartridge_ID" if="${system.theme} == 'odyssey2' ||
-								   ${system.theme} == 'videopacplus' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == 'odyssey2' ||            ${system.theme} == 'videopacplus' " extra="true">
 		<maxSize>0.165620 0.262922</maxSize>
     </image>			
 	
@@ -1982,36 +1750,105 @@ originally based on: "carbon"
 
 	
 <!-- on masque les cartridges si on est dans une collection -->
-<image name="cartridge_ID" if="{system.sortedBy} == 'Collections' || 
-							   ${system.theme} == 'lcdgames' || 
-							   ${system.theme} == 'mess' || 
-							   ${system.theme} == 'ports'" extra="true">
+<image name="cartridge_ID" if="{system.sortedBy} == 'Collections' ||            ${system.theme} == 'lcdgames' ||            ${system.theme} == 'mess' ||            ${system.theme} == 'ports'" extra="true">
 	<visible>false</visible>
 </image>
 
 <!-- on bloque les animations text et image -->
-<text name="WhatSystemGAME, name_Id, description_Id" 
-		if="{system.sortedBy} == 'Collections' || 
-			${system.theme} == 'mess' || 
-			${system.theme} == 'lcdgames' || 
-			${system.theme} == 'ports'" extra="true">
-	<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+<text name="WhatSystemGAME, name_Id, description_Id" if="{system.sortedBy} == 'Collections' ||     ${system.theme} == 'mess' ||     ${system.theme} == 'lcdgames' ||     ${system.theme} == 'ports'" extra="true">
+	<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 </text>
 
-<image name="desc_cadre_gauche, desc_cadre_droit, desc_cadre_haut, desc_cadre_bas, desc_fond_black"
-		 if="{system.sortedBy} == 'Collections' || 
-			${system.theme} == 'mess' || 
-			${system.theme} == 'lcdgames' || 
-			 ${system.theme} == 'ports'" extra="true">
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>
+<image name="gc_modern_desc_cadre_gauche, gc_modern_desc_cadre_droit, gc_modern_desc_cadre_haut, gc_modern_desc_cadre_bas, gc_modern_desc_fond_black, gamecarousel_title_separator" if="{system.sortedBy} == 'Collections' ||     ${system.theme} == 'mess' ||     ${system.theme} == 'lcdgames' ||      ${system.theme} == 'ports'" extra="true">
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>
+</image>
+
+
+
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.098888870</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.758229200 0.218444400</pos>
+ <size>0.003125 0.100074100</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"><animation enabled="exists({game:cartridge})" property="x" to="0.561458300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"><animation enabled="exists({game:cartridge})" property="x" to="0.561458300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"><animation enabled="exists({game:cartridge})" property="x" to="0.561458300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard></image>
+
+
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.751979200 0.155540700</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"><animation enabled="exists({game:cartridge})" property="x" to="0.555208300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"><animation enabled="exists({game:cartridge})" property="x" to="0.555208300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"><animation enabled="exists({game:cartridge})" property="x" to="0.555208300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard></image>
+
+
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.751979200 0.155540700</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"><animation enabled="exists({game:cartridge})" property="x" to="0.555208300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"><animation enabled="exists({game:cartridge})" property="x" to="0.555208300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"><animation enabled="exists({game:cartridge})" property="x" to="0.555208300" begin="1300" duration="450" mode="EaseInOut"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard></image>
+
+
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.314814800</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+</image>
+
+
+<image name="collector_top_step" extra="true">
+ <path>${themePath}/art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.0325926</pos>
+ <size>0.003125 0.0212963</size>
+ <zIndex>57</zIndex>
 </image>
 
 
@@ -2029,23 +1866,7 @@ originally based on: "carbon"
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
 		
-<view name="gamecarousel" if=" 
-			   ${system.theme} == 'arduboy' 
-			|| ${system.theme} == 'gb' 
-			|| ${system.theme} == 'gb2players' 
-			|| ${system.theme} == 'gbc' 
-			|| ${system.theme} == 'gbc2players' 
-			|| ${system.theme} == 'fm7' 
-			|| ${system.theme} == 'msx' 
-			|| ${system.theme} == 'msx1' 
-			|| ${system.theme} == 'msx2' 
-			|| ${system.theme} == 'msx2+' 
-			|| ${system.theme} == 'msxturbor' 
-			|| ${system.theme} == 'supervision' 
-			|| ${system.theme} == 'vectrex' 
-			|| ${system.theme} == 'wasm4' 
-			|| ${system.theme} == 'x1'
-			" extra="true">	
+<view name="gamecarousel" if="        ${system.theme} == 'arduboy'     || ${system.theme} == 'gb'     || ${system.theme} == 'gb2players'     || ${system.theme} == 'gbc'     || ${system.theme} == 'gbc2players'     || ${system.theme} == 'fm7'     || ${system.theme} == 'msx'     || ${system.theme} == 'msx1'     || ${system.theme} == 'msx2'     || ${system.theme} == 'msx2+'     || ${system.theme} == 'msxturbor'     || ${system.theme} == 'supervision'     || ${system.theme} == 'vectrex'     || ${system.theme} == 'wasm4'     || ${system.theme} == 'x1'    " extra="true">	
 
 
 <image name="figurines,shadow_figurines" extra="true">
@@ -2054,81 +1875,159 @@ originally based on: "carbon"
 </image>
 
 <!-- on repositionne le nom du système sur le cadre	 -->
-<text name="WhatSystemGAME" extra="static">
+<text name="WhatSystemGAME" if="{system.sortedBy} == 'Collections'" extra="static">
 	<pos>0.23 0.0335</pos>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 </text>
 
 <!-- on resize le nom du jeu et on empeche le resize par animation	 -->
 <text name="name_Id" extra="true">
 	 <size>0.265 0.08</size>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 </text>
 	
 
 <text name="genre_Id" extra="true">
 	<size>0.215 0.03</size>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 </text>
 	
 <text name="description_Id" extra="true">
-	<size>0.268 0.24</size>									
-	<pos>0.18 0.135</pos>	
-	<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>		
+	<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>		
 </text>
 
 	
 <!-- Encadrement de la zone Description, on bloque l'animation pour ces systèmes -->
-<image name="desc_cadre_gauche, desc_cadre_droit, desc_cadre_haut, desc_cadre_bas, desc_fond_black">
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>
+<image name="gc_modern_desc_cadre_gauche, gc_modern_desc_cadre_droit, gc_modern_desc_cadre_haut, gc_modern_desc_cadre_bas, gc_modern_desc_fond_black, gamecarousel_title_separator">
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>
 </image>
  
-<image name="desc_cadre_gauche" extra="true">
+<image name="gc_modern_desc_cadre_gauche" extra="true">
 	<size>0.003125 0.237037</size>									
 	<pos>0.1630208 0.0490741</pos>									
+<visible>false</visible></image>
+
+<image name="gc_modern_desc_cadre_haut" extra="true">
+	<size>0.3010417 0.0055556</size>									
+	<pos>0.1661458 0.0483333</pos>									
 </image>
 
-<image name="desc_cadre_haut" extra="true">
-	<size>0.3010417 0.0037037</size>									
-	<pos>0.1661458 0.0490741</pos>									
+<image name="gc_modern_desc_cadre_droit" extra="true">
+	<size>0.003125 0.142207400</size>									
+	<pos>0.463541700 0.0483333</pos>									
 </image>
 
-<image name="desc_cadre_droit" extra="true">
-	<size>0.0036458 0.3342593</size>									
-	<pos>0.4635417 0.0490741</pos>									
-</image>
-
-<image name="desc_cadre_bas" extra="true">
+<image name="gc_modern_desc_cadre_bas" extra="true">
 	<size>0.3010417 0.0037037</size>									
 	<pos>0.1661458 0.3796296</pos>									
 </image>
 
-<image name="desc_fond_black" extra="true">
-	<size>0.3010417 0.3305556</size>									
-	<pos>0.1640625 0.0509259</pos>									
+<image name="gc_modern_desc_fond_black" extra="true">
+	<size>0.2973959 0.3257407</size>									
+	<pos>0.1661458 0.0538889</pos>									
 </image>
 	
 	
+<image name="cadre_droit" extra="true"><pos>0.1630208 0.3833333</pos><size>0.003125 0.0233334</size></image><image name="gamecarousel_title_separator" extra="true"><size>0.268 0.000925926</size></image>
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.168333300</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.463541700 0.253444400</pos>
+ <size>0.003125 0.129888900</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"/><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/></image>
+
+
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.457291700 0.190540700</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"/><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/></image>
+
+
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.457291700 0.190540700</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"/><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/></image>
+
+
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.379629600</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+</image>
+
+
+<image name="collector_top_step" extra="true">
+ <path>${themePath}/art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.0325926</pos>
+ <size>0.003125 0.0212963</size>
+ <zIndex>57</zIndex>
+</image>
+
+
 </view>
 
 
@@ -2138,71 +2037,7 @@ originally based on: "carbon"
 <!--        pour les systèmes ARCADE  		 ==== -->
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 		
-<view name="gamecarousel" if=" 
-               ${system.theme} == 'arcade' 
-			|| ${system.theme} == 'auto-verticalarcade' 
-			|| ${system.theme} == 'auto-lightgun' 
-			|| ${system.theme} == 'auto-wheel' 
-			|| ${system.theme} == 'alphadenshi' 
-			|| ${system.theme} == 'atari' 
-			|| ${system.theme} == 'atlus' 
-			|| ${system.theme} == 'openbor'	
-			|| ${system.theme} == 'banpresto' 
-			|| ${system.theme} == 'capcom' 
-			|| ${system.theme} == 'cave' 
-			|| ${system.theme} == 'centurye' 
-			|| ${system.theme} == 'comad' 
-			|| ${system.theme} == 'cps1' 
-			|| ${system.theme} == 'cps2' 
-			|| ${system.theme} == 'cps3' 
-			|| ${system.theme} == 'dataeast' 
-			|| ${system.theme} == 'eighting' 
-			|| ${system.theme} == 'fbneo' 
-			|| ${system.theme} == 'gaelco' 
-			|| ${system.theme} == 'gottlieb' 
-			|| ${system.theme} == 'hikaru' 
-			|| ${system.theme} == 'igs' 
-			|| ${system.theme} == 'incredibletech' 
-			|| ${system.theme} == 'irem' 
-			|| ${system.theme} == 'jaleco' 
-			|| ${system.theme} == 'kaneko' 
-			|| ${system.theme} == 'konami' 
-			|| ${system.theme} == 'mame' 
-			|| ${system.theme} == 'midway' 
-			|| ${system.theme} == 'mitchell' 
-			|| ${system.theme} == 'model2' 
-			|| ${system.theme} == 'model3' 
-			|| ${system.theme} == 'namco' 
-			|| ${system.theme} == 'neogeo64' 
-			|| ${system.theme} == 'nichibutsu' 
-			|| ${system.theme} == 'nintendo' 
-			|| ${system.theme} == 'nmk' 
-			|| ${system.theme} == 'psikyo' 
-			|| ${system.theme} == 'sammy' 
-			|| ${system.theme} == 'sega' 
-			|| ${system.theme} == 'segastv' 
-			|| ${system.theme} == 'seibukaihatsu' 
-			|| ${system.theme} == 'semicom'
-			|| ${system.theme} == 'snk' 
-			|| ${system.theme} == 'taito' 
-			|| ${system.theme} == 'taitox' 
-			|| ${system.theme} == 'technos' 
-			|| ${system.theme} == 'tecmo' 
-			|| ${system.theme} == 'toaplan' 
-			|| ${system.theme} == 'universal' 
-			|| ${system.theme} == 'visco' 
-			|| ${system.theme} == 'vsc' 
-			|| ${system.theme} == 'williams' 
-			|| ${system.theme} == 'atomiswave' 
-			|| ${system.theme} == 'fbneo' 
-			|| ${system.theme} == 'hbmame' 
-			|| ${system.theme} == 'mame' 
-			|| ${system.theme} == 'teknoparrot' 
-			|| ${system.theme} == 'daphne' 
-			|| ${system.theme} == 'singe' 
-			|| ${system.theme} == 'naomi' 
-			|| ${system.theme} == 'naomi2'
-			" extra="true">		
+<view name="gamecarousel" if="                 ${system.theme} == 'arcade'     || ${system.theme} == 'nelfeplay-scoring'    || ${system.theme} == 'nelfeplay-adventure'    || ${system.theme} == 'nelfeplay-multiplayer'    || ${system.theme} == 'nelfeplay-challenges'    || ${system.theme} == 'auto-verticalarcade'     || ${system.theme} == 'auto-lightgun'     || ${system.theme} == 'auto-wheel'     || ${system.theme} == 'alphadenshi'     || ${system.theme} == 'atari'     || ${system.theme} == 'atlus'     || ${system.theme} == 'openbor'     || ${system.theme} == 'banpresto'     || ${system.theme} == 'capcom'     || ${system.theme} == 'cave'     || ${system.theme} == 'centurye'     || ${system.theme} == 'comad'     || ${system.theme} == 'cps1'     || ${system.theme} == 'cps2'     || ${system.theme} == 'cps3'     || ${system.theme} == 'dataeast'     || ${system.theme} == 'eighting'     || ${system.theme} == 'fbneo'     || ${system.theme} == 'gaelco'     || ${system.theme} == 'gottlieb'     || ${system.theme} == 'hikaru'     || ${system.theme} == 'igs'     || ${system.theme} == 'incredibletech'     || ${system.theme} == 'irem'     || ${system.theme} == 'jaleco'     || ${system.theme} == 'kaneko'     || ${system.theme} == 'konami'     || ${system.theme} == 'mame'     || ${system.theme} == 'midway'     || ${system.theme} == 'mitchell'     || ${system.theme} == 'model2'     || ${system.theme} == 'model3'     || ${system.theme} == 'namco'     || ${system.theme} == 'neogeo64'     || ${system.theme} == 'nichibutsu'     || ${system.theme} == 'nintendo'     || ${system.theme} == 'nmk'     || ${system.theme} == 'psikyo'     || ${system.theme} == 'sammy'     || ${system.theme} == 'sega'     || ${system.theme} == 'segastv'     || ${system.theme} == 'seibukaihatsu'     || ${system.theme} == 'semicom'    || ${system.theme} == 'snk'     || ${system.theme} == 'taito'     || ${system.theme} == 'taitox'     || ${system.theme} == 'technos'     || ${system.theme} == 'tecmo'     || ${system.theme} == 'toaplan'     || ${system.theme} == 'universal'     || ${system.theme} == 'visco'     || ${system.theme} == 'vsc'     || ${system.theme} == 'williams'     || ${system.theme} == 'atomiswave'     || ${system.theme} == 'fbneo'     || ${system.theme} == 'hbmame'     || ${system.theme} == 'mame'     || ${system.theme} == 'teknoparrot'     || ${system.theme} == 'daphne'     || ${system.theme} == 'singe'     || ${system.theme} == 'naomi'     || ${system.theme} == 'naomi2'    " extra="true">		
 
 <!-- On coupe le son des md_video si on est dans un système arcade pour éviter le son en double -->
 <video name="md_video">
@@ -2299,11 +2134,11 @@ originally based on: "carbon"
 		<basDroit>-70 -10</basDroit>
 		
 		<!-- Perspective 16:10 -->
-		<dimensions 	if="{screen.ratio} == '16/10'">307.2 192</dimensions>
-		<hautGauche 	if="{screen.ratio} == '16/10'">10 -32</hautGauche>
-		<basGauche 		if="{screen.ratio} == '16/10'">7 53</basGauche>
-		<hautDroit 		if="{screen.ratio} == '16/10'">-45 -26</hautDroit>
-		<basDroit 		if="{screen.ratio} == '16/10'">-42 -10</basDroit>
+		<dimensions if="{screen.ratio} == '16/10'">307.2 192</dimensions>
+		<hautGauche if="{screen.ratio} == '16/10'">10 -32</hautGauche>
+		<basGauche if="{screen.ratio} == '16/10'">7 53</basGauche>
+		<hautDroit if="{screen.ratio} == '16/10'">-45 -26</hautDroit>
+		<basDroit if="{screen.ratio} == '16/10'">-42 -10</basDroit>
 	</shader>
 
 </image>	
@@ -2325,62 +2160,56 @@ originally based on: "carbon"
 <!-- animation des figurines  moins violente que sur les bureaux -->
 	<image name="figurines,shadow_figurines" ifSubset="figurineAnimation:yes">
 		<storyboard event="activate" repeatAt="10">
-			<animation property="offsetY"  	to="-0.02" 	begin="6000"  duration="300" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="-3" 	begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="3" 		begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="-3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-			<animation property="offsetX"  	to="0.005"   begin="12000" duration="400" mode="Bump" autoreverse="true"/>
+			<animation property="offsetY" to="-0.02" begin="6000" duration="300" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="-3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="-3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+			<animation property="offsetX" to="0.005" begin="12000" duration="400" mode="Bump" autoreverse="true"/>
 		</storyboard>
 	</image>
 	
 	
 <!-- on bloque l'animation pour ces systèmes -->
 	<text name="name_Id, genre_Id, description_Id, WhatSystemGAME" extra="true">
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 	</text>
 	
 	
 <!-- Nouvel Encadrement de la zone Description, on bloque l'animation pour ces systèmes -->
-	<image name="desc_cadre_gauche, desc_cadre_droit, desc_cadre_haut, desc_cadre_bas, desc_fond_black">
-			<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-			<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-			<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-			<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-			<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>
+	<image name="gc_modern_desc_cadre_gauche, gc_modern_desc_cadre_droit, gc_modern_desc_cadre_haut, gc_modern_desc_cadre_bas, gc_modern_desc_fond_black, gamecarousel_title_separator">
+			<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+			<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+			<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+			<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+			<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>
 	</image>
 	 
-	<image name="desc_cadre_droit" extra="true">
-		<size>0.003125 0.2324074</size>									
-		<pos>0.7583333 0.0490741</pos>		
-		<size ifHelpPrompts="false">0.003125 0.2694444</size>									
-		<pos ifHelpPrompts="false">0.7582292 0.0490741</pos>									
+	<image name="gc_modern_desc_cadre_droit" extra="true">
+		<size>0.003125 0.099614808</size>									
+		<pos>0.758333300 0.0483333</pos>		
+		<size ifHelpPrompts="false">0.003125 0.107207400</size>									
+		<pos ifHelpPrompts="false">0.758333300 0.0483333</pos>									
 	</image>
 	
-	<image name="desc_cadre_bas" extra="true">
+	<image name="gc_modern_desc_cadre_bas" extra="true">
 		<size>0.5953125 0.0037037</size>									
-		<pos>0.1661458 0.2777778</pos>	
-		<size ifHelpPrompts="false">0.5952083 0.0037037</size>									
+		<pos>0.1661458 0.255185252</pos>	
+		<size ifHelpPrompts="false">0.5953125 0.0037037</size>									
 		<pos ifHelpPrompts="false">0.1661458 0.3148148</pos>									
 	</image>
 	
-	<image name="desc_fond_black" extra="true">
-		<size>0.5942708 0.225</size>									
-		<pos>0.1640625 0.0527778</pos>		
-		<size ifHelpPrompts="false">0.59625 0.2675926</size>									
-		<pos ifHelpPrompts="false">0.1640625 0.05</pos>									
+	<image name="gc_modern_desc_fond_black" extra="true">
+		<size>0.5921875 0.201296352</size>									
+		<pos>0.1661458 0.0538889</pos>		
+		<size ifHelpPrompts="false">0.5921875 0.2609259</size>									
+		<pos ifHelpPrompts="false">0.1661458 0.0538889</pos>									
 	</image>
 	
-	<text name="description_Id" extra="true">
-		<pos>0.18 0.133</pos>
-		<size>0.575 0.12</size>
-		<pos ifHelpPrompts="false">0.18 0.146</pos>
-		<size ifHelpPrompts="false">0.565 0.15</size>
-	</text>
 	
 	
 	<!-- on fait sortir la cartridge par la gauche de derrrière le boxart -->		
@@ -2415,8 +2244,101 @@ originally based on: "carbon"
 	
 	
 	
+<image name="cadre_droit" extra="true"><pos>0.1630208 0.258888952</pos><size>0.003125 0.147777748</size><pos ifHelpPrompts="false">0.1630208 0.3185185</pos><size ifHelpPrompts="false">0.003125 0.0881482</size></image><image name="gamecarousel_title_separator" extra="true"><size>0.575 0.000925926</size><pos>0.18 0.125</pos><pos ifHelpPrompts="false">0.18 0.134</pos><size ifHelpPrompts="false">0.565 0.000925926</size></image>
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.043888908</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+<size ifHelpPrompts="false">0.0008000 0.098888870</size></image>
+
+
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.758333300 0.207148104</pos>
+ <pos ifHelpPrompts="false">0.758333300 0.218444400</pos>
+ <size>0.003125 0.051740804</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"/><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/><size ifHelpPrompts="false">0.003125 0.100074100</size></image>
+
+
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.752083300 0.144244404</pos>
+ <pos ifHelpPrompts="false">0.752083300 0.155540700</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"/><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/></image>
+
+
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.752083300 0.144244404</pos>
+ <pos ifHelpPrompts="false">0.752083300 0.155540700</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+<storyboard ifSubset="cartridgeDisplay:Show" event="open"/><storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/><storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/></image>
+
+
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.255185208</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+<pos ifHelpPrompts="false">0.1630208 0.3148148</pos></image>
+
+
+<image name="collector_top_step" extra="true">
+ <path>${themePath}/art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.0325926</pos>
+ <size>0.003125 0.0212963</size>
+ <zIndex>57</zIndex>
+</image>
+
+
+
+<image name="gc_modern_desc_cadre_haut" extra="true">
+ <pos>0.1661458 0.0483333</pos>
+ <size>0.5953125 0.0055556</size>
+ <size ifHelpPrompts="false">0.5953125 0.0055556</size>
+</image>
 </view>
 
 <include>./include/publishers.xml</include>
   
+
+
+
+
 </theme>

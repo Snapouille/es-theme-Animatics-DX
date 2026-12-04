@@ -1,0 +1,2275 @@
+﻿<!--
+Theme: Animatix-DX for Retrobat / Batocera / Emuelec
+author: Snapouille
+license: creative commons CC-BY-NC-SA
+originally based on: "carbon"
+-->
+<theme defaultView="detailed">
+  <formatVersion>7</formatVersion>
+  
+<view name="system">
+	
+	<image name="background" extra="true">
+	  <tile>false</tile>
+	  <size>1 1</size>
+	  <pos>0 0</pos>
+	  <origin>0 0</origin>
+	  <path>./../../art/divers/bg.png</path>
+	  <color>${backgroundColor}</color>
+	  <zIndex>1000</zIndex>
+	</image>
+	
+	<sound name="bgsound">
+		<path>./../../../zzz-DX_Add-On/_inc/music/${system.theme}.mp3</path>
+		<path>./../../../zzz-DX_Add-On/_inc/music/${system.theme}.ogg</path>
+		<!-- <path>./../../../zzz-DX_Add-On/_inc/music/${system.theme}.m3u</path> -->
+	</sound>		
+
+    <text name="logoText">
+      <fontPath>./../../art/fonts/ubuntu-bold.ttf</fontPath>
+      <fontSize>0.06</fontSize>
+      <color>FFFFFFFF</color>
+      <glowColor>00000010</glowColor>
+      <glowSize>3</glowSize>
+      <forceUppercase>false</forceUppercase>    
+    </text>
+    
+    
+    <!-- Règle d'affichage et animation des logos des systèmes -->
+	<image name="logo">
+      <path>./../../art/logos/${system.theme}.png</path>
+	  <path>./../../art/logos/${system.theme}.svg</path>
+	  <path>./../../art/logos/${system.theme}-${lang}.png</path>
+	  <path ifSubset="artworkregion:us">./../../art/logos/us/${system.theme}.png</path>
+	  <path ifSubset="artworkregion:jp">./../../art/logos/jp/${system.theme}.png</path>
+	  <linearSmooth>true</linearSmooth>
+	  <storyboard event="activate" repeatAt="300">
+				<animation property="origin" from="0.5 0.5" to="0.5 0.53" begin="50" duration="250" mode="easeInOut"/>
+				<animation property="origin" from="0.5 0.53" to="0.5 0.47" begin="300" duration="1000" autoreverse="true" repeat="10" mode="easeInOut"/>
+				<animation property="rotation" to="-5" begin="4300" duration="250" autoreverse="true" mode="bump"/>
+				<animation property="scale" to="0.9" begin="5800" duration="250" autoreverse="true" mode="bump"/>
+				<animation property="saturation" to="0" begin="7300" duration="2500" autoreverse="true" mode="easeInOut"/>
+	  </storyboard>
+    </image>
+	
+	<image name="logo" ifSubset="logostyle:black">
+      <saturation>0</saturation>
+         <storyboard event="activate" repeatAt="300">
+				<animation property="saturation" from="0" to="1" begin="" duration="" mode="Linear"/>
+				<animation property="origin" from="0.5 0.5" to="0.5 0.53" begin="50" duration="250" mode="easeInOut"/>
+				<animation property="origin" from="0.5 0.53" to="0.5 0.47" begin="300" duration="1000" autoreverse="true" repeat="10" mode="easeInOut"/>
+				<animation property="rotation" to="360" begin="4300" duration="250" mode="easeInOut"/>
+				<animation property="scale" to="0.9" begin="5800" duration="250" autoreverse="true" mode="bump"/>
+				<animation property="rotation" to="-360" begin="7300" duration="250" mode="easeInOut"/>
+	  </storyboard>
+    </image> 
+	
+	
+	<!-- Règle d'affichage des consoles -->
+	<image name="Consoles" extra="true">
+		<path>./../../art/consoles/${system.theme}.png</path>
+		<path>./../../art/consoles/${system.theme}.svg</path>
+		<path ifSubset="artworkregion:us">./../../art/consoles/us/${system.theme}.png</path>
+		<path ifSubset="artworkregion:jp">./../../art/consoles/jp/${system.theme}.png</path>
+		<linearSmooth>false</linearSmooth>
+  	</image>
+	
+	<!-- Règle d'affichage des controllers2 en png -->
+	<image name="controllers2" extra="true">
+		<linearSmooth>true</linearSmooth>
+		<zIndex>19</zIndex>
+		<horizontalAlignment>right</horizontalAlignment>
+		<verticalAlignment>bottom</verticalAlignment>
+	
+		<path>${themePath}/art/controllers2/default.png</path>
+		<path>${themePath}/art/controllers2/${system.theme}.png</path>
+		<path ifSubset="artworkregion:us">${themePath}/art/controllers2/us/${system.theme}.png</path>
+		<path ifSubset="artworkregion:jp">${themePath}/art/controllers2/jp/${system.theme}.png</path>
+		
+		<!-- pad ARCADE rouge -->
+		<path if="${system.theme} == 'alphadenshi' 
+				|| 	 ${system.theme} == 'arcade'
+				|| 	 ${system.theme} == 'atari'
+				|| 	 ${system.theme} == 'auto-verticalarcade'
+				|| 	 ${system.theme} == 'banpresto'
+				|| 	 ${system.theme} == 'cps1'
+				|| 	 ${system.theme} == 'cps2'
+				|| 	 ${system.theme} == 'cps3'
+				|| 	 ${system.theme} == 'dataeast'
+				|| 	 ${system.theme} == 'fba'
+				|| 	 ${system.theme} == 'fbn'
+				|| 	 ${system.theme} == 'fbneo'
+				|| 	 ${system.theme} == 'gaelco'
+				|| 	 ${system.theme} == 'gottlieb'
+				|| 	 ${system.theme} == 'hikaru'
+				|| 	 ${system.theme} == 'igs'
+				|| 	 ${system.theme} == 'irem'
+				|| 	 ${system.theme} == 'kaneko'
+				|| 	 ${system.theme} == 'midway'
+				|| 	 ${system.theme} == 'model2'
+				|| 	 ${system.theme} == 'namco'
+				|| 	 ${system.theme} == 'namco2x6'
+				|| 	 ${system.theme} == 'nichibutsu'
+				|| 	 ${system.theme} == 'nintendo'
+				|| 	 ${system.theme} == 'psikyo'
+				|| 	 ${system.theme} == 'sega'
+				|| 	 ${system.theme} == 'segastv'
+				|| 	 ${system.theme} == 'seibukaihatsu'
+				|| 	 ${system.theme} == 'taito'
+				|| 	 ${system.theme} == 'tecmo'
+				|| 	 ${system.theme} == 'triforce'
+				|| 	 ${system.theme} == 'universal'
+		">${themePath}/art/controllers2/arcade01.png</path>
+		
+		<!-- pad ARCADE bleu -->
+		<path if="${system.theme} == 'atlus' 
+				|| 	 ${system.theme} == 'chihiro'
+				|| 	 ${system.theme} == 'jaleco'
+				|| 	 ${system.theme} == 'lindbergh'
+				|| 	 ${system.theme} == 'mame'
+				|| 	 ${system.theme} == 'mitchell'
+				|| 	 ${system.theme} == 'snk'
+				|| 	 ${system.theme} == 'technos'
+				|| 	 ${system.theme} == 'teknoparrot'
+				|| 	 ${system.theme} == 'visco'
+				|| 	 ${system.theme} == 'zinc'
+		">${themePath}/art/controllers2/arcade02.png</path>
+		
+		
+		<!-- pad ARCADE vert -->
+		<path if="${system.theme} == 'atomiswave' 
+				|| 	 ${system.theme} == 'cave'
+				|| 	 ${system.theme} == 'cave3rd'
+				|| 	 ${system.theme} == 'hbmame'
+				|| 	 ${system.theme} == 'model3'
+				|| 	 ${system.theme} == 'naomi'
+				|| 	 ${system.theme} == 'naomi2'
+				|| 	 ${system.theme} == 'naomigd'
+				|| 	 ${system.theme} == 'nmk'
+				|| 	 ${system.theme} == 'sammy'
+		">${themePath}/art/controllers2/arcade03.png</path>
+		
+		
+		<!-- pad ARCADE orange -->
+		<path if="${system.theme} == 'comad' 
+				|| 	 ${system.theme} == 'daphne'
+				|| 	 ${system.theme} == 'konami'
+				|| 	 ${system.theme} == 'toaplan'
+		">${themePath}/art/controllers2/arcade04.png</path>
+		
+		
+		<!-- pad ARCADE bleu ciel -->
+		<path if="${system.theme} == 'centurye' 
+				|| 	 ${system.theme} == 'semicom'
+				|| 	 ${system.theme} == 'vsc'
+		">${themePath}/art/controllers2/arcade05.png</path>
+				
+		<!-- pad ARCADE jaune -->
+		<path if="${system.theme} == 'capcom' 
+				|| 	 ${system.theme} == 'eighting'
+				|| 	 ${system.theme} == 'incredibletech'
+		">${themePath}/art/controllers2/arcade06.png</path>
+		
+				
+		<!-- pad ARCADE violet -->
+		<path if="${system.theme} == 'vvs' 
+		">${themePath}/art/controllers2/arcade07.png</path>
+		
+		
+		<!-- Pinball -->
+		<path if="${system.theme} == 'fpinball' 
+				|| 	 ${system.theme} == 'pinballfx'
+				|| 	 ${system.theme} == 'pinballfx2'
+				|| 	 ${system.theme} == 'pinballfx3'
+				|| 	 ${system.theme} == 'pinballm'
+				|| 	 ${system.theme} == 'vpinball'
+				|| 	 ${system.theme} == 'zaccariapinball'
+		">${themePath}/art/controllers2/pinball.png</path>
+		
+		
+		<!-- pad "Fantasy" -->
+		<path if="${system.theme} == 'pico8' 
+				|| 	 ${system.theme} == 'pygame'
+				|| 	 ${system.theme} == 'pyxel'
+				|| 	 ${system.theme} == 'tic-80'
+				|| 	 ${system.theme} == 'tic80'
+				|| 	 ${system.theme} == 'uzebox'
+				|| 	 ${system.theme} == 'wasm4'
+		">${themePath}/art/controllers2/fantasy01.png</path>
+		
+		<!-- pad Megadrive -->
+		<path if="${system.theme} == 'megadrive-msu' 
+				|| 	 ${system.theme} == 'megadrivemsu'
+				|| 	 ${system.theme} == 'msu-md'
+		">${themePath}/art/controllers2/megadrive.png</path>
+		
+		<!-- pad SNES -->
+		<path if="${system.theme} == 'snes-msu' 
+				|| 	 ${system.theme} == 'snes-msu1'
+				|| 	 ${system.theme} == 'snesh'
+				|| 	 ${system.theme} == 'snesmsu1'
+		">${themePath}/art/controllers2/snes.png</path>
+		
+		<!-- pad TurbographX tg16 -->
+		<path if="${system.theme} == 'tg-cd' 
+				|| 	 ${system.theme} == 'tg16cd'
+		">${themePath}/art/controllers2/tg16.png</path>
+		
+	</image>
+
+	
+	
+	<!-- Manette fil de fer, j'ai supprimer ce background pour l'instant -->
+		<!-- <image name="ControllerOverlay"> -->
+		  <!-- <tile>false</tile> -->
+		  <!-- <origin>0.5 0.5</origin> -->
+		  <!-- <path>./../../art/controllers/default.svg</path> -->
+		  <!-- <path>./../../art/controllers/${system.theme}.svg</path> -->
+		  <!-- <color>${baseColor}</color> -->
+		  <!-- <zIndex>19</zIndex> -->
+		  <!-- <linearSmooth>true</linearSmooth> -->
+		<!-- </image> -->
+	
+	<!-- Animation barre autour de la frame (cadre) centrale -->
+	
+		<image name="frame_barreAnim_haut, frame_barreAnim_bas, frame_barreAnim_gauche, frame_barreAnim_droite">
+				<path>./../../art/divers/white.png</path>
+				<color>${baseColor}</color>
+				<origin>0.5 0.5</origin>
+				<zIndex>17</zIndex>
+				<opacity>1</opacity>
+		</image>	
+		
+		<image name="frame_barreAnim_haut"  extra="true">
+				<size>0.0151042 0.012963</size>									
+				<pos>0.5153646 0.055</pos>		
+
+			<storyboard repeat="forever">
+				<animation property="w" to="0.1088542" begin="" duration="800" mode="EaseInOut"/>
+				<animation property="w" to="0.0151042" begin="6000" duration="600" autoreverse="true" mode="EaseIn"/>
+				<animation property="w" to="0.0151042" begin="12000" duration="900" autoreverse="true" mode="EaseIn"/>
+				<animation property="w" to="0.02" begin="20000" duration="1000" mode="Bump"/>
+			</storyboard>
+				
+		</image>
+
+		<image name="frame_barreAnim_bas"  extra="true">
+				<size>0.0151042 0.012963</size>									
+				<pos>0.293 0.718</pos>		
+
+			<storyboard repeat="forever">
+				<animation property="w" to="0.2088542" begin="" duration="800" mode="EaseInOut"/>
+				<animation property="w" to="0.0151042" begin="6000" duration="600" autoreverse="true" mode="EaseIn"/>
+				<animation property="w" to="0.0151042" begin="12000" duration="900" autoreverse="true" mode="EaseIn"/>
+				<animation property="w" to="0.03" begin="20000" duration="1000" mode="EaseInOut"/>
+			</storyboard>
+				
+		</image>	
+		
+	<!-- gauche et droite mis en standbye pour l'instant  -->
+	
+		<!-- <image name="frame_barreAnim_gauche"  extra="true"> -->
+			<!-- <size>0.0036458 0.0324074</size>									 -->
+			<!-- <pos>0.0247396 0.2115741</pos>									 -->
+			<!-- <storyboard> -->
+				<!-- <animation property="y" to="0.3412037" begin="" duration="600" autoreverse="true" mode="EaseIn"/> -->
+				<!-- <animation property="offsetX" to="0.0039" begin="1200" duration="500" mode="linear"/> -->
+				<!-- <animation property="opacity" to="0" begin="1700" duration="300" mode="linear"/> -->
+			<!-- </storyboard> -->
+		<!-- </image>		 -->
+		<!-- <image name="frame_barreAnim_droite"  extra="true"> -->
+			<!-- <size>0.0036458 0.0212963</size>									 -->
+			<!-- <pos>0.6127604 0.4958333</pos>									 -->
+			<!-- <storyboard> -->
+				<!-- <animation property="y" to="0.3939815" begin="" duration="600" autoreverse="true" mode="EaseIn"/> -->
+				<!-- <animation property="offsetX" to="-0.0039" begin="1200" duration="500" mode="linear"/> -->
+				<!-- <animation property="opacity" to="0" begin="1700" duration="300" mode="linear"/> -->
+			<!-- </storyboard> -->
+		<!-- </image>	 -->
+	
+	
+	<!-- Animation barre diagonales -->
+	<!-- Animation Diago du haut vers l'avatar -->
+	
+		<image name="diago-haut1, diago-haut2, diago-haut3, diago-haut4, diago-haut5">
+			<path>./../../art/divers/diago-H.png</path>
+			<origin>0.5 0.5</origin>					
+			<size>0.0125 0.0333333</size>									
+			<color>${baseColor}</color>
+			<zIndex>18</zIndex>
+			<opacity>0</opacity>
+		</image>
+
+		<image name="diago-haut1" extra="true">
+			<pos>0.4411458 0.0675926</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="800" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="1400" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="5700" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="6000" duration="300" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="14000" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="8000" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="11200" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="12000" duration="300" mode="linear"/>
+				<animation property="opacity" to="0" begin="20900" duration="100" mode="linear"/>				
+			</storyboard>
+			
+		</image>
+	
+		<image name="diago-haut2" extra="true">
+			<pos>0.4307292 0.0675926</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="900" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="1700" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="5400" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="6000" duration="300" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="14300" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="8300" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="10900" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="12300" duration="300" mode="linear"/>
+				<animation property="opacity" to="0" begin="20800" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="20900" duration="100" mode="linear"/>								
+			</storyboard>
+			
+		</image>
+	
+		<image name="diago-haut3" extra="true">
+			<pos>0.4203125 0.0675926</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="1000" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="2000" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="5100" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="6000" duration="300" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="14600" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="8600" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="10600" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="12600" duration="300" mode="linear"/>
+				<animation property="opacity" to="0" begin="20700" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="20900" duration="100" mode="linear"/>				
+			</storyboard>
+			
+		</image>
+		
+		<image name="diago-haut4" extra="true">
+			<pos>0.4098958 0.0675926</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="1100" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="2300" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="4800" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="6000" duration="300" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="14900" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="8900" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="10300" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="12900" duration="300" mode="linear"/>
+				<animation property="opacity" to="0" begin="20600" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="20900" duration="100" mode="linear"/>
+			</storyboard>
+			
+		</image>
+		
+		<image name="diago-haut5" extra="true">
+			<pos>0.3994792 0.0675926</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="1200" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="2600" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="4500" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="6000" duration="300" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="15200" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="9200" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="offsetX" to="-0.05" begin="10000" duration="300" mode="linear"/>
+				<animation property="offsetX" to="0" begin="13200" duration="300" mode="linear"/>
+				<animation property="opacity" to="0" begin="20500" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="20900" duration="100" mode="linear"/>
+			</storyboard>
+			
+		</image>
+	
+	
+		<!-- Animation Diago du BAS -->
+	
+		<image name="diago-bas1, diago-bas2, diago-bas3, diago-bas4, diago-bas5">
+			<path>./../../art/divers/diago-B.png</path>
+			<origin>0.5 0.5</origin>					
+			<size>0.015625 0.0296296</size>									
+			<color>${baseColor}</color>
+			<zIndex>18</zIndex>
+			<opacity>0</opacity>
+		</image>
+
+		<image name="diago-bas1" extra="true">
+			<pos>0.4427083 0.7046296</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="800" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="1400" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="3000" duration="100" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="5000" duration="10" mode="linear"/>
+				<animation property="opacity" to="1" begin="5100" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="6100" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="11000" duration="100" mode="linear"/>				
+			</storyboard>
+			
+		</image>
+	
+		<image name="diago-bas2" extra="true">
+			<pos>0.4546875 0.7046296</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="900" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="1700" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="3100" duration="100" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="5000" duration="10" mode="linear"/>
+				<animation property="opacity" to="1" begin="5200" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="6200" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="11000" duration="100" mode="linear"/>				
+			</storyboard>
+			
+		</image>
+	
+		<image name="diago-bas3" extra="true">
+			<pos>0.465625 0.7046296</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="1000" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="2000" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="3200" duration="100" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="5000" duration="10" mode="linear"/>
+				<animation property="opacity" to="1" begin="5300" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="6300" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="11000" duration="100" mode="linear"/>				
+			</storyboard>
+			
+		</image>
+		
+		<image name="diago-bas4" extra="true">
+			<pos>0.4765625 0.7046296</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="1100" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="2300" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="3300" duration="100" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="5000" duration="10" mode="linear"/>
+				<animation property="opacity" to="1" begin="5400" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="6400" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="11000" duration="100" mode="linear"/>				
+			</storyboard>
+			
+		</image>
+		
+		<image name="diago-bas5" extra="true">
+			<pos>0.4890625 0.7046296</pos>									
+			
+			<storyboard repeat="forever">
+				<animation property="opacity" to="1" begin="1200" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="2600" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" to="0" begin="3400" duration="100" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="5000" duration="10" mode="linear"/>
+				<animation property="opacity" to="1" begin="5500" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="6500" duration="100" mode="linear"/>
+				<animation property="opacity" to="0" begin="11000" duration="100" mode="linear"/>				
+			</storyboard>
+			
+		</image>
+
+	
+	
+	
+	
+	
+<!-- Cartouche d'aide en bas "Helpsystem" -->
+
+	<helpsystem name="help">
+		<!-- <size>0.01 0.01</size> -->
+		<!-- <maxSize>0.1 0.025</maxSize> -->
+		<pos>0.015 0.955</pos>
+		<fontSize>0.0313</fontSize>
+		<!-- <glowColor>dataColor</glowColor> -->
+		<!-- <glowSize>1</glowSize> -->
+		<!-- <glowOffset>1</glowOffset> -->
+	</helpsystem>
+
+
+		
+	
+<!-- Cadre du cartouche de l'aide en bas -->
+	
+	<image name="up_BottomFrame, down_BottomFrame, left_BottomFrame, right_BottomFrame, black_BottomFrame" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>3000</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+	
+	
+	
+	<!-- barre cadre haut -->
+	<image name="up_BottomFrame" extra="true">
+		<size>1 0.0046296</size>									
+		<pos>0.5 0.9375</pos>
+		
+		<pos ifHelpPrompts="false">2 2</pos>
+	</image>
+	
+	<!-- Pour la wheel animatics il faut mettre en place une autre barre haute de l'aide -->
+	<image name="up_BottomFrameNEW" ifSubset="SystemView:wheel-animatics" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>3000</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+	
+		
+	<!-- barre cadre bas -->
+	<image name="down_BottomFrame" extra="true">
+		<size>1 0.0046296</size>									
+		<pos>0.5 0.9976852</pos>										  
+	</image>
+	
+	<!-- barre cadre gauche -->
+	<image name="left_BottomFrame" extra="true">
+		<size>0.0026042 0.0555556</size>									
+		<pos>0.0013021 0.9675926</pos>	
+		
+		<pos ifHelpPrompts="false">2 2</pos>
+	</image>
+	
+	<!-- barre cadre droit -->
+	<image name="right_BottomFrame" extra="true">
+		<size>0.0026042 0.0601852</size>									
+		<pos>0.9986979 0.9652778</pos>		
+		<!-- <pos ifHelpPrompts="false">2 2</pos> -->
+	</image>
+	
+	<!-- fond noir de l'encadrement de l'aide -->
+	<image name="black_BottomFrame" extra="true">
+		<path>./../../art/divers/black.png</path>
+		<zIndex>2999</zIndex>
+		<size>1 0.0657407</size>
+		<pos>0.5 0.9680556</pos>	
+
+		<size ifSubset="SystemView:wheel-animatics">0.85 0.0657407</size>									
+		<pos ifSubset="SystemView:wheel-animatics">0.3 0.9680556</pos>	
+
+		<pos ifHelpPrompts="false">2 2</pos>
+	</image>
+	
+	
+	
+	
+	
+	
+	<!-- barres animées du coin supérieur gauche -->
+	<image name="up_left_bar, left_up_bar" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>18</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+
+	<!-- barre haut coin supérieur gauche -->
+	<image name="up_left_bar" extra="true">
+		<size>0.2869792 0.0046296</size>									
+		<pos>0.1434896 0.0023148</pos>									
+									
+		<storyboard>
+			<animation property="offsetX" from="0" to="-0.11" begin="1100" duration="650" mode="linear"/>
+			<animation property="offsetX" from="-0.11" to="-0.21" begin="5100" duration="900" mode="EaseIn"/>
+			<animation property="offsetX" to="0" begin="6500" duration="2000" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	  
+	</image>
+	
+	<!-- barre gauche coin supérieur gauche -->
+	<image name="left_up_bar" extra="true">
+		<size>0.0026042 0.3703704</size>									
+		<pos>0.0013021 0.0898148</pos>									
+
+		<storyboard>
+			<animation property="size" to="0.0026042 0.5555556" begin="1100" duration="650" mode="linear"/>
+			<animation property="pos" to="0.0013021 0.2824074" begin="1100" duration="650" mode="linear"/>
+			
+			<animation property="size" to="0.0026042 0.7092593" begin="5100" duration="900" mode="EaseIn"/>
+			<animation property="pos" to="0.0013021 0.31" begin="5100" duration="900" mode="EaseIn"/>
+			
+			<animation property="size" to="0.0026042 0.3703704" begin="6500" duration="900" mode="EaseOutCubic"/>
+			<animation property="pos" to="0.0013021 0.11" begin="6500" duration="900" mode="EaseOutCubic"/>
+			
+			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	</image>
+	
+	
+	
+	
+    <video name="video-preview" ifSubset="video-preview:Hide" extra="true">
+		<visible>false</visible>
+    </video>
+	
+	
+	
+		
+  </view>
+  
+  
+  
+  
+  
+  
+  
+    
+  <feature supported="manufacturer">
+    <view name="system">
+      <text name="manufacturerName" extra="true">
+		<origin>0.5 0.5</origin>
+        <!-- <text>${system.sortedBy}</text> -->
+        <text>{system:manufacturer}</text>
+        <alignment>left</alignment>
+        <verticalAlignment>top</verticalAlignment>
+        <fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
+        <fontSize>0.040</fontSize>
+        <pos>0.03 0.068</pos>
+		<pos ifHelpPrompts="false">0.03 0.108</pos>
+        <size>0.942 0.28</size>
+        <zIndex>100</zIndex>
+        <color>${infoColor}</color>
+        <glowColor>00000080</glowColor>
+        <glowSize>1</glowSize>
+		
+		<rotation>-90</rotation>
+		
+		<storyboard>
+			<animation property="offsetX" to="0.05" begin="1350" duration="400" mode="easeOutCubic"/>
+			
+			<animation property="color" to="FFFF00" begin="6000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="6000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="12000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="12000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="18000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="18000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="24000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="24000" duration="100" autoreverse="true" mode="linear"/>
+			
+		</storyboard>
+      </text>
+	  
+	  
+	  <text name="releaseYyear" extra="true">
+	    <origin>0.5 0.5</origin>
+        <text>${system.releaseYearOrNull}</text>
+        <alignment>center</alignment>
+        <verticalAlignment>top</verticalAlignment>
+        <fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
+        <fontSize>0.030</fontSize>
+        <pos>0.0861 0.88</pos>
+		<pos ifHelpPrompts="false">0.0861 0.92</pos>
+        <size>0.94 0.28</size>        
+        <zIndex>100</zIndex>
+        <color>${infoColor}</color>
+        <glowColor>000000A0</glowColor>
+        <glowSize>1</glowSize>
+        <scale>0</scale>       
+				
+		<storyboard>
+			<animation property="offsetX" to="-0.2" begin="" duration="1" mode="linear"/>
+			<animation property="offsetX" to="0" begin="1900" duration="1" mode="linear"/>
+			
+			<animation property="color" to="FFFFFF00" begin="1400" duration="500" autoreverse="true" mode="Linear"/>
+			
+			<animation property="scale" from="0" to="1" begin="1900" duration="1" mode="easeInOut"/>
+			
+			<animation property="color" to="FFFF00" begin="3000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="3000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="9000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="9000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="15000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="15000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="21000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="21000" duration="100" autoreverse="true" mode="linear"/>
+	    </storyboard>		
+		
+      </text> 
+	  
+	  
+	  
+      <text name="fullName" extra="true">
+        <text>${system.fullName}</text>
+		<!-- <text>${system.hardwareType}</text> -->
+        <alignment>left</alignment>
+        <verticalAlignment>top</verticalAlignment>
+        <fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
+        <fontSize>0.024</fontSize>
+        <pos>0.03 0.12</pos>
+        <pos verticalScreen="true">0.03 0.10</pos>         
+        <size>0.94 0.28</size>
+        <zIndex>100</zIndex>
+        <color>D0D0D0FF</color>
+        <glowColor>000000A0</glowColor>
+        <glowSize>1</glowSize>
+      </text>
+	  
+	  
+      
+    </view>
+	
+	
+	
+	
+	
+	
+		
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''      SYSTEM SIMPLE    '''''''''''''''' -->
+<!-- '''''' en complément du simple.xml ''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+
+	
+	
+	<view name="system" ifSubset="SystemView:simple">
+	
+		<text name="manufacturerName">
+			<alignment>right</alignment>
+			<fontSize>0.040</fontSize>
+			<pos>0.711 0.18</pos>
+			<size>0.942 0.28</size>
+			<color>${infoColor}</color>
+			<zIndex>20</zIndex>
+			<rotation>0</rotation>
+				<storyboard>
+					<animation property="offsetX" to="-0.2" begin="" duration="1300" mode="EaseOutCubic"/>
+				</storyboard>	
+		</text>
+		
+		<image name="controllers2" extra="true">		
+			<pos>1.1592917 0.11</pos>	
+			<maxSize>0.3 0.25</maxSize>									
+			<storyboard>
+				<animation property="offsetX" to="-0.475" begin="" duration="1300" mode="EaseOutCubic"/>
+			</storyboard>	
+		</image>
+		
+		<image name="controllers2" ifSubset="system-controllers:Hide">
+			<visible>false</visible>
+		</image>
+		
+		
+		<text name="releaseYyear">
+			<fontSize>0.05</fontSize>
+			<pos>0.93 0.71</pos>
+			<zIndex>20</zIndex>
+			<scale>1</scale>
+			<fontPath>./../../art/fonts/ubuntu-bold.ttf</fontPath>
+					
+			<storyboard>
+				<animation property="color" to="FFFF00" begin="3000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="3000" duration="100" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="9000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="9000" duration="100" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="15000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="15000" duration="100" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="21000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="21000" duration="100" autoreverse="true" mode="linear"/>
+			</storyboard>		
+		</text> 
+		
+		<text name="system_description">
+			<visible>false</visible>
+		</text>
+	
+		<text name="system_description" ifSubset="system-description:Show">
+			<visible>true</visible>
+			<pos>0.071 0.73</pos>
+			<alignment>left</alignment>
+			<size>0.5 0.2</size>
+			<color>${infoColor}</color>
+			<autoScroll>vertical</autoScroll>
+			<zIndex>2000</zIndex>
+		</text>
+	
+	
+	
+		<!-- Placement des stats détaillés avec la HelpPrompts AFFICHER -->
+		<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" ifHelpPrompts="true" extra="true">
+			<storyboard>
+				<animation property="offsetX" to="0.01"/>
+				<animation property="offsetY" to="0.02"/>
+				<animation property="opacity" to="0"/>
+				<animation property="opacity" from="0" to="1" begin="300" duration="1300" mode="linear"/>
+			</storyboard>
+		</text>
+
+	
+		<!-- Placement des stats détaillés avec la HelpPrompts MASQUER -->
+		<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" ifHelpPrompts="false" extra="true">
+			<storyboard>
+				<animation property="offsetX" to="0.01"/>
+				<animation property="offsetY" to="-0.03"/>
+				<animation property="opacity" to="0"/>
+				<animation property="opacity" from="0" to="1" begin="700" duration="300" mode="Linear"/>
+				
+			</storyboard>
+		</text>
+		
+		
+		
+		
+		
+		
+	
+	
+	</view>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''      SYSTEM HORIZONTAL  '''''''''''''''' -->
+<!-- '''''' en complément du horizontal.xml ''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+
+	
+	
+	<view name="system" ifSubset="SystemView:horizontal">
+	
+		
+		<!-- barre cadre droit de l'aide à suppr si pas d'aide afficher -->
+		<image name="right_BottomFrame" extra="true">
+			<pos ifHelpPrompts="false">2 2</pos>
+		</image>
+		
+	
+	
+	</view>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''      SYSTEM VERTICAL    '''''''''''''''' -->
+<!-- '''''' en complément du vertical.xml ''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+
+	
+	<view name="system" ifSubset="SystemView:vertical">
+
+	
+		<image name="controllers2" extra="true">
+			<pos>1.1572917 0.05</pos>	
+			<maxSize>0.2302083 0.1787037</maxSize>												
+			<storyboard>
+				<animation property="offsetX" to="-0.4" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			</storyboard>	
+		</image>
+		
+		<image name="controllers2" ifSubset="system-controllers:Hide">
+			<visible>false</visible>
+		</image>
+		
+
+		
+		<text name="manufacturerName">
+			<alignment>right</alignment>
+			<fontSize>0.040</fontSize>
+			<pos>0.911 0.38</pos>
+			<size>0.942 0.28</size>
+			<color>${infoColor}</color>
+			<zIndex>16</zIndex>
+			
+			<rotation>0</rotation>
+			
+				<storyboard>
+					<animation property="offsetX" to="-0.4" begin="6500" duration="1500" mode="EaseOutCubic"/>
+				</storyboard>	
+		</text>
+		
+		<text name="releaseYyear">
+			<fontSize>0.05</fontSize>
+			<pos>1.151 0.44</pos>
+			<zIndex>16</zIndex>
+			<scale>1</scale>
+			<fontPath>./../../art/fonts/ubuntu-bold.ttf</fontPath>
+					
+			<storyboard>
+				<animation property="offsetX" to="-0.2" begin="6500" duration="1500" mode="EaseOutCubic"/>
+				<animation property="color" to="FFFF00" begin="3000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="3000" duration="100" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="9000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="9000" duration="100" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="15000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="15000" duration="100" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="21000" duration="1000" autoreverse="true" mode="linear"/>
+				<animation property="offsetY" to="-0.005" begin="21000" duration="100" autoreverse="true" mode="linear"/>
+			</storyboard>		
+		</text> 
+	
+		<text name="system_description" ifSubset="system-description:Show" extra="true">
+			<pos>1.0819 0.64</pos>
+			<size>0.317 0.293</size>
+			<color>${infoColor}</color>
+			<autoScroll>vertical</autoScroll>
+
+			<storyboard>
+				<animation property="offsetX" to="-0.409" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			</storyboard>	
+
+		</text>
+		
+		<!-- Animation de la bar jaune + stats détaillés -->
+					<!-- <image name="YellowBarDesc" ifSubset="InfoCustomView:detailed" ifHelpPrompts="false"  extra="true"> -->
+						<!-- <origin>0.5 0.5</origin>									 -->
+						<!-- <size>0.0510417 0.312963</size> -->
+						<!-- <pos>0.0885417 0.575</pos> -->
+						<!-- <path>./../../art/divers/YellowBarDesc.png</path> -->
+						<!-- <zIndex>10</zIndex> -->
+						<!-- <opacity>0</opacity> -->
+						
+						<!-- <storyboard> -->
+							<!-- <animation property="opacity" from="0" to="1" begin="300" duration="100" mode="Linear"/> -->
+							<!-- <animation property="offsetY" to="0.25" begin="300" duration="700" mode="easeInOut"/> -->
+						<!-- </storyboard> -->
+						
+					<!-- </image> -->
+	
+		<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" ifHelpPrompts="false" extra="true">
+			<storyboard>
+				<animation property="offsetX" to="0.005"/>
+				<animation property="offsetY" to="-0.02"/>
+				<animation property="opacity" to="0"/>
+				<animation property="opacity" from="0" to="1" begin="700" duration="300" mode="Linear"/>
+			</storyboard>
+		</text>
+		
+		
+		<!-- Placement des stats détaillés avec la HelpPrompts -->
+		<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" ifHelpPrompts="true" extra="true">
+			<storyboard>
+				<animation property="offsetY" to="0.005"/>
+				<animation property="opacity" to="0"/>
+				<animation property="opacity" from="0" to="1" begin="300" duration="1300" mode="linear"/>
+			</storyboard>
+		</text>
+		
+		
+		
+		
+	
+	</view>
+	
+	
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- ''''''''''      SYSTEM WHEEL       ''''''''''''' -->
+<!-- ''''''''' en complément du wheel.xml ''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+	
+<view name="system" ifSubset="SystemView:wheel">
+
+	<text name="manufacturerName" extra="true">
+        <pos>0.08 0.068</pos>
+		<pos ifHelpPrompts="false">0.03 0.108</pos>
+		<storyboard>
+			<animation property="color" to="FFFF00" begin="6000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="6000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="12000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="12000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="18000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="18000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="24000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="24000" duration="100" autoreverse="true" mode="linear"/>
+		</storyboard>
+      </text>
+	  
+	  
+	  <text name="releaseYyear" extra="true">
+				
+		<storyboard>
+			<animation property="color" to="FFFFFF00" begin="" duration="500" autoreverse="true" mode="Linear"/>
+			<animation property="scale" from="0" to="1" begin="500" duration="1" mode="easeInOut"/>
+			
+			<animation property="color" to="FFFF00" begin="3000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="3000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="9000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="9000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="15000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="15000" duration="100" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="21000" duration="1000" autoreverse="true" mode="linear"/>
+			<animation property="offsetY" to="-0.005" begin="21000" duration="100" autoreverse="true" mode="linear"/>
+	    </storyboard>		
+		
+   
+      </text> 
+	
+	
+	<image name="logo">
+		<storyboard event="activate" repeatAt="300">
+				<animation property="scale" to="1.25" begin="" duration="300" mode="EaseInOut"/>
+				<animation property="saturation" to="0" begin="4300" duration="2500" autoreverse="true" mode="easeInOut"/>
+				<animation property="scale" to="1.1" begin="10000" duration="300" autoreverse="true" mode="Bump"/>
+		</storyboard>
+		<storyboard event="scroll">
+			<animation property="scale" from="1.25" to="0.9" begin="" duration="1" mode="linear"/>                
+		</storyboard>
+		<storyboard event="deactivate">
+			<animation property="scale" to="0.9" duration="100"/>
+		</storyboard>		
+    </image>
+	
+	
+	
+	
+	
+</view>
+
+
+
+
+
+
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''' SYSTEM WHEEL ANIMATICS  ''''''''''''' -->
+<!-- '''''en complément du wheel-animatics.xml '''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+	
+<view name="system" ifSubset="SystemView:wheel-animatics">
+	
+	<image name="logo">
+		<storyboard event="activate" repeatAt="300">
+				<animation property="scale" to="1" begin="" duration="300" mode="EaseInOut"/>
+				<animation property="saturation" to="0" begin="4300" duration="2500" autoreverse="true" mode="easeInOut"/>
+				<animation property="scale" to="0.9" begin="10000" duration="300" autoreverse="true" mode="Bump"/>
+		</storyboard>
+		<storyboard event="scroll">
+				<animation property="scale" from="1" to="0.65" begin="" duration="1" mode="linear"/>    
+				<animation property="offsetX" from="0" to="0.03" begin="1000" duration="1000" mode="EaseInOut"/>
+				<animation property="offsetX" from="0.03" to="0.3" begin="5000" duration="1500" mode="EaseInOut"/>
+		</storyboard>
+		<storyboard event="deactivate">
+			<animation property="scale" to="0.65" duration="100"/>
+				<animation property="offsetX" from="0" to="0.03" begin="1000" duration="1000" mode="EaseInOut"/>
+				<animation property="offsetX" from="0.03" to="0.3" begin="5000" duration="1500" mode="EaseInOut"/>
+		</storyboard>		
+    </image>
+	
+	<image name="controllers2" extra="true">
+		<origin>0.5 0.5</origin>									
+		<pos>1.1817708 0.2101852</pos>									
+		<maxSize>0.3 0.3</maxSize>		
+		<horizontalAlignment>center</horizontalAlignment>
+		<verticalAlignment>center</verticalAlignment>
+		
+		<!-- Rotation normale à 20000 -->
+		<storyboard>
+			<animation property="offsetX" to="-0.34375" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			
+			<animation property="scale" to="0.9" begin="14000" duration="250" autoreverse="true" mode="bump"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+			
+		</storyboard>
+		
+		<!-- Rotation à -90° avec Zoom - -->
+		<storyboard if="${system.theme} == 'astrocade' || ${system.theme} == 'channelf' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor'">
+		
+			<animation property="offsetX" to="-0.34375" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			
+			<animation property="rotation" to="-90" begin="14000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
+			<animation property="scale" to="0.6" begin="14250" duration="250" mode="linear"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+		</storyboard>
+		
+		<!-- Rotation à 90° avec Zoom - -->
+		<storyboard if="${system.theme} == 'colecovision' || ${system.theme} == 'intellivision' || ${system.theme} == 'setup' || ${system.theme} == 'sg-1000' || ${system.theme} == 'vc4000' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu'">
+		
+			<animation property="offsetX" to="-0.34375" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			
+			<animation property="rotation" to="90" begin="14000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
+			<animation property="scale" to="0.6" begin="14250" duration="250" mode="linear"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+		</storyboard>
+		
+		
+		<!-- Rotation à -90° avec Zoom + -->
+		<storyboard if="${system.theme} == 'apfm1000' ||  ${system.theme} == 'arcadia' ||  ${system.theme} == 'arduboy' ||  ${system.theme} == 'atari5200' ||  ${system.theme} == 'gb' ||  ${system.theme} == 'gbc' ||  ${system.theme} == 'megaduck' ||  ${system.theme} == 'odyssey2' ||  ${system.theme} == 'pokemini' ||  ${system.theme} == 'pv1000' || ${system.theme} == 'scummvm' || ${system.theme} == 'scv' || ${system.theme} == 'supervision' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus'">
+		
+			<animation property="offsetX" to="-0.34375" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			
+			<animation property="rotation" to="-90" begin="14000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
+			<animation property="scale" to="1.5" begin="14250" duration="250" mode="linear"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+		</storyboard>
+		
+	</image>
+	
+	
+	<image name="controllers2" ifSubset="system-controllers:Hide">
+		<visible>false</visible>
+	</image>
+
+	<!-- si option video preview enclenché on change le storyboard des manettes -->
+	<image name="controllers2" ifSubset="video-preview:Show" extra="true">
+	
+		<storyboard>
+			<animation property="offsetX" to="-0.34375" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			
+			<animation property="scale" to="0.4" begin="8000" duration="500" mode="EaseInOut"/>
+			<animation property="offsetX" to="-0.28" begin="8000" duration="500" mode="EaseInOut"/>
+			<animation property="offsetY" to="0.114" begin="8000" duration="500" mode="EaseInOut"/>
+		</storyboard>
+
+	</image>
+
+
+	<text name="system_description" ifSubset="system-description:Hide">
+		<opacity>0</opacity>	
+		<pos>1.082 0.62</pos>
+	</text>
+
+	<text name="system_description" ifSubset="system-description:Show">
+		<pos>1.082 0.62</pos>
+		<size>0.323 0.315</size>
+		<color>${infoColor}</color>
+		<autoScroll>vertical</autoScroll>
+		<alignment>right</alignment>
+		<storyboard>
+			<animation property="offsetX" to="-0.415" begin="6500" duration="1500" mode="EaseOutCubic"/>
+		</storyboard>	
+	</text>
+	
+	
+</view>
+
+
+
+
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- ''''''''''    SYSTEM GRID ''''''''''''' -->
+<!-- ''''''''' en complément du grid.xml ''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+	
+<view name="system" ifSubset="SystemView:grid, system-description:Show">
+	
+		
+		
+	<!-- ====	 -->
+	<!-- Encadrement HAUT au dessus de la grid           -->
+	<!-- ====	 -->
+	
+	<image name="up_Frame_border, down_Frame_border, left_Frame_border, right_Frame_border, manufacturer-icon, date-icon, stats-icon" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>18</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+		
+	<image name="up_Frame_border" extra="true">
+		<size>0.6302083 0.0027778</size>									
+		<pos>0.3442708 0.0476852</pos>									
+	</image>
+		
+	<image name="down_Frame_border" extra="true">
+		<size>0.6302083 0.0027778</size>									
+		<pos>0.3442708 0.3486111</pos>									
+	</image>
+	
+	<image name="left_Frame_border" extra="true">
+		<size>0.0015625 0.3037037</size>									
+		<pos>0.0299479 0.1981481</pos>									
+	</image>
+	
+	<image name="right_Frame_border" extra="true">
+		<size>0.0015625 0.3037037</size>									
+		<pos>0.6585938 0.1981481</pos>									
+	</image>
+	
+	<!-- Remplissage d'un black faible opacité -->
+    <image name="bg_Frame" extra="true">
+		<path>${themePath}/art/divers/black.png</path>
+		<size>0.6291667 0.302</size>									
+		<pos>0.0296875 0.0472222</pos>									
+		<zIndex>16</zIndex>
+		<opacity>0.4</opacity>
+    </image>
+	
+	<!-- le Blurs pour affiner la banner -->
+    <screenshader name="blur_Frame" extra="true">
+      <path>${themePath}/art/shaders/blurcrt.glsl</path>
+		<size>0.6291667 0.302</size>									
+		<pos>0.0296875 0.0472222</pos>									
+      <zIndex>17</zIndex>
+      <blur>6</blur>
+    </screenshader>
+	
+	
+	<image name="manufacturer-icon" extra="true">
+		<color>FFFFFF</color>
+		<size>0.0119792 0.0212963</size>									
+		<pos>0.11 0.072</pos>	
+		<!-- On change la position si la date n'est pas visible  -->
+		<pos if="${system.releaseYear} &lt; '1958'">0.045 0.072</pos>
+		<path>./../../art/icons/rvgm-publisher-icon.png</path>
+	</image>
+	
+	<text name="manufacturerName" extra="true">
+		<origin>0 0</origin>
+		<!-- <text>${system.sortedBy}</text> -->
+        <text>{system:manufacturer}</text>
+		<alignment>left</alignment>
+		<verticalAlignment>top</verticalAlignment>
+		<fontPath>./../../art/fonts/charge-vector.otf</fontPath>
+		<fontSize>0.025</fontSize>
+		<pos>0.123 0.0535</pos>	
+		<pos if="${system.releaseYear} &lt; '1958'">0.058 0.0535</pos>
+		<rotation>0</rotation>
+		<size>0.25 0.28</size>
+		<zIndex>2001</zIndex>
+		<color>${infoColor}</color>
+		<glowColor>00000080</glowColor>
+		<glowSize>1</glowSize>
+		<opacity>1</opacity>
+		
+		<storyboard>
+			<animation property="color" to="FFFF00" begin="18000" duration="1000" autoreverse="true" mode="linear"/>
+		</storyboard>
+	</text>
+
+	<image name="date-icon" extra="true">
+		<color>FFFFFF</color>
+		<visible>false</visible>
+		<visible if="${system.releaseYear} &gt; '1958'">true</visible>
+		<size>0.0130208 0.0212963</size>									
+		<pos>0.045 0.072</pos>									
+		<path>./../../art/icons/rvgm-date-icon.png</path>
+	</image>
+	
+	<text name="releaseYyear">
+		<fontSize>0.025</fontSize>
+		<pos>0.075 0.194</pos>
+		<zIndex>16</zIndex>
+		<scale>1</scale>
+		<fontPath>./../../art/fonts/charge-vector.otf</fontPath>
+		<zIndex>2001</zIndex>
+		<color>${baseColor}</color>
+		<glowColor>00000080</glowColor>
+		<glowSize>1</glowSize>
+		
+		<storyboard>
+			<animation property="color" to="FFFF00" begin="20000" duration="1000" autoreverse="true" mode="linear"/>
+		</storyboard>		
+	</text> 
+
+	<text name="system_description">
+        <origin>0.5 0.5</origin>
+		<visible>true</visible>
+		<fontPath>./../../art/fonts/BarlowCondensed-Regular.ttf</fontPath>
+		<fontSize>0.026</fontSize>
+		<size>0.407 0.189</size>									
+		<pos>0.2405 0.188</pos>	
+		<pos ifSubset="InfoCustomView:nothing">0.2405 0.205</pos>	
+		<alignment>left</alignment>
+		<color>${frameColor}</color>
+		<autoScroll>vertical</autoScroll>
+		<zIndex>2001</zIndex>
+	</text>
+	
+	<image name="Consoles" extra="static">
+      <tile>false</tile>
+	  <pos>0.55625 0.199537</pos>									
+	  <maxSize>0.178125 0.26125937778</maxSize>									
+      <origin>0.5 0.5</origin>
+      <zIndex>13</zIndex>
+	  <scale>1</scale>
+	  <linearSmooth>true</linearSmooth>
+	  <zIndex>2001</zIndex>
+    </image>
+	
+	<!-- On masque l'icone STAT par défaut -->
+	<image name="stats-icon" extra="true">
+		<visible>false</visible>
+	</image>
+	
+	<!-- On affiche l'icone STAT seulement si l'utilisateur à choisi Total des jeux ou stats détaillés -->
+	<image name="stats-icon" ifSubset="InfoCustomView:total|detailed" extra="true">
+		<color>FFFFFF</color>
+		<size>0.028125 0.05</size>									
+		<pos>0.0510417 0.3138889</pos>									
+		<path>./../../art/icons/rvgm-playcount-icon.png</path>
+	</image>
+</view>
+
+
+
+<view name="system" ifSubset="SystemView:grid,system-description:Hide">
+	<text name="system_description, releaseYyear, manufacturerName">
+		<visible>false</visible>
+	</text>
+	
+	<imagegrid name="imagegrid">
+		<pos>0.0215 0.027</pos>
+		<pos ifHelpPrompts="false">0.0215 0.057</pos>	
+		<size>0.648 0.893</size>
+		<!-- <autoLayout>0 5</autoLayout> -->
+	</imagegrid>
+	
+	<image name="Consoles, controllers2" extra="true">
+		<visible>false</visible>
+	</image>
+	
+	
+	<text name="systemInfoEx, systemInfoEx2, systemInfoEx3, systemInfoExNull" extra="static">
+		<fontSize>0.023</fontSize>
+		<size>0.45 0.28</size>
+		<pos>0.545 -0.119</pos>
+		<alignment>right</alignment>
+    </text>
+</view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- ''''''''''    SYSTEM FIGURINE '''''''''''''''''' -->
+<!-- '''''' en complément du figurines.xml '''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+<!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
+	
+<view name="system" ifSubset="SystemView:figurines">
+	
+		
+	<!-- ==== -->
+	<!-- Encadrement LOGO   -->
+	<!-- ==== -->
+	
+	<image name="up_Logo_line, down_Logo_line, left_Logo_line, right_Logo_line, fill_Logo">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>18</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+		
+	<image name="up_Logo_line" extra="true">
+		<size>0.3322917 0.0027778</size>									
+		<pos>0.1806875 0.0726852</pos>									
+	</image>
+	
+	<image name="down_Logo_line" extra="true">
+		<size>0.3322917 0.0027778</size>									
+		<pos>0.1806875 0.2384259</pos>									
+	</image>
+	
+	<image name="left_Logo_line" extra="true">
+		<size>0.0015625 0.1685185</size>									
+		<pos>0.0137604 0.1555556</pos>									
+	</image>
+	
+	<image name="right_Logo_line" extra="true">
+		<size>0.0015625 0.1685185</size>									
+		<pos>0.3476146 0.1555556</pos>									
+	</image>
+	
+	<image name="fill_Logo" extra="true">
+		<size>0.3322917 0.162963</size>									
+		<pos>0.1806875 0.1555556</pos>									
+		<color>000000</color>
+		<opacity>0.85</opacity>
+	</image>
+	
+	<!-- ==== -->
+	<!-- Encadrement DESC   -->
+	<!-- ==== -->
+	
+	<image name="up_Frame_border, down_Frame_border, left_Frame_border, right_Frame_border, manufacturer-icon, date-icon, stats-icon" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>18</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+		
+	<image name="up_Frame_border" extra="true">
+		<size>0.6302083 0.0027778</size>									
+		<pos>0.6742708 0.0476852</pos>									
+	</image>
+		
+	<image name="down_Frame_border" extra="true">
+		<size>0.6302083 0.0027778</size>									
+		<pos>0.6742708 0.3486111</pos>									
+	</image>
+	
+	<image name="left_Frame_border" extra="true">
+		<size>0.0015625 0.3037037</size>									
+		<pos>0.3599479 0.1981481</pos>									
+	</image>
+	
+	<image name="right_Frame_border" extra="true">
+		<size>0.0015625 0.3037037</size>									
+		<pos>0.9885938 0.1981481</pos>									
+	</image>
+	
+	<!-- Remplissage d'un black faible opacité -->
+    <image name="bg_Frame" extra="true">
+		<path>${themePath}/art/divers/black.png</path>
+		<size>0.6291667 0.302</size>									
+		<pos>0.3596875 0.0472222</pos>									
+		<zIndex>16</zIndex>
+		<opacity>0.4</opacity>
+    </image>
+	
+	<!-- le Blurs pour affiner la banner -->
+    <screenshader name="blur_Frame" extra="true">
+      <path>${themePath}/art/shaders/blurcrt.glsl</path>
+		<size>0.6291667 0.302</size>									
+		<pos>0.3596875 0.0472222</pos>									
+      <zIndex>17</zIndex>
+      <blur>6</blur>
+    </screenshader>
+	
+	<image name="manufacturer-icon" extra="true">
+		<color>FFFFFF</color>
+		<size>0.0119792 0.0212963</size>									
+		<pos>0.44 0.072</pos>	
+		<!-- On change la position si la date n'est pas visible  -->
+		<pos if="${system.releaseYear} &lt; '1958'">0.375 0.072</pos>
+		<path>./../../art/icons/rvgm-publisher-icon.png</path>
+	</image>
+	
+	<text name="manufacturerName" extra="true">
+		<origin>0 0</origin>
+		<!-- <text>${system.sortedBy}</text> -->
+        <text>{system:manufacturer}</text>
+		<alignment>left</alignment>
+		<verticalAlignment>top</verticalAlignment>
+		<fontPath>./../../art/fonts/charge-vector.otf</fontPath>
+		<fontSize>0.025</fontSize>
+		<pos>0.453 0.0535</pos>	
+		<pos if="${system.releaseYear} &lt; '1958'">0.388 0.0535</pos>
+		<rotation>0</rotation>
+		<size>0.25 0.28</size>
+		<zIndex>2001</zIndex>
+		<color>${infoColor}</color>
+		<glowColor>00000080</glowColor>
+		<glowSize>1</glowSize>
+		<opacity>1</opacity>
+		
+		<storyboard>
+			<animation property="color" to="FFFF00" begin="18000" duration="1000" autoreverse="true" mode="linear"/>
+		</storyboard>
+	</text>
+
+	<image name="date-icon" extra="true">
+		<color>FFFFFF</color>
+		<visible>false</visible>
+		<visible if="${system.releaseYear} &gt; '1958'">true</visible>
+		<size>0.0130208 0.0212963</size>									
+		<pos>0.375 0.072</pos>									
+		<path>./../../art/icons/rvgm-date-icon.png</path>
+	</image>
+	
+	<text name="releaseYyear">
+		<fontSize>0.025</fontSize>
+		<pos>0.405 0.194</pos>
+		<zIndex>16</zIndex>
+		<scale>1</scale>
+		<fontPath>./../../art/fonts/charge-vector.otf</fontPath>
+		<zIndex>2001</zIndex>
+		<color>${baseColor}</color>
+		<glowColor>00000080</glowColor>
+		<glowSize>1</glowSize>
+		
+		<storyboard>
+			<animation property="color" to="FFFF00" begin="20000" duration="1000" autoreverse="true" mode="linear"/>
+		</storyboard>		
+	</text> 
+
+	<text name="system_description">
+        <origin>0.5 0.5</origin>
+		<visible>true</visible>
+		<fontPath>./../../art/fonts/BarlowCondensed-Regular.ttf</fontPath>
+		<fontSize>0.026</fontSize>
+		<size>0.407 0.189</size>									
+		<pos>0.5705 0.188</pos>	
+		<pos ifSubset="InfoCustomView:nothing">0.5705 0.205</pos>	
+		
+		<!-- Description élargie si aucun visuel console ou contrôleur -->
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.60 0.189</size>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.667 0.188</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,InfoCustomView:nothing">0.667 0.205</pos>
+
+		<alignment>left</alignment>
+		<color>${frameColor}</color>
+		<autoScroll>vertical</autoScroll>
+		<zIndex>2001</zIndex>
+	</text>
+	
+	<image name="Consoles" extra="static">
+      <tile>false</tile>
+	  <pos>0.88625 0.199537</pos>									
+	  <maxSize>0.178125 0.26125937778</maxSize>									
+      <origin>0.5 0.5</origin>
+	  <scale>1</scale>
+	  <linearSmooth>true</linearSmooth>
+	  <zIndex>2001</zIndex>
+    </image>
+	
+	
+	
+	
+	<!-- On masque l'icone STAT par défaut -->
+	<image name="stats-icon" extra="true">
+		<visible>false</visible>
+	</image>
+	
+	<!-- On affiche l'icone STAT seulement si l'utilisateur à choisi Total des jeux ou stats détaillés -->
+	<image name="stats-icon" ifSubset="InfoCustomView:total|detailed" extra="true">
+		<visible>true</visible>
+		<color>FFFFFF</color>
+		<size>0.028125 0.05</size>									
+		<pos>0.3810417 0.3138889</pos>									
+		<path>./../../art/icons/rvgm-playcount-icon.png</path>
+	</image>
+	
+	
+</view>
+
+
+<!-- disposition si l'utilisateur n'affiche pas les descriptions -->
+
+<!-- Finitions graphiques avec description système -->
+
+
+<view name="system" ifSubset="SystemView:figurines">
+
+<!-- Fond du bandeau des statistiques -->
+<image name="stats_banner_bg" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<origin>0 0</origin>
+	<pos>0.0129792 0.2333334</pos>
+	<size>0.7113541 0.0351852</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0351852</size>
+	<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0351852</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0351852</size>
+	<color>000000</color>
+	<opacity>0.85</opacity>
+	<zIndex>18</zIndex>
+</image>
+
+<!-- Accent graphique du bandeau -->
+<image name="stats_banner_accent" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<origin>0 0</origin>
+	<pos>0.0129792 0.2333334</pos>
+	<size>0.003125 0.0351852</size>
+	<color>${baseColor}</color>
+	<zIndex>19</zIndex>
+</image>
+
+<!-- Finitions graphiques du bandeau des statistiques -->
+<image name="stats_banner_top, stats_banner_bottom, stats_banner_right, stats_banner_corner" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<origin>0 0</origin>
+	<color>${baseColor}</color>
+	<zIndex>19</zIndex>
+</image>
+
+<image name="stats_banner_top" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.0129792 0.2333334</pos>
+	<size>0.7113541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0018519</size>
+	<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0018519</size>
+</image>
+
+<image name="stats_banner_bottom" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.0129792 0.2666667</pos>
+	<size>0.7113541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0018519</size>
+	<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0018519</size>
+	<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0018519</size>
+</image>
+
+<image name="stats_banner_right" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.7232916 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5612916 0.2333334</pos>
+	<pos ifSubset="user-logo:none,user-username:none">0.5112916 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3481354 0.2333334</pos>
+	<size>0.0010417 0.0351852</size>
+</image>
+
+<image name="stats_banner_corner" ifSubset="InfoCustomView:total|detailed" extra="true">
+	<pos>0.7023333 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5403333 0.2333334</pos>
+	<pos ifSubset="user-logo:none,user-username:none">0.4903333 0.2333334</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3271771 0.2333334</pos>
+	<size>0.022 0.0046296</size>
+</image>
+
+<!-- Renforts graphiques des angles du cadre Logo -->
+<image name="logo_corner_tl_h, logo_corner_tl_v, logo_corner_br_h, logo_corner_br_v" extra="true">
+	<path>./../../art/divers/white.png</path>
+	<color>${baseColor}</color>
+	<origin>0 0</origin>
+	<zIndex>19</zIndex>
+</image>
+
+<!-- Angle supérieur gauche -->
+<image name="logo_corner_tl_h" extra="true">
+	<pos>0.0121979 0.0513889</pos>
+	<size>0.0322917 0.0055556</size>
+</image>
+
+<image name="logo_corner_tl_v" extra="true">
+	<pos>0.0121979 0.0513889</pos>
+	<size>0.003125 0.0388889</size>
+</image>
+
+<!-- Angle inférieur droit -->
+<image name="logo_corner_br_h" extra="true">
+	<pos>0.3168854 0.2171296</pos>
+	<size>0.0322917 0.0055556</size>
+</image>
+
+<image name="logo_corner_br_v" extra="true">
+	<pos>0.3460521 0.1837963</pos>
+	<size>0.003125 0.0388889</size>
+</image>
+
+	<text name="system_description, releaseYyear, manufacturerName">
+		<visible>false</visible>
+	</text>
+	
+	<image name="up_Frame_border, down_Frame_border, left_Frame_border, right_Frame_border, manufacturer-icon, date-icon, stats-icon, bg_Frame" extra="true">
+		<visible>false</visible>
+	</image>
+	
+    <screenshader name="blur_Frame" extra="true">
+		<visible>false</visible>
+    </screenshader>
+	
+	<text name="systemInfoEx, systemInfoEx2, systemInfoEx3, systemInfoExNull, systemInfo" extra="static">
+		<fontSize>0.023</fontSize>
+		<size>0.7113541 0.28</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.28</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4993541 0.28</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.28</size>
+		<pos>0.0129792 0.1107778</pos>
+		<alignment>center</alignment>
+	</text>
+
+	<!-- Ajustement vertical du nombre total de jeux -->
+	<text name="systemInfo" ifSubset="InfoCustomView:total" extra="static">
+		<pos>0.0129792 0.1097778</pos>
+	</text>
+	
+	<!-- Ligne décorative sous les encadrements -->
+	<image name="header_bottom_line, header_bottom_left, header_bottom_right" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0 0.5</origin>
+		<zIndex>19</zIndex>
+	</image>
+
+	<!-- Ligne horizontale principale -->
+	<image name="header_bottom_line" extra="true">
+		<pos>0.0129792 0.2816297</pos>
+		<size>0.7113541 0.0018519</size>
+
+		<!-- Sans console ni contrôleur -->
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.5493541 0.0018519</size>
+
+		<!-- Sans profil utilisateur -->
+		<size ifSubset="user-logo:none,user-username:none">0.4993541 0.0018519</size>
+
+		<!-- Logo système uniquement -->
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.0018519</size>
+		<pos ifSubset="InfoCustomView:nothing">0.0129792 0.2427408</pos>
+</image>
+
+<!-- Renfort gauche -->
+<image name="header_bottom_left" extra="true">
+	<pos>0.0129792 0.2816297</pos>
+	<size>0.055 0.0055556</size>
+	<pos ifSubset="InfoCustomView:nothing">0.0129792 0.2427408</pos>
+</image>
+
+<!-- Renfort droit -->
+<image name="header_bottom_right" extra="true">
+	<pos>0.6693333 0.2816297</pos>
+	<size>0.055 0.0055556</size>
+
+	<!-- Sans console ni contrôleur -->
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5073333 0.2816297</pos>
+
+	<!-- Sans profil utilisateur -->
+	<pos ifSubset="user-logo:none,user-username:none">0.4573333 0.2816297</pos>
+
+	<!-- Logo système uniquement -->
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.2941771 0.2816297</pos>
+	<pos ifSubset="InfoCustomView:nothing">0.6693333 0.2427408</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,InfoCustomView:nothing">0.5073333 0.2427408</pos>
+	<pos ifSubset="user-logo:none,user-username:none,InfoCustomView:nothing">0.4573333 0.2427408</pos>
+	<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,InfoCustomView:nothing">0.2941771 0.2427408</pos>
+</image>
+	
+	<image name="up_Logo_line" extra="true"><pos>0.1806875 0.0541667</pos></image>
+	<image name="down_Logo_line" extra="true"><pos>0.1806875 0.2199074</pos></image>
+	<image name="left_Logo_line" extra="true"><pos>0.0137604 0.1370371</pos></image>
+	<image name="right_Logo_line" extra="true"><pos>0.3476146 0.1370371</pos></image>
+	<image name="fill_Logo" extra="true"><pos>0.1806875 0.1370371</pos></image>
+</view>
+
+
+
+
+<!-- Alternance console et contrôleur -->
+<view name="system" ifSubset="SystemView:figurines,system-consoles:Show,system-controllers:Show">
+
+<image name="Consoles" extra="static">
+	<storyboard repeat="forever">
+
+		<animation property="rotation" from="0" to="-8" begin="7300" duration="200" mode="easeIn"/>
+		<animation property="rotation" from="-8" to="-25" begin="7500" duration="300" mode="easeIn"/>
+		<animation property="scale" from="1" to="0.01" begin="7500" duration="300" mode="easeIn"/>
+		<animation property="offsetY" from="0" to="0.035" begin="7500" duration="300" mode="easeIn"/>
+		<animation property="opacity" from="1" to="0" begin="7650" duration="150" mode="easeOut"/>
+
+		<animation property="rotation" from="-25" to="25" begin="7900" duration="1"/>
+		<animation property="offsetY" from="0.035" to="0.035" begin="7900" duration="1"/>
+
+		<animation property="scale" from="0.01" to="1" begin="15000" duration="350" mode="easeOut"/>
+		<animation property="rotation" from="25" to="8" begin="15000" duration="250" mode="easeOut"/>
+		<animation property="rotation" from="8" to="0" begin="15250" duration="150" mode="easeOut"/>
+		<animation property="offsetY" from="0.035" to="0" begin="15000" duration="350" mode="easeOut"/>
+		<animation property="opacity" from="0" to="1" begin="15000" duration="200" mode="easeIn"/>
+
+		<animation property="opacity" from="1" to="1" begin="15500" duration="1"/>
+
+	</storyboard>
+</image>
+
+
+<image name="controllers2" extra="true">
+	<pos>0.88625 0.19</pos>
+	<maxSize>0.17 0.23</maxSize>
+	<origin>0.5 0.5</origin>
+	<zIndex>2000</zIndex>
+	<scale>0.01</scale>
+	<rotation>25</rotation>
+	<opacity>0</opacity>
+
+	<storyboard repeat="forever">
+
+		<animation property="scale" from="0.01" to="1" begin="7500" duration="350" mode="easeOut"/>
+		<animation property="rotation" from="25" to="8" begin="7500" duration="250" mode="easeOut"/>
+		<animation property="rotation" from="8" to="0" begin="7750" duration="150" mode="easeOut"/>
+		<animation property="offsetY" from="0.035" to="0" begin="7500" duration="350" mode="easeOut"/>
+		<animation property="opacity" from="0" to="1" begin="7500" duration="200" mode="easeIn"/>
+
+		<animation property="rotation" from="0" to="-8" begin="14800" duration="200" mode="easeIn"/>
+		<animation property="rotation" from="-8" to="-25" begin="15000" duration="300" mode="easeIn"/>
+		<animation property="scale" from="1" to="0.01" begin="15000" duration="300" mode="easeIn"/>
+		<animation property="offsetY" from="0" to="0.035" begin="15000" duration="300" mode="easeIn"/>
+		<animation property="opacity" from="1" to="0" begin="15150" duration="150" mode="easeOut"/>
+
+		<animation property="rotation" from="-25" to="25" begin="15400" duration="1"/>
+		<animation property="offsetY" from="0.035" to="0.035" begin="15400" duration="1"/>
+
+		<animation property="opacity" from="0" to="0" begin="15500" duration="1"/>
+
+	</storyboard>
+</image>
+
+</view>
+
+
+<!-- Encadrement console et contrôleur sans description -->
+<view name="system" ifSubset="SystemView:figurines">
+
+	<image name="up_Console_line, down_Console_line, left_Console_line, right_Console_line, fill_Console" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<zIndex>18</zIndex>
+		<origin>0.5 0.5</origin>
+	</image>
+
+	<image name="up_Console_line" extra="true">
+		<size>0.15 0.0027778</size>
+		<pos>0.435 0.0541667</pos>
+	</image>
+
+	<image name="down_Console_line" extra="true">
+		<size>0.15 0.0027778</size>
+		<pos>0.435 0.2199074</pos>
+	</image>
+
+	<image name="left_Console_line" extra="true">
+		<size>0.0015625 0.1685185</size>
+		<pos>0.35921875 0.1370371</pos>
+	</image>
+
+	<image name="right_Console_line" extra="true">
+		<size>0.0015625 0.1685185</size>
+		<pos>0.51078125 0.1370371</pos>
+	</image>
+
+	<image name="fill_Console" extra="true">
+		<size>0.15 0.162963</size>
+		<pos>0.435 0.1370371</pos>
+		<color>000000</color>
+		<opacity>0.85</opacity>
+	</image>
+	
+	<!-- Renforts graphiques des angles du cadre Console -->
+	<image name="console_corner_tl_h, console_corner_tl_v, console_corner_br_h, console_corner_br_v" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0 0</origin>
+		<zIndex>19</zIndex>
+		<visible ifSubset="system-consoles:Hide,system-controllers:Hide">false</visible>
+	</image>
+
+	<!-- Angle supérieur gauche -->
+	<image name="console_corner_tl_h" extra="true">
+		<pos>0.35765625 0.0513889</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+
+	<image name="console_corner_tl_v" extra="true">
+		<pos>0.35765625 0.0513889</pos>
+		<size>0.003125 0.0388889</size>
+	</image>
+
+	<!-- Angle inférieur droit -->
+	<image name="console_corner_br_h" extra="true">
+		<pos>0.4800521 0.2171296</pos>
+		<size>0.0322917 0.0055556</size>
+	</image>
+
+	<image name="console_corner_br_v" extra="true">
+		<pos>0.50921875 0.1837963</pos>
+		<size>0.003125 0.0388889</size>
+	</image>	
+
+	<!-- Masquage du cadre si aucun visuel -->
+	<image name="up_Console_line, down_Console_line, left_Console_line, right_Console_line, fill_Console" ifSubset="system-consoles:Hide,system-controllers:Hide" extra="true">
+		<visible>false</visible>
+	</image>
+
+</view>
+
+
+<!-- Masquage de la console -->
+<view name="system" ifSubset="SystemView:figurines,system-consoles:Hide">
+	<image name="Consoles" extra="static">
+		<visible>false</visible>
+	</image>
+</view>
+
+<!-- Masquage du contrôleur -->
+<view name="system" ifSubset="SystemView:figurines,system-controllers:Hide">
+	<image name="controllers2" extra="true">
+		<visible>false</visible>
+	</image>
+</view>
+
+<!-- Affichage du contrôleur seul -->
+<view name="system" ifSubset="SystemView:figurines,system-consoles:Hide,system-controllers:Show">
+	<image name="controllers2" extra="true">
+		<visible>true</visible>
+		<pos>0.88625 0.19</pos>
+		<maxSize>0.17 0.23</maxSize>
+		<origin>0.5 0.5</origin>
+		<zIndex>2000</zIndex>
+		<scale>1</scale>
+		<rotation>0</rotation>
+		<opacity>1</opacity>
+	</image>
+</view>
+
+<!-- Repositionnement des visuels sans description -->
+<view name="system" ifSubset="SystemView:figurines">
+
+	<image name="Consoles" extra="static">
+		<pos>0.435 0.1370371</pos>
+		<maxSize>0.13 0.135</maxSize>
+	</image>
+
+	<image name="controllers2" extra="true">
+		<pos>0.435 0.1370371</pos>
+		<maxSize>0.13 0.135</maxSize>
+	</image>
+
+</view>
+
+	
+	
+
+<view name="system" ifSubset="SystemView:figurines,system-description:Show">
+	<image name="desc_new_bg" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.0541667</pos>
+		<size>0.2545938 0.3529814</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.4165938 0.3199981</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4665938 0.2896175</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6286438 0.2705231</size>
+		<color>000000</color>
+		<zIndex>16</zIndex>
+		<opacity>0.85</opacity>
+	</image>
+	<image name="desc_new_top" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.0541667</pos>
+		<size>0.2545938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.4165938 0.0027778</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4665938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6286438 0.0027778</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_bottom" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.4043703</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.3713870</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.3410064</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.3219120</pos>
+		<size>0.2545938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.4165938 0.0027778</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4665938 0.0027778</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6286438 0.0027778</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_left" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7340000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5720000 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5220000 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3599500 0.0541667</pos>
+		<size>0.0015625 0.3529814</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0015625 0.3199981</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0015625 0.2896175</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0015625 0.2705231</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_right" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.9870313 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9870313 0.0541667</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.9870313 0.0541667</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9870313 0.0541667</pos>
+		<size>0.0015625 0.3529814</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0015625 0.3199981</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0015625 0.2896175</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0015625 0.2705231</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_tl_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7324400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5704400 0.0527767</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5204400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3583900 0.0527767</pos>
+		<size>0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0322900 0.0055600</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_tl_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7324400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5704400 0.0527767</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5204400 0.0527767</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3583900 0.0527767</pos>
+		<size>0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0031250 0.0388900</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_br_h" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.9578638 0.4029781</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9578638 0.3699948</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.9578638 0.3396142</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9578638 0.3205198</pos>
+		<size>0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0322900 0.0055600</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0322900 0.0055600</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_br_v" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.9870338 0.3696481</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9870338 0.3366648</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.9870338 0.3062842</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9870338 0.2871898</pos>
+		<size>0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0031250 0.0388900</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0031250 0.0388900</size>
+		<color>${baseColor}</color>
+		<zIndex>19</zIndex>
+		<opacity>1</opacity>
+	</image>
+	<image name="desc_new_separator" extra="true">
+		<path>${themePath}/art/divers/white.png</path>
+		<origin>0 0</origin>
+		<visible>true</visible>
+		<pos>0.7460000 0.1077037</pos>
+		<size>0.2305938 0.0018519</size>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5840000 0.1117037</pos>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.3925938 0.0018519</size>
+		<pos ifSubset="user-logo:none,user-username:none">0.5340000 0.1127037</pos>
+		<size ifSubset="user-logo:none,user-username:none">0.4425938 0.0018519</size>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3719500 0.1177037</pos>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6046438 0.0018519</size>
+		<color>${baseColor}</color>
+		<opacity>0.65</opacity>
+		<zIndex>2000</zIndex>
+	</image>
+	<text name="system_description">
+		<visible>true</visible>
+		<origin>0 0</origin>
+		<verticalAlignment>top</verticalAlignment>
+		<fontPath>${themePath}/art/fonts/Exo2-Medium.ttf</fontPath>
+		<fontSize>0.020</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.024</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none">0.024</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.025</fontSize>
+		<pos>0.7460000 0.1157037</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5840000 0.1193037</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5340000 0.1205037</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3719500 0.1253037</pos>
+		<size>0.2305938 0.2774444</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.3925938 0.2408611</size>
+		<size ifSubset="user-logo:none,user-username:none">0.4425938 0.2139101</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6046438 0.1927935</size>
+	</text>
+	<text name="desc_new_year" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<alignment>left</alignment>
+		<verticalAlignment>center</verticalAlignment>
+		<fontPath>${themePath}/art/fonts/charge-vector.otf</fontPath>
+		<text>${system.releaseYearOrNull}</text>
+		<color>${baseColor}</color>
+		<visible>false</visible>
+		<visible if="${system.releaseYear} &gt; '1958'">true</visible>
+		<fontSize>0.0190000</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.0213750</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none">0.0221670</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0253330</fontSize>
+		<pos>0.7650000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6053750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5561673 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3972827 0.0880000</pos>
+		<size>0.0520000 0.0360000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0585000 0.0405000</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0606684 0.0420012</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0693316 0.0479988</size>
+	</text>
+	<text name="desc_new_manufacturer" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<alignment>left</alignment>
+		<verticalAlignment>center</verticalAlignment>
+		<fontPath>${themePath}/art/fonts/charge-vector.otf</fontPath>
+		<text>{system:manufacturer}</text>
+		<color>${infoColor}</color>
+		<visible>{system:manufacturer} != '' &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg") &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png")</visible>
+		<fontSize>0.0190000</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.0213750</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none">0.0221670</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0253330</fontSize>
+		<pos>0.8400000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6897500 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6436698 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4972802 0.0880000</pos>
+		<pos if="${system.releaseYear} &lt; '1958'">0.7650000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.6053750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5561673 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3972827 0.0880000</pos>
+		<size>0.1075938 0.0360000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.2549688 0.0405000</size>
+		<size ifSubset="user-logo:none,user-username:none">0.3000910 0.0420012</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4426466 0.0479988</size>
+		<size if="${system.releaseYear} &lt; '1958'">0.1825938 0.0360000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.3393438 0.0405000</size>
+		<size ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3875935 0.0420012</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5426441 0.0479988</size>
+	</text>
+	<image name="desc_new_date_icon" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<path>${themePath}/art/icons/rvgm-date-icon.png</path>
+		<color>FFFFFF</color>
+		<visible>false</visible>
+		<visible if="${system.releaseYear} &gt; '1958'">true</visible>
+		<pos>0.7460000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5840000 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.5340000 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3719500 0.0880000</pos>
+		<size>0.0130208 0.0212963</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0146484 0.0239583</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0151914 0.0248464</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0173606 0.0283944</size>
+	</image>
+	<image name="desc_new_manufacturer_icon" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<path>${themePath}/art/icons/rvgm-publisher-icon.png</path>
+		<color>FFFFFF</color>
+		<visible>{system:manufacturer} != '' &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg") &amp;&amp; !exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png")</visible>
+		<pos>0.8210000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6683750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6215025 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4719475 0.0880000</pos>
+		<pos if="${system.releaseYear} &lt; '1958'">0.7460000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.5840000 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5340000 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3719500 0.0880000</pos>
+		<size>0.0119792 0.0212963</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.0134766 0.0239583</size>
+		<size ifSubset="user-logo:none,user-username:none">0.0139761 0.0248464</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0159719 0.0283944</size>
+	</image>
+	<image name="desc_new_manufacturer_logo" extra="true">
+		<origin>0 0.5</origin>
+		<zIndex>2001</zIndex>
+		<path>firstfile("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg","${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png")</path>
+		<color>FFFFFF</color>
+		<visible>{system:manufacturer} != '' &amp;&amp; (exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".svg") || exists("${themePath}/art/manufacturer/" + lower({system:manufacturer}) + ".png"))</visible>
+		<pos>0.8210000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6683750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6215025 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4719475 0.0880000</pos>
+		<pos if="${system.releaseYear} &lt; '1958'">0.7460000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide" if="${system.releaseYear} &lt; '1958'">0.5840000 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.5340000 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none" if="${system.releaseYear} &lt; '1958'">0.3719500 0.0880000</pos>
+		<maxSize>0.0950000 0.0320000</maxSize>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.1068750 0.0360000</maxSize>
+		<maxSize ifSubset="user-logo:none,user-username:none">0.1108365 0.0373344</maxSize>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.1266635 0.0426656</maxSize>
+	</image>
+	<image name="desc_new_country_flag" extra="true">
+		<origin>1 0.5</origin>
+		<zIndex>2001</zIndex>
+		<color>FFFFFF</color>
+		<path>(lower({system:manufacturer}) == 'nintendo' || lower({system:manufacturer}) == 'sega' || lower({system:manufacturer}) == 'sony' || lower({system:manufacturer}) == 'nec' || lower({system:manufacturer}) == 'snk' || lower({system:manufacturer}) == 'capcom' || lower({system:manufacturer}) == 'bandai' || lower({system:manufacturer}) == 'epoch co' || lower({system:manufacturer}) == 'sharp' || lower({system:manufacturer}) == 'namco' || lower({system:manufacturer}) == 'casio' || lower({system:manufacturer}) == 'fujitsu' || lower({system:manufacturer}) == 'cave' || lower({system:manufacturer}) == 'pioneer' || lower({system:manufacturer}) == 'sammy' || lower({system:manufacturer}) == 'tomy' || lower({system:manufacturer}) == 'othello') ? "${themePath}/art/flags/jp.svg" : (lower({system:manufacturer}) == 'atari' || lower({system:manufacturer}) == 'microsoft' || lower({system:manufacturer}) == 'commodore' || lower({system:manufacturer}) == 'apple' || lower({system:manufacturer}) == 'coleco' || lower({system:manufacturer}) == 'mattel' || lower({system:manufacturer}) == 'adobe' || lower({system:manufacturer}) == 'sun' || lower({system:manufacturer}) == 'worlds of wonder' || lower({system:manufacturer}) == '3do company' || lower({system:manufacturer}) == 'fairchild' || lower({system:manufacturer}) == 'spectravideo' || lower({system:manufacturer}) == 'mb' || lower({system:manufacturer}) == 'amazon' || lower({system:manufacturer}) == 'valve' || lower({system:manufacturer}) == 'epic games' || lower({system:manufacturer}) == 'electronic arts' || lower({system:manufacturer}) == 'entex' || lower({system:manufacturer}) == 'kevin bates' || lower({system:manufacturer}) == 'atmel' || lower({system:manufacturer}) == 'tiger electronics' || lower({system:manufacturer}) == 'apf electronics inc.' || lower({system:manufacturer}) == 'emerson' || lower({system:manufacturer}) == 'bally' || lower({system:manufacturer}) == 'texas instruments' || lower({system:manufacturer}) == 'tandy' || lower({system:manufacturer}) == 'magnavox - philips') ? "${themePath}/art/flags/us.svg" : (lower({system:manufacturer}) == 'acorn computers' || lower({system:manufacturer}) == 'acorn' || lower({system:manufacturer}) == 'amstrad' || lower({system:manufacturer}) == 'sinclair' || lower({system:manufacturer}) == 'enterprise computers' || lower({system:manufacturer}) == 'oric' || lower({system:manufacturer}) == 'mgt' || lower({system:manufacturer}) == 'dragon data' || lower({system:manufacturer}) == 'camputers') ? "${themePath}/art/flags/gb.svg" : (lower({system:manufacturer}) == 'thomson') ? "${themePath}/art/flags/fr.svg" : (lower({system:manufacturer}) == 'hartung' || lower({system:manufacturer}) == 'interton') ? "${themePath}/art/flags/de.svg" : (lower({system:manufacturer}) == 'philips') ? "${themePath}/art/flags/nl.svg" : (lower({system:manufacturer}) == 'gaelco') ? "${themePath}/art/flags/es.svg" : (lower({system:manufacturer}) == 'cd projekt') ? "${themePath}/art/flags/pl.svg" : (lower({system:manufacturer}) == 'nokia') ? "${themePath}/art/flags/fi.svg" : (lower({system:manufacturer}) == 'game park') ? "${themePath}/art/flags/kr.svg" : (lower({system:manufacturer}) == 'bit corporation' || lower({system:manufacturer}) == 'dunhuang technology') ? "${themePath}/art/flags/tw.svg" : (lower({system:manufacturer}) == 'vtech' || lower({system:manufacturer}) == 'watara') ? "${themePath}/art/flags/hk.svg" : (lower({system:manufacturer}) == 'aamber') ? "${themePath}/art/flags/nz.svg" : (lower({system:manufacturer}) == 'elektronika') ? "${themePath}/art/flags/su.svg" : ""</path>
+		<visible>exists((lower({system:manufacturer}) == 'nintendo' || lower({system:manufacturer}) == 'sega' || lower({system:manufacturer}) == 'sony' || lower({system:manufacturer}) == 'nec' || lower({system:manufacturer}) == 'snk' || lower({system:manufacturer}) == 'capcom' || lower({system:manufacturer}) == 'bandai' || lower({system:manufacturer}) == 'epoch co' || lower({system:manufacturer}) == 'sharp' || lower({system:manufacturer}) == 'namco' || lower({system:manufacturer}) == 'casio' || lower({system:manufacturer}) == 'fujitsu' || lower({system:manufacturer}) == 'cave' || lower({system:manufacturer}) == 'pioneer' || lower({system:manufacturer}) == 'sammy' || lower({system:manufacturer}) == 'tomy' || lower({system:manufacturer}) == 'othello') ? "${themePath}/art/flags/jp.svg" : (lower({system:manufacturer}) == 'atari' || lower({system:manufacturer}) == 'microsoft' || lower({system:manufacturer}) == 'commodore' || lower({system:manufacturer}) == 'apple' || lower({system:manufacturer}) == 'coleco' || lower({system:manufacturer}) == 'mattel' || lower({system:manufacturer}) == 'adobe' || lower({system:manufacturer}) == 'sun' || lower({system:manufacturer}) == 'worlds of wonder' || lower({system:manufacturer}) == '3do company' || lower({system:manufacturer}) == 'fairchild' || lower({system:manufacturer}) == 'spectravideo' || lower({system:manufacturer}) == 'mb' || lower({system:manufacturer}) == 'amazon' || lower({system:manufacturer}) == 'valve' || lower({system:manufacturer}) == 'epic games' || lower({system:manufacturer}) == 'electronic arts' || lower({system:manufacturer}) == 'entex' || lower({system:manufacturer}) == 'kevin bates' || lower({system:manufacturer}) == 'atmel' || lower({system:manufacturer}) == 'tiger electronics' || lower({system:manufacturer}) == 'apf electronics inc.' || lower({system:manufacturer}) == 'emerson' || lower({system:manufacturer}) == 'bally' || lower({system:manufacturer}) == 'texas instruments' || lower({system:manufacturer}) == 'tandy' || lower({system:manufacturer}) == 'magnavox - philips') ? "${themePath}/art/flags/us.svg" : (lower({system:manufacturer}) == 'acorn computers' || lower({system:manufacturer}) == 'acorn' || lower({system:manufacturer}) == 'amstrad' || lower({system:manufacturer}) == 'sinclair' || lower({system:manufacturer}) == 'enterprise computers' || lower({system:manufacturer}) == 'oric' || lower({system:manufacturer}) == 'mgt' || lower({system:manufacturer}) == 'dragon data' || lower({system:manufacturer}) == 'camputers') ? "${themePath}/art/flags/gb.svg" : (lower({system:manufacturer}) == 'thomson') ? "${themePath}/art/flags/fr.svg" : (lower({system:manufacturer}) == 'hartung' || lower({system:manufacturer}) == 'interton') ? "${themePath}/art/flags/de.svg" : (lower({system:manufacturer}) == 'philips') ? "${themePath}/art/flags/nl.svg" : (lower({system:manufacturer}) == 'gaelco') ? "${themePath}/art/flags/es.svg" : (lower({system:manufacturer}) == 'cd projekt') ? "${themePath}/art/flags/pl.svg" : (lower({system:manufacturer}) == 'nokia') ? "${themePath}/art/flags/fi.svg" : (lower({system:manufacturer}) == 'game park') ? "${themePath}/art/flags/kr.svg" : (lower({system:manufacturer}) == 'bit corporation' || lower({system:manufacturer}) == 'dunhuang technology') ? "${themePath}/art/flags/tw.svg" : (lower({system:manufacturer}) == 'vtech' || lower({system:manufacturer}) == 'watara') ? "${themePath}/art/flags/hk.svg" : (lower({system:manufacturer}) == 'aamber') ? "${themePath}/art/flags/nz.svg" : (lower({system:manufacturer}) == 'elektronika') ? "${themePath}/art/flags/su.svg" : "")</visible>
+		<pos>0.9765938 0.0840000</pos>
+		<maxSize>0.0230000 0.0306667</maxSize>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.9765938 0.0855000</pos>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.0258750 0.0345000</maxSize>
+		<pos ifSubset="user-logo:none,user-username:none">0.9765938 0.0860000</pos>
+		<maxSize ifSubset="user-logo:none,user-username:none">0.0268330 0.0357773</maxSize>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.9765938 0.0880000</pos>
+		<maxSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.0306670 0.0408893</maxSize>
+	</image>
+</view>
+</feature>
+  
+</theme>

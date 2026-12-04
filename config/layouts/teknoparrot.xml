@@ -56,6 +56,31 @@
 		<pos ifHelpPrompts="false">0.4895833 0.7213889</pos>
 	</image>
 	
+
+	<!-- Collector Arcade : cadre et description selon les Help Prompts -->
+	<image name="desc_cadre_bas" extra="true">
+		<y>0.2574074</y>	
+		<y ifHelpPrompts="false">0.3148148</y>	
+	</image>
+
+	<image name="desc_fond_black" extra="true">
+		<y>0.05</y>
+		<h>0.2083333</h>
+		<h ifHelpPrompts="false">0.2648148</h>
+	</image>
+
+	<text name="description_Id" extra="true">
+		<y>0.139407407</y>
+		<y ifHelpPrompts="true" ifSubset="descriptionFontSize:auto">0.136629629</y>
+		<y ifHelpPrompts="false">0.146</y>
+		<h ifHelpPrompts="false">0.15</h>
+		<y ifHelpPrompts="false" ifSubset="descriptionFontSize:auto">0.150629630</y>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:mini">0.155555556</h>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:small">0.145370370</h>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:medium">0.156481481</h>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:maxi">0.144444444</h>
+	</text>
+
 </customView>
 
 

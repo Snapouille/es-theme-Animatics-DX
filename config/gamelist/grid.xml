@@ -119,7 +119,9 @@ originally based on: "carbon"
 		<centerSelection>true</centerSelection>
 		<scrollLoop>true</scrollLoop>
 		<imageSource>thumbnail</imageSource>
-		<gameImage>./../../art/divers/noboxart.png</gameImage>
+		<imageSource ifSubset="boxfrontDisplay:3d">boxart</imageSource>
+		<gameImage ifSubset="boxfrontDisplay:2d">./../../art/divers/noboxart.png</gameImage>
+		<gameImage ifSubset="boxfrontDisplay:3d">./../../art/divers/noboxart_3d.png</gameImage>
 		<zIndex>60</zIndex>
 		
     </imagegrid>

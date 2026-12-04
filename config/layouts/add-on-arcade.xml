@@ -8,6 +8,10 @@
 
 <view name="gamecarousel" if=" 
                ${system.theme} == 'arcade' 
+			|| ${system.theme} == 'nelfeplay-scoring'
+			|| ${system.theme} == 'nelfeplay-adventure'
+			|| ${system.theme} == 'nelfeplay-multiplayer'
+			|| ${system.theme} == 'nelfeplay-challenges'
 			|| ${system.theme} == 'atomiswave' 
 			|| ${system.theme} == 'auto-verticalarcade' 
 			|| ${system.theme} == 'auto-lightgun' 
@@ -85,6 +89,15 @@
 		<size>0.575 0.12</size>
 		<pos ifHelpPrompts="false">0.18 0.146</pos>
 		<size ifHelpPrompts="false">0.575 0.15</size>
+			<size ifHelpPrompts="true" ifSubset="descriptionFontSize:mini">0.575 0.114444444</size>
+			<size ifHelpPrompts="true" ifSubset="descriptionFontSize:small">0.575 0.115370370</size>
+			<size ifHelpPrompts="true" ifSubset="descriptionFontSize:medium">0.575 0.101481481</size>
+			<size ifHelpPrompts="true" ifSubset="descriptionFontSize:maxi">0.575 0.096851852</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:mini">0.575 0.155555556</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:small">0.575 0.145370370</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:medium">0.575 0.156481481</size>
+			<size ifHelpPrompts="false" ifSubset="descriptionFontSize:maxi">0.575 0.144444444</size>
+		<pos ifHelpPrompts="false" ifSubset="descriptionFontSize:auto">0.18 0.150629630</pos>
 	</text>
 	
 	<!-- Encadrement de la zone Description -->
@@ -381,6 +394,10 @@
 
 <customView name="collector" if=" 
                ${system.theme} == 'arcade' 
+			|| ${system.theme} == 'nelfeplay-scoring'
+			|| ${system.theme} == 'nelfeplay-adventure'
+			|| ${system.theme} == 'nelfeplay-multiplayer'
+			|| ${system.theme} == 'nelfeplay-challenges'
 			|| ${system.theme} == 'atomiswave' 
 			|| ${system.theme} == 'auto-verticalarcade' 
 			|| ${system.theme} == 'auto-lightgun' 
@@ -477,9 +494,15 @@
 
 	
 	<text name="description_Id" extra="true">
-		<y>0.132</y>
+		<y>0.139407407</y>
+		<y ifHelpPrompts="true" ifSubset="descriptionFontSize:auto">0.136629629</y>
 		<y ifHelpPrompts="false">0.146</y>
 		<h ifHelpPrompts="false">0.15</h>
+		<y ifHelpPrompts="false" ifSubset="descriptionFontSize:auto">0.150629630</y>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:mini">0.155555556</h>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:small">0.145370370</h>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:medium">0.156481481</h>
+		<h ifHelpPrompts="false" ifSubset="descriptionFontSize:maxi">0.144444444</h>
 	</text>
 	
 	

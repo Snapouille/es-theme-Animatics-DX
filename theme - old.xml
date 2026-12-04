@@ -1,0 +1,972 @@
+﻿<!--
+Theme: Animatix-DX for Retrobat / Batocera / Emuelec
+author: Snapouille
+version : V1.3
+license: creative commons CC-BY-NC-SA
+originally based on: "carbon"
+-->
+<theme defaultView="detailed">
+<formatVersion>7</formatVersion>
+
+<variables>
+    <baseColor>8b0000</baseColor>
+    <gradientEndColor>6b2020</gradientEndColor>
+    <centerFadeColor>8b000050</centerFadeColor>
+    <backgroundColor>200000</backgroundColor>
+    <bottomBarColor>8b0000c0</bottomBarColor>
+    <glowColor>Ab000020</glowColor>
+    <systemInfoColor>DDDDDDD8</systemInfoColor>
+    <groupColor>BD4747</groupColor>
+    <groupSeparatorColor>BD4747</groupSeparatorColor>
+    <tilesViewName>Tiles</tilesViewName>
+    <iconsViewName>Icons</iconsViewName>
+    <roundBorderSubsetName>Round borders</roundBorderSubsetName>
+    <blinkBorderSubsetName>Blinking borders</blinkBorderSubsetName>
+	<yes>Yes</yes>
+	<no>No</no>
+    <previewBarSubsetName>Preview bar</previewBarSubsetName>
+    <zoomboxesSubsetName>Zoom boxes</zoomboxesSubsetName>
+    <orientationSubsetName>Orientation</orientationSubsetName>
+    <videosSubsetName>Videos</videosSubsetName>
+    <logosSubsetName>Logos</logosSubsetName>
+    <systemViewExInfos>Extended system informations</systemViewExInfos>
+    <animationsSubsetName>Transition Animations</animationsSubsetName>
+    <hideselectionSubsetName>Hide selection</hideselectionSubsetName>
+    <systemBackgroundName>System background</systemBackgroundName>
+	<systembackground.snap>Avatar animation</systembackground.snap>
+	<systembackground.carboncontrol>Carbon Controller</systembackground.carboncontrol>
+	<systembackground.randomvideo>Random Video</systembackground.randomvideo>
+	<systembackground.fanart>Random Fanart</systembackground.fanart>
+    <optimizesmallscreensSubsetName>Optimize for small screens</optimizesmallscreensSubsetName>
+    <helpSubsetName>Help icons</helpSubsetName>
+    <systemViewName>System view</systemViewName>
+    <systemview.horizontal>Horizontal</systemview.horizontal>
+    <systemview.simple>Simple</systemview.simple>
+    <systemview.vertical>Vertical</systemview.vertical>
+    <systemview.wheel>Wheel</systemview.wheel>
+    <systemview.grid>Grid</systemview.grid>
+    <systemview.figurines>Figurines (New)</systemview.figurines>
+	<collectorview>Collector</collectorview>
+    <colored>Colored</colored>
+	<subset.region>Region</subset.region>
+    <subset.colorset>Colorset</subset.colorset>
+	<InfoCustomView>Infos / Statistics</InfoCustomView>
+    <subset.shader>Shader</subset.shader>
+    <glowSubsetName>Glow selection</glowSubsetName>
+	<!-- Bouttons d'aide -->
+    <helpbuttons>Button location</helpbuttons>
+    <xboxbuttons>Xbox buttons</xboxbuttons>
+    <xboxbuttonslegacy>Xbox buttons legacy</xboxbuttonslegacy>
+    <psxbuttons>Playstation buttons</psxbuttons>
+    <psxbuttonslegacy>Playstation buttons legacy</psxbuttonslegacy>
+    <arcadebuttons>Arcade buttons</arcadebuttons>
+	<!-- Fin des boutons d'aide -->
+    <marquee>marquee</marquee>
+    <image>image</image>
+    <text>text</text>
+    <thumbnail>thumbnail</thumbnail>
+    <animatedInfobar>Animated preview bar</animatedInfobar>
+	<subset.logostyle>Logo Style</subset.logostyle>
+	<color>Colorful</color>
+	<blackandwhite>Black and White</blackandwhite>
+	<custom>Custom</custom>
+	<user.logo>Your Logo</user.logo>
+	<user.username>Your Nickname</user.username>
+	<system-description>System descriptions</system-description>
+	<video-preview>Random Video Preview</video-preview>
+	<figurine-description>Figurine Description</figurine-description>
+	<figurine-description-delay>Figurine Description Delay</figurine-description-delay>
+	<delay-1-second>1 second</delay-1-second>
+	<delay-3-seconds>3 seconds</delay-3-seconds>
+	<delay-8-seconds>8 seconds</delay-8-seconds>
+	<system-consoles>Console images</system-consoles>
+	<system-controllers>Controllers</system-controllers>
+	<show>Show</show>
+	<hide>Hide</hide>
+	<bigboxesview>Boxes - Big Size</bigboxesview>
+	<mediumboxesview>Boxes - Medium Size</mediumboxesview>
+	<smallboxesview>Boxes - Small Size</smallboxesview>
+	<gameNameboxesview>Boxes - With game Name</gameNameboxesview>
+	<user.help>Help for custom logo and nickname</user.help>
+	<subset.frameColor>Frame Color</subset.frameColor>	
+	<subset.infoColor>Text and Data Color</subset.infoColor>	
+	<mistyrose>Misty Rose</mistyrose>
+	<gamelistFont>Gamelist: Typo</gamelistFont>
+	<gamelistFontSize>Gamelist: font size</gamelistFontSize>
+	<gamelistLines>Gamelist: Number of lines</gamelistLines>
+	<background.Display>Background Display</background.Display>
+	<background.Move>Background Movement</background.Move>
+	<descriptionFontSize>Description font size</descriptionFontSize>
+	<boxfront.Display>Boxfront</boxfront.Display>
+	<boxback.Display>Boxback</boxback.Display>
+	<cartridge.Display>Cartridge</cartridge.Display>
+	<fanartOpacity>Fanart overlay Opacity</fanartOpacity>
+	<gamelistOpacity>Gamelist Opacity</gamelistOpacity>
+	<gamelistColor>Gamelist Color</gamelistColor>
+	<infoPanelOpacity>Info Panel Opacity</infoPanelOpacity>
+	<infoPanelColor>Info Panel Color</infoPanelColor>
+	<colorBlack>Black</colorBlack>
+	<colorAnthracite>Anthracite</colorAnthracite>
+	<colorSlateGrey>Slate Grey</colorSlateGrey>
+	<colorMidnightBlue>Midnight Blue</colorMidnightBlue>
+	<colorPetrolBlue>Petrol Blue</colorPetrolBlue>
+	<colorGraphiteBrown>Graphite Brown</colorGraphiteBrown>
+	<colorForestGreen>Forest Green</colorForestGreen>
+	<colorDarkBurgundy>Dark Burgundy</colorDarkBurgundy>
+	<background.Ambience>Background Ambience</background.Ambience>
+	<dark>Dark</dark>
+	<light>Light</light>
+	<GameNumber>Game</GameNumber>
+	<GamesNumber>Games</GamesNumber>
+	<GamesFavs>Favorites</GamesFavs>
+	<NumberPlayed>Played</NumberPlayed>	
+	<theme.mostplayed>Most played:</theme.mostplayed>	
+	<theme.lastplayedLabel>Last Played: </theme.lastplayedLabel>
+	<theme.timesPlayedLabel>Times Played: </theme.timesPlayedLabel>
+	<theme.gameTimeLabel>Game Time: </theme.gameTimeLabel>	
+	<subset.Grid_View_Size>Grid view : Size</subset.Grid_View_Size>
+	
+	<wheel.shape>wheel shape</wheel.shape>
+	<curved>standard curved</curved>
+	<vertical>vertical</vertical>
+	<logo.style>logo style</logo.style>
+	<rectcustom>customized rectangle</rectcustom>
+	<ovalcustom>customized oval</ovalcustom>
+	<ovalcarbon>oval carbon</ovalcarbon>
+	<ovalsilver>oval silver</ovalsilver>
+	<logounified>Logo unified</logounified>
+	<logos.displayed>logos displayed</logos.displayed>
+	<logo.opacity>Unselected logos opacity</logo.opacity>
+	<add-on.Arcade>Arcade add-on installed?</add-on.Arcade>
+	
+	<arcade.bar.type>Arcade Systems Bar Style</arcade.bar.type>
+	<classic>Classic</classic>
+	<modern>Modern</modern>
+	<steampunk>Steampunk</steampunk>
+	<retro80s>Retro 80s</retro80s>
+	<scandinavian>Scandinavian</scandinavian>
+	<artdeco>Art Deco</artdeco>
+	<barTypeFanartOnly>No bar, fanart only</barTypeFanartOnly>
+
+	<room.display>Room style - Other systems</room.display>
+	<room.fanart>Fullscreen fanart</room.fanart>
+	<room.room>Room ambience</room.room>
+	
+	<desk.type>Desk Type</desk.type>
+	<wood1>Oakwood</wood1>
+	<wood2>Walnutwood</wood2>
+	<wood3>Amberwood</wood3>
+	<wood4>Sunwood</wood4>
+	<wood5>Rosewood</wood5>
+	<wood6>Comic-Cartoon Raw Wood</wood6>
+	<wood7>Comic-Cartoon Frosted Wood</wood7>
+	<wood8>Comic-Cartoon Dark Wood</wood8>
+	<leather1>Ornathide</leather1>
+	<leather2>Ravenhide</leather2>
+	<leather3>Copperhide</leather3>
+	<metal1>Rust Browned Metal</metal1>
+	<metal2>Shadowsteel</metal2>
+	<cosmos>Starveil</cosmos>
+	<leopard>Leopard Adorn</leopard>
+	<magma>Moltencore</magma>
+	<marble>Nightmarble</marble>
+	<onthegreen>on the Green</onthegreen>
+	
+	<figurine.Display>figurines</figurine.Display>
+	<figurine.Animation>Figurine Animations</figurine.Animation>
+	<figurine.systemOnly>Display only system figurines</figurine.systemOnly>
+	<figurine.addonOrSystem>Display add-on figurines or system if missing</figurine.addonOrSystem>
+	<figurine.addonOnly>Display only add-on figurines</figurine.addonOnly>
+	<figurine.none>Do not display figurines</figurine.none>
+	
+</variables>
+  
+  
+<!-- Personalisation Utilisateurs-->
+	<include>./your-nickname.xml</include>
+	<include ifArch="windows">./../../../../your-nickname.xml</include> <!-- On check à la racine de Retrobat si l'user a coller le xml custom -->
+	<include ifNotArch="windows">./../your-nickname.xml</include> <!-- On check à la racine Theme de Batocera si l'user a coller le xml custom -->
+	<include>./config/system/user-variables.xml</include>
+
+<!-- Language  -->
+	<include lang="de">./config/lang/de.xml</include>
+	<include lang="es">./config/lang/es.xml</include>
+	<include lang="fr">./config/lang/fr.xml</include>
+	<include lang="it">./config/lang/it.xml</include>
+	<include lang="ja">./config/lang/ja.xml</include>
+	<include lang="nl">./config/lang/nl.xml</include>
+	<include lang="pl">./config/lang/pl.xml</include>
+	<include lang="pt">./config/lang/pt.xml</include>
+	<include lang="ru">./config/lang/ru.xml</include>
+  
+<!-- Subset options for Regional Artwork and Logos -->
+<subset name="artworkregion" displayName="${subset.region}">
+	<include name="eu" displayName="${europe}"/>
+	<include name="us" displayName="${usa}"/>
+	<include name="jp" displayName="${japan}"/>
+</subset>
+  
+  
+<!-- Colorsets  -->
+ <subset name="colorset" displayName="${subset.colorset}">
+    <include name="cyan"  displayName="${cyan}">./config/colorset/cyan.xml</include>
+    <include name="blue" displayName="${blue}">./config/colorset/blue.xml</include>
+    <include name="gray" displayName="${gray}">./config/colorset/gray.xml</include>
+    <include name="green" displayName="${green}">./config/colorset/green.xml</include>
+	<include name="orange"  displayName="${orange}">./config/colorset/orange.xml</include>
+    <include name="purple"  displayName="${purple}">./config/colorset/purple.xml</include>
+    <include name="red" displayName="${red}">./config/colorset/red.xml</include>
+    <include name="yellow" displayName="${yellow}">./config/colorset/yellow.xml</include>
+ </subset>
+
+
+<subset name="frame_color" displayName="${subset.frameColor}">
+	<include name="auto"  displayName="${auto_frame_color}"/>
+	<include name="Dimgrey"  displayName="${dimgrey}"/>
+	<include name="Silver"  displayName="${silver}"/>
+	<include name="Ivory"  displayName="${ivory}"/>
+	<include name="Lavenderblush" displayName="${lavenderblush}"/>
+	<include name="Mistyrose" displayName="${mistyrose}"/>
+	<include name="Lightpink" displayName="${lightpink}"/>
+	<include name="Deeppink" displayName="${deeppink}"/>
+	<include name="Palevioletred" displayName="${palevioletred}"/>
+	<include name="Plum" displayName="${plum}"/>
+	<include name="Orchid" displayName="${orchid}"/>
+	<include name="Darkorchid" displayName="${darkorchid}"/>
+	<include name="Slateblue" displayName="${slateblue}"/>
+	<include name="Mediumpurple" displayName="${mediumpurple}"/>
+	<include name="Rosybrown" displayName="${rosybrown}"/>
+	<include name="Lightcoral" displayName="${lightcoral}"/>
+	<include name="Tomato" displayName="${tomato}"/>
+	<include name="Orangered" displayName="${orangered}"/>
+	<include name="Crimson" displayName="${crimson}"/>
+	<include name="Lightsalmon" displayName="${lightsalmon}"/>
+	<include name="Darksalmon" displayName="${darksalmon}"/>
+	<include name="Indianred" displayName="${indianred}"/>
+	<include name="Firebrick" displayName="${firebrick}"/>
+	<include name="Maroon" displayName="${maroon}"/>
+	<include name="Papayawhip" displayName="${papayawhip}"/>
+	<include name="Peachpuff" displayName="${peachpuff}"/>
+	<include name="Tan" displayName="${tan}"/>
+	<include name="Sandybrown" displayName="${sandybrown}"/>
+	<include name="Darkorange" displayName="${darkorange}"/>
+	<include name="Chocolate" displayName="${chocolate}"/>
+	<include name="Peru" displayName="${peru}"/>
+	<include name="Sunny" displayName="${sunny}"/>
+	<include name="Yellowgreen" displayName="${yellowgreen}"/>
+	<include name="Chartreuse" displayName="${chartreuse}"/>
+	<include name="Lime" displayName="${lime}"/>
+	<include name="Springgreen" displayName="${springgreen}"/>
+	<include name="Darkseagreen" displayName="${darkseagreen}"/>
+	<include name="Lightcyan" displayName="${lightcyan}"/>
+	<include name="Paleturquoise" displayName="${paleturquoise}"/>
+	<include name="Aquamarine" displayName="${aquamarine}"/>
+	<include name="Aqua" displayName="${aqua}"/>
+	<include name="Turquoise" displayName="${turquoise}"/>
+	<include name="Teal" displayName="${teal}"/>
+	<include name="Cadetblue" displayName="${cadetblue}"/>
+	<include name="Lightskyblue" displayName="${lightskyblue}"/>
+	<include name="Skyblue" displayName="${skyblue}"/>
+	<include name="Deepskyblue" displayName="${deepskyblue}"/>
+	<include name="Cornflowerblue" displayName="${cornflowerblue}"/>
+	<include name="Steelblue" displayName="${steelblue}"/>
+	<include name="Royalblue" displayName="${royalblue}"/>
+	<include name="Midnightblue" displayName="${midnightblue}"/>
+</subset>
+
+
+<subset name="info_color" displayName="${subset.infoColor}">
+	<include name="auto"  displayName="${auto_info_color}"/>
+	<include name="Dimgrey"  displayName="${dimgrey}"/>
+	<include name="Silver"  displayName="${silver}"/>
+	<include name="Ivory"  displayName="${ivory}"/>
+	<include name="Lavenderblush" displayName="${lavenderblush}"/>
+	<include name="Mistyrose" displayName="${mistyrose}"/>
+	<include name="Lightpink" displayName="${lightpink}"/>
+	<include name="Deeppink" displayName="${deeppink}"/>
+	<include name="Palevioletred" displayName="${palevioletred}"/>
+	<include name="Plum" displayName="${plum}"/>
+	<include name="Orchid" displayName="${orchid}"/>
+	<include name="Darkorchid" displayName="${darkorchid}"/>
+	<include name="Slateblue" displayName="${slateblue}"/>
+	<include name="Mediumpurple" displayName="${mediumpurple}"/>
+	<include name="Rosybrown" displayName="${rosybrown}"/>
+	<include name="Lightcoral" displayName="${lightcoral}"/>
+	<include name="Tomato" displayName="${tomato}"/>
+	<include name="Orangered" displayName="${orangered}"/>
+	<include name="Crimson" displayName="${crimson}"/>
+	<include name="Lightsalmon" displayName="${lightsalmon}"/>
+	<include name="Darksalmon" displayName="${darksalmon}"/>
+	<include name="Indianred" displayName="${indianred}"/>
+	<include name="Firebrick" displayName="${firebrick}"/>
+	<include name="Maroon" displayName="${maroon}"/>
+	<include name="Papayawhip" displayName="${papayawhip}"/>
+	<include name="Peachpuff" displayName="${peachpuff}"/>
+	<include name="Tan" displayName="${tan}"/>
+	<include name="Sandybrown" displayName="${sandybrown}"/>
+	<include name="Darkorange" displayName="${darkorange}"/>
+	<include name="Chocolate" displayName="${chocolate}"/>
+	<include name="Peru" displayName="${peru}"/>
+	<include name="Sunny" displayName="${sunny}"/>
+	<include name="Yellowgreen" displayName="${yellowgreen}"/>
+	<include name="Chartreuse" displayName="${chartreuse}"/>
+	<include name="Lime" displayName="${lime}"/>
+	<include name="Springgreen" displayName="${springgreen}"/>
+	<include name="Darkseagreen" displayName="${darkseagreen}"/>
+	<include name="Lightcyan" displayName="${lightcyan}"/>
+	<include name="Paleturquoise" displayName="${paleturquoise}"/>
+	<include name="Aquamarine" displayName="${aquamarine}"/>
+	<include name="Aqua" displayName="${aqua}"/>
+	<include name="Turquoise" displayName="${turquoise}"/>
+	<include name="Teal" displayName="${teal}"/>
+	<include name="Cadetblue" displayName="${cadetblue}"/>
+	<include name="Lightskyblue" displayName="${lightskyblue}"/>
+	<include name="Skyblue" displayName="${skyblue}"/>
+	<include name="Deepskyblue" displayName="${deepskyblue}"/>
+	<include name="Cornflowerblue" displayName="${cornflowerblue}"/>
+	<include name="Steelblue" displayName="${steelblue}"/>
+	<include name="Royalblue" displayName="${royalblue}"/>
+	<include name="Midnightblue" displayName="${midnightblue}"/>
+</subset>
+
+
+  
+<!-- Affichage des logos couleur/n&b -->
+<subset name="logostyle"  ifSubset="SystemView:wheel-animatics|wheel|vertical|horizontal" displayName="${subset.logostyle}">
+	<include name="color" displayName="${color}"/>
+	<include name="black" displayName="${blackandwhite}"/>
+</subset>
+			  
+  
+<!-- Informations complémentaires (statistiques) sur les sets  -->
+<subset name="InfoCustomView" displayName="${InfoCustomView}" extra="true">
+    <include name="detailed" displayName="${infoDetailed}">./config/system/extendedinfo.xml</include>
+    <include name="total" displayName="${totalGamesInfos}"/>
+    <include name="nothing" displayName="${none}"/>
+</subset>
+  
+  
+<!-- 21/11/2025 Vue simple désactivée, je pense que personne ne l'utilise -->
+<!-- je laisse la selection des vues systèmes à ce niveau car sinon j'ai un bug avec l'affichage des statistiques, je sais pas pourquoi     -->
+<!-- Subset options for screen -->
+<subset name="SystemView" displayName="${systemViewName}">
+	<include name="wheel-animatics"  displayName="${systemview.wheel-animatics}">./config/system/systemview/wheel-animatics.xml</include>
+	<include name="wheel" displayName="${systemview.wheel}">./config/system/systemview/wheel.xml</include>
+    <include name="vertical"  displayName="${systemview.vertical}">./config/system/systemview/vertical.xml</include>
+	<include name="horizontal"  displayName="${systemview.horizontal}">./config/system/systemview/horizontal.xml</include>
+	<include name="grid"  displayName="${systemview.grid}">./config/system/systemview/grid.xml</include>
+	<include name="figurines"  displayName="${systemview.figurines}">./config/system/systemview/figurines.xml</include>
+	<!-- <include name="simple" displayName="${systemview.simple}">./config/system/systemview/simple.xml</include> -->
+	<!-- <include name="vertical-arts"  displayName="${systemview.vertical-arts}">./config/system/systemview/vertical-arts.xml</include> -->
+</subset>
+
+
+ <subset name="Grid_View_Size"  ifSubset="SystemView:grid" displayName="${subset.Grid_View_Size}">
+    <include name="auto" displayName="auto"/>
+    <include name="1x1" displayName="1X1"/>
+    <include name="1x2" displayName="1X2"/>
+    <include name="1x3" displayName="1X3"/>
+    <include name="1x4" displayName="1X4"/>
+    <include name="1x5" displayName="1X5"/>
+    <include name="1x6" displayName="1X6"/>
+    <include name="1x7" displayName="1X7"/>
+    <include name="2x1" displayName="2X1"/>
+    <include name="2x2" displayName="2X2"/>
+    <include name="2x3" displayName="2X3"/>
+    <include name="2x4" displayName="2X4"/>
+    <include name="2x5" displayName="2X5"/>
+    <include name="2x6" displayName="2X6"/>
+    <include name="2x7" displayName="2X7"/>
+    <include name="3x1" displayName="3X1"/>
+    <include name="3x2" displayName="3X2"/>
+    <include name="3x3" displayName="3X3"/>
+    <include name="3x4" displayName="3X4"/>
+    <include name="3x5" displayName="3X5"/>
+    <include name="3x6" displayName="3X6"/>
+    <include name="3x7" displayName="3X7"/>
+    <include name="4x1" displayName="4X1"/>
+    <include name="4x2" displayName="4X2"/>
+    <include name="4x3" displayName="4X3"/>
+    <include name="4x4" displayName="4X4"/>
+    <include name="4x5" displayName="4X5"/>
+    <include name="4x6" displayName="4X6"/>
+    <include name="4x7" displayName="4X7"/>
+    <include name="5x1" displayName="5X1"/>
+    <include name="5x2" displayName="5X2"/>
+    <include name="5x3" displayName="5X3"/>
+    <include name="5x4" displayName="5X4"/>
+    <include name="5x5" displayName="5X5"/>
+    <include name="5x6" displayName="5X6"/>
+    <include name="5x7" displayName="5X7"/>
+    <include name="6x1" displayName="6X1"/>
+    <include name="6x2" displayName="6X2"/>
+    <include name="6x3" displayName="6X3"/>
+    <include name="6x4" displayName="6X4"/>
+    <include name="6x5" displayName="6X5"/>
+    <include name="6x6" displayName="6X6"/>
+    <include name="6x7" displayName="6X7"/>
+    <include name="7x1" displayName="7X1"/>
+    <include name="7x2" displayName="7X2"/>
+    <include name="7x3" displayName="7X3"/>
+    <include name="7x4" displayName="7X4"/>
+    <include name="7x5" displayName="7X5"/>
+    <include name="7x6" displayName="7X6"/>
+    <include name="7x7" displayName="7X7"/>
+  </subset>
+
+
+<!-- Affichage description des figurines (ou description animation à voir plus tard) -->
+<subset name="figurine-description" ifSubset="SystemView:figurines" displayName="${figurine-description}">
+	<include name="Hide" displayName="${hide}"/>
+	<include name="Show" displayName="${show}"/>
+</subset>
+
+<!-- Subset délai d'affichage des descriptions de figurines -->
+<subset name="figurine-description-delay" ifSubset="SystemView:figurines" displayName="${figurine-description-delay}">
+	<include name="Delay1s" displayName="${delay-1-second}"/>
+	<include name="Delay3s" displayName="${delay-3-seconds}"/>
+	<include name="Delay8s" displayName="${delay-8-seconds}"/>
+</subset>
+
+<!-- 21/11/2025 Trop de bug dans la vue carboncontrol (manettes fil de fer) mis en standbye pour l'instant -->
+<!-- je pense que plus personne ne l'utilise, on verra ... -->
+  
+<!-- Subset option for System view background -->
+<subset name="systembackground" ifSubset="SystemView:wheel-animatics|wheel|vertical|horizontal|grid" displayName="${systemBackgroundName}">
+    <include name="snap legacy" displayName="${systembackground.snap}">./config/system/systembackground/snaplegacy.xml</include>
+    <include name="smooth wallpaper" displayName="${systembackground.wallpaper}">./config/system/systembackground/smoothwallpaper.xml</include>
+	<!-- <include name="carbon control" displayName="${systembackground.carboncontrol}">./config/system/systembackground/carboncontrollers.xml</include> -->
+    <include name="random video" displayName="${systembackground.randomvideo}">./config/system/systembackground/video.xml</include>
+    <include name="random box" displayName="${systembackground.fanart}">./config/system/systembackground/fanart.xml</include>
+    <include name="random video + fanart" displayName="${systembackground.videofanart}">./config/system/systembackground/videofanart.xml</include>
+</subset>
+
+<subset name="systembackground" ifSubset="SystemView:figurines" displayName="${systemBackgroundName}">
+    <include name="smooth wallpaper" displayName="${systembackground.wallpaper}">./config/system/systembackground/smoothwallpaper.xml</include>
+</subset>
+
+<!-- Affichage des consoles -->
+<subset name="system-consoles" ifSubset="SystemView:figurines|grid" displayName="${system-consoles}">
+	<include name="Show" displayName="${show}"/>
+	<include name="Hide" displayName="${hide}"/>
+</subset>
+  
+<!-- Affichage des Controlleurs-->
+<subset name="system-controllers" displayName="${system-controllers}">
+	<include name="Show" displayName="${show}"/>
+	<include name="Hide" displayName="${hide}"/>
+</subset>
+
+<!-- Affichage des Infos sur les systèmes-->
+<subset name="system-description" displayName="${system-description}">
+	<include name="Show" displayName="${show}">./config/system/show-system-description.xml</include>
+	<include name="Hide" displayName="${hide}"/>
+</subset>
+
+<!-- Affichage d'une video preview sur les systèmes-->
+<subset name="video-preview" displayName="${video-preview}">
+	<include name="Hide" displayName="${hide}"/>
+	<include name="Show" displayName="${show}"/>
+</subset>
+
+<!-- Avatar utilisateur -->
+<subset name="user-logo" displayName="${user.logo}">
+	<include name="none" displayName="${none}" />
+	<include if="{global.cheevos} == true" name="cheevos" displayName="Retroachievements Avatar" />
+	<include name="retroachievements" displayName="Retroachivements standard" />
+	<include name="custom" displayName="${custom}" />
+	<include name="batocera" displayName="Batocera" />
+	<include name="emulationstation" displayName="Emulation Station" />
+	<include name="recalbox" displayName="Recalbox" />
+	<include name="retrobat" displayName="Retrobat" />
+	<include name="retropie" displayName="Retropie" />
+	<include name="tychus" displayName="Tychus Findlay" />
+</subset>
+
+
+<!-- NickName utilisateur -->
+<subset name="user-username" displayName="${user.username}">
+	<include name="none" displayName="${none}" />
+	<include if="{global.cheevos} == true" name="cheevos" displayName="Retroachievements ID: ${cheevos.username}" />
+	<include if="{global.netplay} == true" name="netplay" displayName="Netplay ID: ${global.netplay.username}" />
+	<include name="custom" displayName="${custom}: ${custom.nick}" />
+	<include name="batocera" displayName="Batocera" />
+	<include name="retrobat" displayName="Retrobat" />
+	<include name="retropie" displayName="Retropie" />
+	<include name="animatics-dx" displayName="Animatics-DX" />
+</subset>
+
+
+
+<!-- Aide qu'on peut afficher sur l'utilisation et la save des nickname et logo -->
+<subset name="customHelp" tinyScreen="false" displayName="${user.help}">
+        <include name="Hide" displayName="${hide}"/>
+        <include name="Show" displayName="${show}">./config/help/customHelp.xml</include>
+</subset>
+	
+  
+  
+  
+<!--  MENU Popup  -->
+<view name="menu">
+    <menuText name="menutitle">
+      <fontPath>./art/fonts/flatwheat.ttf</fontPath>
+      <fontSize>0.023</fontSize>
+      <color>${frameColor}</color>
+    </menuText>
+    <menuText name="menufooter">
+      <fontPath>./art/fonts/aucune_snap.ttf</fontPath>
+      <fontSize>0.02</fontSize>
+      <color>777777FF</color>
+    </menuText>
+    <menuText name="menutext">
+      <fontPath>./art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.030</fontSize>
+      <color>969696</color>
+      <separatorColor>282828</separatorColor>
+      <selectorColor>${baseColor}</selectorColor>
+      <selectorColorEnd>${gradientEndColor}</selectorColorEnd>
+      <selectedColor>FFFFFF</selectedColor>
+      <selectorGradientType>horizontal</selectorGradientType>
+    </menuText>
+    <menuTextSmall name="menutextsmall">
+      <fontPath>./art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.02</fontSize>
+      <color>${groupColor}</color>
+    </menuTextSmall>
+	
+	<menuGroup name="menugroup">
+      <fontPath>./art/fonts/flatwheat.ttf</fontPath> 
+      <fontSize>0.023</fontSize>
+      <color>bf9f1c</color>
+      <separatorColor>bf9f1c</separatorColor>    
+      <backgroundColor>${glowColor}</backgroundColor>
+      <lineSpacing>2.7</lineSpacing>
+    </menuGroup>
+	
+    <menuBackground name="menubg">
+      <color>161616</color>
+      <cornerSize>32 32</cornerSize>
+      <path>./art/divers/frame.png</path>
+      <scrollbarColor>96969620</scrollbarColor>
+      <scrollbarCorner>0.49</scrollbarCorner>
+      <scrollbarSize>0.003</scrollbarSize>
+      <scrollbarAlignment>innerright</scrollbarAlignment>
+    </menuBackground>
+	
+    <menuIcons name="menuicons">
+      <iconKodi>./art/icons/Kodi.png</iconKodi>
+      <iconSystem>./art/icons/System.png</iconSystem>
+      <iconUpdates>./art/icons/Updates.png</iconUpdates>
+      <iconGames>./art/icons/Games.png</iconGames>
+      <iconControllers>./art/icons/Controllers.png</iconControllers>
+      <iconUI>./art/icons/UI.png</iconUI>
+      <iconSound>./art/icons/Sound.png</iconSound>
+      <iconNetwork>./art/icons/Network.png</iconNetwork>
+      <iconScraper>./art/icons/Scraper.png</iconScraper>
+      <iconAdvanced>./art/icons/Advanced.png</iconAdvanced>
+      <iconQuit>./art/icons/Quit.png</iconQuit>
+      <iconRestart>./art/icons/Restart.png</iconRestart>
+      <iconShutdown>./art/icons/Shutdown.png</iconShutdown>
+      <iconFastShutdown>./art/icons/Fastshutdown.png</iconFastShutdown>
+      <iconRetroachievements>./art/icons/Contest Snap.png</iconRetroachievements>
+      <iconManual>./art/icons/Manual.png</iconManual>
+    </menuIcons>
+    <menuTextEdit name="menutextedit">
+      <inactive>./art/divers/textinput_ninepatch.png</inactive>
+      <active>./art/textinput_ninepatch_active.png</active>
+    </menuTextEdit>
+    <menuButton name="menubutton">
+      <path>./art/divers/button.png</path>
+      <filledPath>./art/divers/button_filled.png</filledPath>
+      <cornerSize>8 8</cornerSize>
+    </menuButton>
+</view>
+  
+  
+<!-- View always on TOP Manettes Horloge Indicateurs de batterie -->
+<view name="screen">
+
+		<controllerActivity name="controllerActivity">
+			<pos>0.007 0.008</pos>
+			<size>0.185 0.023</size>
+			<itemSpacing>0.003</itemSpacing>
+			<color>FFFFFF90</color>
+			<!-- controllers -->
+			<imagePath>./art/gamepad.svg</imagePath>
+			<gunPath>./art/gun.png</gunPath>
+			<wheelPath>./art/wheel.svg</wheelPath>	
+			<activityColor>A0A0FFC0</activityColor>
+			<hotkeyColor>FFA0A0C0</hotkeyColor>		 
+		</controllerActivity>
+		
+		
+		<text name="clock">
+			<origin>1 1</origin>
+			<color>${baseColor}</color>
+			<fontPath>./art/fonts/gobold-blocky-regular.otf</fontPath>
+			<pos>0.9975 0.993</pos>
+			<size>0.07 0.0275</size>
+			<fontSize>0.024</fontSize>
+		</text>
+
+		<batteryIndicator name="batteryIndicator">
+			  <pos>0.963 0.007</pos>
+			  <size>0.033 0.0275</size>
+			  <horizontalAlignment>right</horizontalAlignment>
+			  <incharge>./art/battery/incharge.svg</incharge>
+			  <full>./art/battery/full.svg</full>
+			  <at75>./art/battery/75.svg</at75>
+			  <at50>./art/battery/50.svg</at50>
+			  <at25>./art/battery/25.svg</at25>
+			  <empty>./art/battery/empty.svg</empty>
+			  <color>FFFFFFA0</color>
+		</batteryIndicator>
+			  
+		
+</view>
+
+
+
+<include>./config/system/system.xml</include>
+<include>./config/system/user.xml</include>
+<include>./config/colorset/color-options.xml</include>
+
+<!-- on charge d'abord des infos par défault pour prévenir si le système est manquant -->
+<include>./system/infos/default.xml</include>
+<include>./system/infos/${system.theme}.xml</include>
+  
+
+
+<!-- Subset options for help -->
+  <subset name="helpsystem" displayName="${helpSubsetName}">
+    <!-- <include name="standard" displayName="${gray}">./config/help/default.xml</include> -->
+    <include name="colored" displayName="${colored}">./config/help/colorhelp.xml</include>
+    <include name="buttons" displayName="${helpbuttons}">./config/help/buttons.xml</include>
+    <include name="xboxbuttons" displayName="${xboxbuttons}">./config/help/xboxbuttons.xml</include>
+    <include name="xboxbuttonslegacy" displayName="${xboxbuttonslegacy}">./config/help/xboxbuttonslegacy.xml</include>
+    <include name="psxbuttons" displayName="${psxbuttons}">./config/help/psxbuttons.xml</include>
+    <include name="psxbuttonslegacy" displayName="${psxbuttonslegacy}">./config/help/psxbuttonslegacy.xml</include>
+    <include name="arcadebuttons" displayName="${arcadebuttons}">./config/help/arcadebuttons.xml</include>
+  </subset>
+  
+  
+<!-- Subset options for screen -->
+	<subset name="shader" displayName="${subset.shader}">
+		<include name="None" displayName="${none}"/>
+		<include name="ScanLines" displayName="${scanlines}">./config/shader/scanlines.xml</include>
+		<include name="Crt" displayName="${crt}">./config/shader/crt.xml</include>
+	</subset>
+	
+	<!-- Choix d'afficher les fanarts ou non -->
+	<subset name="backgroundDisplay" displayName="${background.Display}" appliesTo="detailed, legendary, primacy, rvgm, primacy, gamecarousel, grid  (AUTO=FANART)">
+		<include name="auto" displayName="${auto}"/>
+		<include name="legacy" displayName="${legacy}"/>
+		<include name="fanart" displayName="${fanart}"/>
+		<include name="retro" displayName="${retro}"/>
+	</subset>
+	
+	<!-- Choix d'animer les fanarts ou non -->
+	<subset name="backgroundMove" displayName="${background.Move}" appliesTo="detailed, legendary, primacy, rvgm, primacy, gamecarousel, grid">
+		<include name="yes" displayName="${yes}"/>
+		<include name="no" displayName="${no}"/>
+	</subset>	
+	
+	<!-- Choix de l'ambiance des vues RVGM entre sombre ou clair -->
+	<subset name="backgroundAmbience" displayName="${background.Ambience}" appliesTo="detailed, rvgm, videofull">
+		<include name="Dark" displayName="${dark}"/>
+		<include name="Light" displayName="${light}"/>
+	</subset>
+	
+	<!-- Choix d'afficher les box en 2D ou 3D -->
+	<subset name="boxfrontDisplay" displayName="${boxfront.Display}" appliesTo="detailed, collector, rvgm, videofull, primacy, gamecarousel">
+		<include name="2d" displayName="${2d}"/>
+		<include name="3d" displayName="${3d}"/>
+	</subset>
+
+	<!-- Choix d'afficher les boxback ou non -->
+	<subset name="boxbackDisplay" displayName="${boxback.Display}" appliesTo="detailed, collector, rvgm, videofull, primacy">
+		<include name="Hide" displayName="${hide}"/>
+		<include name="Show" displayName="${show}"/>
+	</subset>
+	
+	<!-- Choix d'afficher les cartridges ou non -->
+	<subset name="cartridgeDisplay" displayName="${cartridge.Display}" appliesTo="videofull, primacy, gamecarousel, collector, rvgm">
+		<include name="Hide" displayName="${hide}"/>
+		<include name="Show" displayName="${show}"/>
+	</subset>
+	
+	<!-- ==================================================== -->
+	<!-- ==================================================== -->
+	<!-- MENU SPECIAL POUR LES VUES GAMECAROUSEL et COLLECTOR -->
+	<!-- ==================================================== -->
+	<!-- ==================================================== -->
+	<subset name="spacer001" displayName="______________________________________________________________" appliesTo="››››››››››››››››››››››››››››››››››››››   Gamecarousel&#160;and&#160;Collector&#160;views Options   ‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹">
+		<include name=" " displayName=" "/>
+	</subset>
+	
+	<!-- Permet la mise en place des bornes arcades si add-on installé -->
+	<subset name="add-on.Arcade" displayName="${add-on.Arcade}" appliesTo="gamecarousel, collector">
+		<include name="no" displayName="${no}"/>
+		<include name="yes" displayName="${yes}"/>
+	</subset>
+
+	<!-- Choix du type de bar pour les systèmes Arcade -->
+	<subset name="barType" displayName="${arcade.bar.type}" appliesTo="gamecarousel, collector">
+		<include name="classic" 		displayName="${classic}"/>
+		<include name="modern" 			displayName="${modern}"/>
+		<include name="steampunk" 		displayName="${steampunk}"/>
+		<include name="retro80s" 		displayName="${retro80s}"/>
+		<include name="scandinavian" 	displayName="${scandinavian}"/>
+		<include name="artdeco" 		displayName="${artdeco}"/>
+		<include name="fanart" 			displayName="${barTypeFanartOnly}"/>
+	</subset>
+	
+	<!-- Choix du type d'ambiance pour les systèmes hors Arcade -->
+	<subset name="roomDisplay" displayName="${room.display}" appliesTo="gamecarousel, collector">
+		<include name="room"   displayName="${room.room}"/>
+		<include name="fanart" displayName="${room.fanart}"/>
+	</subset>
+	
+	<!-- Choix du type de bureau -->
+	<subset name="deskType" displayName="${desk.type}" appliesTo="gamecarousel, collector">
+		<include name="wood1" 		displayName="${wood1}"/>
+		<include name="wood2" 		displayName="${wood2}"/>
+		<include name="wood3" 		displayName="${wood3}"/>
+		<include name="wood4"	 	displayName="${wood4}"/>
+		<include name="wood5" 		displayName="${wood5}"/>
+		<include name="wood6" 		displayName="${wood6}"/>
+		<include name="wood7" 		displayName="${wood7}"/>
+		<include name="wood8" 		displayName="${wood8}"/>
+		<include name="metal1" 		displayName="${metal1}"/>
+		<include name="metal2" 		displayName="${metal2}"/>
+		<include name="leather1" 	displayName="${leather1}"/>
+		<include name="leather2" 	displayName="${leather2}"/>
+		<include name="leather3" 	displayName="${leather3}"/>
+		<include name="cosmos" 		displayName="${cosmos}"/>
+		<include name="leopard" 	displayName="${leopard}"/>
+		<include name="magma" 		displayName="${magma}"/>
+		<include name="marble" 		displayName="${marble}"/>
+		<include name="onthegreen" 	displayName="${onthegreen}"/>
+	</subset>	
+	
+	<!-- Choix de l'affichage des figurines -->
+	<subset name="figurineDisplay"     displayName="${figurine.Display}" appliesTo="gamecarousel, collector">
+		<include name="systemOnly"     displayName="${figurine.systemOnly}"/>
+		<include name="addonOnly"      displayName="${figurine.addonOnly}"/>
+		<include name="addonOrSystem"  displayName="${figurine.addonOrSystem}"/>
+		<include name="none"           displayName="${figurine.none}"/>
+	</subset>	
+	
+	<!-- Choix d'animer les figurines ou non -->
+		<subset name="figurineAnimation" displayName="${figurine.Animation}" appliesTo="gamecarousel, collector">
+			<include name="yes" displayName="${yes}"/>
+			<include name="no" displayName="${no}"/>
+		</subset>
+	
+	
+	<!-- Choix de la direction de la roue, soit arrondi soit droite -->
+	<subset name="wheelshape" displayName="${wheel.shape}" appliesTo="gamecarousel, collector">
+		<include name="curved" displayName="${curved}"/>
+		<include name="vertical" displayName="${vertical}"/>
+	</subset>
+	
+	<!-- Choix de l'encadrement du logo -->
+	<subset name="logo.style" displayName="${logo.style}" appliesTo="gamecarousel, collector">
+		<include name="rectcustom" displayName="${rectcustom}">${themePath}/config/gamelist/gamecarousel/rectcustom.xml</include>
+		<include name="ovalcustom" displayName="${ovalcustom}">${themePath}/config/gamelist/gamecarousel/ovalcustom.xml</include>
+		<include name="ovalcarbon" displayName="${ovalcarbon}">${themePath}/config/gamelist/gamecarousel/ovalcarbon.xml</include>
+		<include name="ovalsilver" displayName="${ovalsilver}">${themePath}/config/gamelist/gamecarousel/ovalsilver.xml</include>
+		<include name="logounified" displayName="${logounified}">${themePath}/config/gamelist/gamecarousel/unified.xml</include>
+		<include name="standard" displayName="${standard}"/>
+	</subset>
+	
+	<!-- Choix du nombre de logos -->
+	<subset name="logos.displayed" displayName="${logos.displayed}" appliesTo="gamecarousel   (AUTO=9)">
+        <include name="auto"/>
+		<include name="five" displayName="5"/>
+		<include name="seven" displayName="7"/>
+		<include name="nine" displayName="9"/>
+		<include name="eleven" displayName="11"/>
+		<include name="thirteen" displayName="13"/>
+	</subset>
+
+	<!-- Choix de l'opacité des logos -->
+	<subset name="logo.opacity" displayName="${logo.opacity}" appliesTo="gamecarousel   (AUTO=60%)">
+        <include name="auto"/>
+        <include name="0 %"/>
+        <include name="20 %"/>
+        <include name="40 %"/>
+        <include name="60 %"/>
+        <include name="80 %"/>
+        <include name="100 %"/>
+	</subset>
+	
+	
+	<!-- ======================================== -->
+	<!-- ======================================== -->
+	<!-- MENU SPECIAL POUR LES VUES AVEC GAMELIST -->
+	<!-- ======================================== -->
+	<!-- ======================================== -->
+	
+	<subset name="spacer002" displayName="______________________________________________________________" appliesTo="››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››   GameList Options   ‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹">
+		<include name=" " displayName=" "/>
+	</subset>
+	
+	
+	<subset name="gamelistFont" displayName="${gamelistFont}" appliesTo="detailed, collector, legendary, rvgm, videofull   (AUTO=ubuntu)">
+        <include name="auto"/>
+		<include name="ubuntu"/>
+		<include name="ubuntu-bold"/>
+		<include name="barlow"/>
+		<include name="charge-vector"/>
+        <include name="flatwheat"/>
+    </subset>
+	<subset name="gamelistLines" displayName="${gamelistLines}" appliesTo="detailed, collector, legendary, rvgm, videofull, primacy   (AUTO=17)">
+        <include name="auto"/>
+        <include name="9"/>
+        <include name="11"/>
+        <include name="13"/>
+        <include name="15"/>
+        <include name="17"/>
+        <include name="19"/>
+        <include name="21"/>
+        <include name="23"/>
+        <include name="25"/>
+		<include name="27"/>
+    </subset>
+    <subset name="gamelistFontSize" displayName="${gamelistFontSize}" appliesTo="detailed, collector, legendary, rvgm, videofull, primacy   (AUTO=0.021)">
+        <include name="auto"/>
+		<include name="0.017"/>
+        <include name="0.018"/>
+        <include name="0.019"/>
+		<include name="0.020"/>
+        <include name="0.021"/>
+        <include name="0.022"/>
+        <include name="0.023"/>
+        <include name="0.024"/>
+        <include name="0.025"/>
+        <include name="0.026"/>
+        <include name="0.027"/>
+        <include name="0.028"/>
+        <include name="0.029"/>
+        <include name="0.030"/>
+        <include name="0.031"/>
+        <include name="0.032"/>
+        <include name="0.033"/>
+        <include name="0.034"/>
+        <include name="0.035"/>
+        <include name="0.036"/>
+        <include name="0.037"/>
+        <include name="0.038"/>
+        <include name="0.039"/>
+        <include name="0.040"/>
+    </subset>
+	
+    <subset name="gamelistOpacity" displayName="${gamelistOpacity}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=80%)">
+        <include name="auto"/>
+        <include name="100 %"/>
+        <include name="90 %"/>
+        <include name="80 %"/>
+        <include name="70 %"/>
+        <include name="60 %"/>
+        <include name="50 %"/>
+        <include name="40 %"/>
+        <include name="30 %"/>
+        <include name="20 %"/>
+        <include name="10 %"/>
+    </subset>
+	<subset name="gamelistColor" displayName="${gamelistColor}" appliesTo="collector   (AUTO=Anthracite)">
+        <include name="auto"/>
+        <include name="Black" displayName="${colorBlack}"/>
+        <include name="Anthracite" displayName="${colorAnthracite}"/>
+        <include name="Slate Grey" displayName="${colorSlateGrey}"/>
+        <include name="Midnight Blue" displayName="${colorMidnightBlue}"/>
+        <include name="Petrol Blue" displayName="${colorPetrolBlue}"/>
+        <include name="Graphite Brown" displayName="${colorGraphiteBrown}"/>
+        <include name="Forest Green" displayName="${colorForestGreen}"/>
+        <include name="Dark Burgundy" displayName="${colorDarkBurgundy}"/>
+    </subset>
+		
+	<!-- Choix de l'opacité de la zone description et statistiques -->
+	<subset name="infoPanelOpacity" displayName="${infoPanelOpacity}" appliesTo="gamecarousel, collector   (AUTO=80%)">
+        <include name="auto"/>
+        <include name="100 %"/>
+        <include name="90 %"/>
+        <include name="80 %"/>
+        <include name="70 %"/>
+        <include name="60 %"/>
+        <include name="50 %"/>
+        <include name="40 %"/>
+        <include name="30 %"/>
+        <include name="20 %"/>
+        <include name="10 %"/>
+        <include name="0 %"/>
+    </subset>
+	<subset name="infoPanelColor" displayName="${infoPanelColor}" appliesTo="gamecarousel, collector   (AUTO=Black)">
+        <include name="auto"/>
+        <include name="Black" displayName="${colorBlack}"/>
+        <include name="Anthracite" displayName="${colorAnthracite}"/>
+        <include name="Slate Grey" displayName="${colorSlateGrey}"/>
+        <include name="Midnight Blue" displayName="${colorMidnightBlue}"/>
+        <include name="Petrol Blue" displayName="${colorPetrolBlue}"/>
+        <include name="Graphite Brown" displayName="${colorGraphiteBrown}"/>
+        <include name="Forest Green" displayName="${colorForestGreen}"/>
+        <include name="Dark Burgundy" displayName="${colorDarkBurgundy}"/>
+    </subset>
+
+    <subset name="fanartOpacity" displayName="${fanartOpacity}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=70%)">
+        <include name="auto"/>
+        <include name="100 %"/>
+        <include name="90 %"/>
+        <include name="80 %"/>
+        <include name="70 %"/>
+        <include name="60 %"/>
+        <include name="50 %"/>
+        <include name="40 %"/>
+        <include name="30 %"/>
+        <include name="20 %"/>
+        <include name="10 %"/>
+        <include name="0 %"/>
+    </subset>
+	
+	<subset name="descriptionFontSize" displayName="${descriptionFontSize}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=medium)">
+        <include name="auto"/>
+		<include name="mini"/>
+        <include name="small"/>
+        <include name="medium"/>
+        <include name="large"/>
+        <include name="maxi"/>
+    </subset>
+
+	
+
+	
+	<!-- Views  -->
+	<include>./config/gamelist/common.xml</include>
+	<include>./config/gamelist/detailed.xml</include>
+	<include>./config/gamelist/gamecarousel.xml</include>
+	<include>./config/gamelist/grid.xml</include>
+	<!-- Custom Views  -->
+	<include>./config/gamelist/collector.xml</include>
+	<include>./config/gamelist/legendary.xml</include>
+	<include>./config/gamelist/primacy.xml</include>
+	<include>./config/gamelist/primacy_alt.xml</include>
+	<include>./config/gamelist/videofull.xml</include>
+	<include>./config/gamelist/fanart.xml</include>
+	<include>./config/gamelist/rvgm.xml</include>
+	<include>./config/gamelist/boxes_big.xml</include>
+	<include>./config/gamelist/boxes_medium.xml</include>
+	<include>./config/gamelist/boxes_small.xml</include>
+	<include>./config/gamelist/boxes_gameName.xml</include>
+
+
+	<!-- Specific layout for systems -->
+	<include>./config/layouts/${system.theme}.xml</include>
+	<!-- Layout when help is disabled -->
+	<include ifHelpPrompts="false">./config/layouts/nohelp.xml</include>
+	<!-- xml spécial si add-on arcade installé -->
+	<include ifSubset="add-on.Arcade:yes">${themePath}/config/layouts/add-on-arcade.xml</include>
+  
+	<include>./config/gamelist/include/gamecarouselModernOverrides.xml</include>
+</theme>

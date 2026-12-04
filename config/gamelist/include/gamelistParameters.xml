@@ -1,4 +1,4 @@
-﻿<theme>
+<theme>
 	<view name="detailed">
 		<textlist name="gamelist">
 			<!-- Choix de la Police, Taille et Nombres de lignes dans la gamelist 
@@ -47,14 +47,6 @@
 			<lines ifSubset="gamelistLines:27">27</lines>
 			<lines ifSubset="gamelistLines:auto">17</lines>
 		</textlist>
-		<text name="md_description">
-			<fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize>
-			<fontSize ifSubset="descriptionFontSize:small">0.020</fontSize>
-			<fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize>
-			<fontSize ifSubset="descriptionFontSize:large">0.026</fontSize>
-			<fontSize ifSubset="descriptionFontSize:maxi">0.032</fontSize>
-			<fontSize ifSubset="descriptionFontSize:auto">0.023</fontSize>		
-		</text>
 		<image name="overlay_fanart">
 			<opacity ifSubset="fanartOpacity:100 %">1</opacity>
 			<opacity ifSubset="fanartOpacity:90 %">0.9</opacity>
@@ -81,6 +73,195 @@
 			<opacity ifSubset="gamelistOpacity:20 %">0.2</opacity>
 			<opacity ifSubset="gamelistOpacity:10 %">0.1</opacity>
 			<opacity ifSubset="gamelistOpacity:auto">0.8</opacity>
+		</image>
+	</view>
+	<!-- Paramètres spécifiques à Collector -->
+	<customView name="collector" inherits="detailed">
+		<image name="overlay_gamelist" extra="true">
+			<gradientType>vertical</gradientType>
+			<color>313131</color>
+			<colorEnd>1C1C1C</colorEnd>
+			<color ifSubset="gamelistColor:Black">121212</color>
+			<colorEnd ifSubset="gamelistColor:Black">000000</colorEnd>
+			<color ifSubset="gamelistColor:Anthracite">313131</color>
+			<colorEnd ifSubset="gamelistColor:Anthracite">1C1C1C</colorEnd>
+			<color ifSubset="gamelistColor:Slate Grey">3C444C</color>
+			<colorEnd ifSubset="gamelistColor:Slate Grey">272F37</colorEnd>
+			<color ifSubset="gamelistColor:Midnight Blue">222E3A</color>
+			<colorEnd ifSubset="gamelistColor:Midnight Blue">0F1B27</colorEnd>
+			<color ifSubset="gamelistColor:Petrol Blue">223F43</color>
+			<colorEnd ifSubset="gamelistColor:Petrol Blue">0F2B2F</colorEnd>
+			<color ifSubset="gamelistColor:Graphite Brown">3C3531</color>
+			<colorEnd ifSubset="gamelistColor:Graphite Brown">27201C</colorEnd>
+			<color ifSubset="gamelistColor:Forest Green">2E3E35</color>
+			<colorEnd ifSubset="gamelistColor:Forest Green">1A2A21</colorEnd>
+			<color ifSubset="gamelistColor:Dark Burgundy">443138</color>
+			<colorEnd ifSubset="gamelistColor:Dark Burgundy">2F1C23</colorEnd>
+			<color ifSubset="gamelistColor:auto">313131</color>
+			<colorEnd ifSubset="gamelistColor:auto">1C1C1C</colorEnd>
+		</image>
+		<image name="stats_fond_black" extra="true">
+			<gradientType>vertical</gradientType>
+			<color>121212</color>
+			<colorEnd>000000</colorEnd>
+			<color ifSubset="infoPanelColor:Black">121212</color>
+			<colorEnd ifSubset="infoPanelColor:Black">000000</colorEnd>
+			<color ifSubset="infoPanelColor:Anthracite">313131</color>
+			<colorEnd ifSubset="infoPanelColor:Anthracite">1C1C1C</colorEnd>
+			<color ifSubset="infoPanelColor:Slate Grey">3C444C</color>
+			<colorEnd ifSubset="infoPanelColor:Slate Grey">272F37</colorEnd>
+			<color ifSubset="infoPanelColor:Midnight Blue">222E3A</color>
+			<colorEnd ifSubset="infoPanelColor:Midnight Blue">0F1B27</colorEnd>
+			<color ifSubset="infoPanelColor:Petrol Blue">223F43</color>
+			<colorEnd ifSubset="infoPanelColor:Petrol Blue">0F2B2F</colorEnd>
+			<color ifSubset="infoPanelColor:Graphite Brown">3C3531</color>
+			<colorEnd ifSubset="infoPanelColor:Graphite Brown">27201C</colorEnd>
+			<color ifSubset="infoPanelColor:Forest Green">2E3E35</color>
+			<colorEnd ifSubset="infoPanelColor:Forest Green">1A2A21</colorEnd>
+			<color ifSubset="infoPanelColor:Dark Burgundy">443138</color>
+			<colorEnd ifSubset="infoPanelColor:Dark Burgundy">2F1C23</colorEnd>
+			<color ifSubset="infoPanelColor:auto">121212</color>
+			<colorEnd ifSubset="infoPanelColor:auto">000000</colorEnd>
+			<opacity>0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:100 %">1</opacity>
+			<opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity>
+			<opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity>
+			<opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity>
+			<opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity>
+			<opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity>
+			<opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity>
+			<opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity>
+			<opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity>
+			<opacity ifSubset="infoPanelOpacity:0 %">0</opacity>
+			<opacity ifSubset="infoPanelOpacity:auto">0.8</opacity>
+		</image>
+		<image name="desc_fond_black" extra="true">
+			<gradientType>vertical</gradientType>
+			<color>121212</color>
+			<colorEnd>000000</colorEnd>
+			<color ifSubset="infoPanelColor:Black">121212</color>
+			<colorEnd ifSubset="infoPanelColor:Black">000000</colorEnd>
+			<color ifSubset="infoPanelColor:Anthracite">313131</color>
+			<colorEnd ifSubset="infoPanelColor:Anthracite">1C1C1C</colorEnd>
+			<color ifSubset="infoPanelColor:Slate Grey">3C444C</color>
+			<colorEnd ifSubset="infoPanelColor:Slate Grey">272F37</colorEnd>
+			<color ifSubset="infoPanelColor:Midnight Blue">222E3A</color>
+			<colorEnd ifSubset="infoPanelColor:Midnight Blue">0F1B27</colorEnd>
+			<color ifSubset="infoPanelColor:Petrol Blue">223F43</color>
+			<colorEnd ifSubset="infoPanelColor:Petrol Blue">0F2B2F</colorEnd>
+			<color ifSubset="infoPanelColor:Graphite Brown">3C3531</color>
+			<colorEnd ifSubset="infoPanelColor:Graphite Brown">27201C</colorEnd>
+			<color ifSubset="infoPanelColor:Forest Green">2E3E35</color>
+			<colorEnd ifSubset="infoPanelColor:Forest Green">1A2A21</colorEnd>
+			<color ifSubset="infoPanelColor:Dark Burgundy">443138</color>
+			<colorEnd ifSubset="infoPanelColor:Dark Burgundy">2F1C23</colorEnd>
+			<color ifSubset="infoPanelColor:auto">121212</color>
+			<colorEnd ifSubset="infoPanelColor:auto">000000</colorEnd>
+			<opacity>0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:100 %">1</opacity>
+			<opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity>
+			<opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity>
+			<opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity>
+			<opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity>
+			<opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity>
+			<opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity>
+			<opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity>
+			<opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity>
+			<opacity ifSubset="infoPanelOpacity:0 %">0</opacity>
+			<opacity ifSubset="infoPanelOpacity:auto">0.8</opacity>
+		</image>
+		<image name="collector_fanart_overlay" extra="true">
+			<opacity>0.7</opacity>
+			<opacity ifSubset="fanartOpacity:100 %">1</opacity>
+			<opacity ifSubset="fanartOpacity:90 %">0.9</opacity>
+			<opacity ifSubset="fanartOpacity:80 %">0.8</opacity>
+			<opacity ifSubset="fanartOpacity:70 %">0.7</opacity>
+			<opacity ifSubset="fanartOpacity:60 %">0.6</opacity>
+			<opacity ifSubset="fanartOpacity:50 %">0.5</opacity>
+			<opacity ifSubset="fanartOpacity:40 %">0.4</opacity>
+			<opacity ifSubset="fanartOpacity:30 %">0.3</opacity>
+			<opacity ifSubset="fanartOpacity:20 %">0.2</opacity>
+			<opacity ifSubset="fanartOpacity:10 %">0.1</opacity>
+			<opacity ifSubset="fanartOpacity:0 %">0</opacity>
+			<opacity ifSubset="fanartOpacity:auto">0.7</opacity>
+		</image>
+	</customView>
+
+	<!-- Parametres specifiques a Gamecarousel -->
+	<view name="gamecarousel">
+		<image name="stats_fond_black" extra="true">
+			<gradientType>vertical</gradientType>
+			<color>121212</color>
+			<colorEnd>000000</colorEnd>
+			<color ifSubset="infoPanelColor:Black">121212</color>
+			<colorEnd ifSubset="infoPanelColor:Black">000000</colorEnd>
+			<color ifSubset="infoPanelColor:Anthracite">313131</color>
+			<colorEnd ifSubset="infoPanelColor:Anthracite">1C1C1C</colorEnd>
+			<color ifSubset="infoPanelColor:Slate Grey">3C444C</color>
+			<colorEnd ifSubset="infoPanelColor:Slate Grey">272F37</colorEnd>
+			<color ifSubset="infoPanelColor:Midnight Blue">222E3A</color>
+			<colorEnd ifSubset="infoPanelColor:Midnight Blue">0F1B27</colorEnd>
+			<color ifSubset="infoPanelColor:Petrol Blue">223F43</color>
+			<colorEnd ifSubset="infoPanelColor:Petrol Blue">0F2B2F</colorEnd>
+			<color ifSubset="infoPanelColor:Graphite Brown">3C3531</color>
+			<colorEnd ifSubset="infoPanelColor:Graphite Brown">27201C</colorEnd>
+			<color ifSubset="infoPanelColor:Forest Green">2E3E35</color>
+			<colorEnd ifSubset="infoPanelColor:Forest Green">1A2A21</colorEnd>
+			<color ifSubset="infoPanelColor:Dark Burgundy">443138</color>
+			<colorEnd ifSubset="infoPanelColor:Dark Burgundy">2F1C23</colorEnd>
+			<color ifSubset="infoPanelColor:auto">121212</color>
+			<colorEnd ifSubset="infoPanelColor:auto">000000</colorEnd>
+			<opacity>0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:100 %">1</opacity>
+			<opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity>
+			<opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity>
+			<opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity>
+			<opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity>
+			<opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity>
+			<opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity>
+			<opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity>
+			<opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity>
+			<opacity ifSubset="infoPanelOpacity:0 %">0</opacity>
+			<opacity ifSubset="infoPanelOpacity:auto">0.8</opacity>
+		</image>
+		<image name="gc_modern_desc_fond_black" extra="true">
+			<gradientType>vertical</gradientType>
+			<color>121212</color>
+			<colorEnd>000000</colorEnd>
+			<color ifSubset="infoPanelColor:Black">121212</color>
+			<colorEnd ifSubset="infoPanelColor:Black">000000</colorEnd>
+			<color ifSubset="infoPanelColor:Anthracite">313131</color>
+			<colorEnd ifSubset="infoPanelColor:Anthracite">1C1C1C</colorEnd>
+			<color ifSubset="infoPanelColor:Slate Grey">3C444C</color>
+			<colorEnd ifSubset="infoPanelColor:Slate Grey">272F37</colorEnd>
+			<color ifSubset="infoPanelColor:Midnight Blue">222E3A</color>
+			<colorEnd ifSubset="infoPanelColor:Midnight Blue">0F1B27</colorEnd>
+			<color ifSubset="infoPanelColor:Petrol Blue">223F43</color>
+			<colorEnd ifSubset="infoPanelColor:Petrol Blue">0F2B2F</colorEnd>
+			<color ifSubset="infoPanelColor:Graphite Brown">3C3531</color>
+			<colorEnd ifSubset="infoPanelColor:Graphite Brown">27201C</colorEnd>
+			<color ifSubset="infoPanelColor:Forest Green">2E3E35</color>
+			<colorEnd ifSubset="infoPanelColor:Forest Green">1A2A21</colorEnd>
+			<color ifSubset="infoPanelColor:Dark Burgundy">443138</color>
+			<colorEnd ifSubset="infoPanelColor:Dark Burgundy">2F1C23</colorEnd>
+			<color ifSubset="infoPanelColor:auto">121212</color>
+			<colorEnd ifSubset="infoPanelColor:auto">000000</colorEnd>
+			<opacity>0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:100 %">1</opacity>
+			<opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity>
+			<opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity>
+			<opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity>
+			<opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity>
+			<opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity>
+			<opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity>
+			<opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity>
+			<opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity>
+			<opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity>
+			<opacity ifSubset="infoPanelOpacity:0 %">0</opacity>
+			<opacity ifSubset="infoPanelOpacity:auto">0.8</opacity>
 		</image>
 	</view>
 </theme>

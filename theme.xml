@@ -1,4 +1,4 @@
-﻿<!--
+<!--
 Theme: Animatix-DX for Retrobat / Batocera / Emuelec
 author: Snapouille
 version : V1.3
@@ -102,6 +102,17 @@ originally based on: "carbon"
 	<cartridge.Display>Cartridge</cartridge.Display>
 	<fanartOpacity>Fanart overlay Opacity</fanartOpacity>
 	<gamelistOpacity>Gamelist Opacity</gamelistOpacity>
+	<gamelistColor>Gamelist Color</gamelistColor>
+	<infoPanelOpacity>Info Panel Opacity</infoPanelOpacity>
+	<infoPanelColor>Info Panel Color</infoPanelColor>
+	<colorBlack>Black</colorBlack>
+	<colorAnthracite>Anthracite</colorAnthracite>
+	<colorSlateGrey>Slate Grey</colorSlateGrey>
+	<colorMidnightBlue>Midnight Blue</colorMidnightBlue>
+	<colorPetrolBlue>Petrol Blue</colorPetrolBlue>
+	<colorGraphiteBrown>Graphite Brown</colorGraphiteBrown>
+	<colorForestGreen>Forest Green</colorForestGreen>
+	<colorDarkBurgundy>Dark Burgundy</colorDarkBurgundy>
 	<background.Ambience>Background Ambience</background.Ambience>
 	<dark>Dark</dark>
 	<light>Light</light>
@@ -189,6 +200,7 @@ originally based on: "carbon"
 	<include lang="ru">./config/lang/ru.xml</include>
   
 <!-- Subset options for Regional Artwork and Logos -->
+
 <subset name="artworkregion" displayName="${subset.region}">
 	<include name="eu" displayName="${europe}"/>
 	<include name="us" displayName="${usa}"/>
@@ -321,6 +333,7 @@ originally based on: "carbon"
 
   
 <!-- Affichage des logos couleur/n&b -->
+
 <subset name="logostyle"  ifSubset="SystemView:wheel-animatics|wheel|vertical|horizontal" displayName="${subset.logostyle}">
 	<include name="color" displayName="${color}"/>
 	<include name="black" displayName="${blackandwhite}"/>
@@ -459,6 +472,7 @@ originally based on: "carbon"
 </subset>
 
 <!-- Avatar utilisateur -->
+
 <subset name="user-logo" displayName="${user.logo}">
 	<include name="none" displayName="${none}" />
 	<include if="{global.cheevos} == true" name="cheevos" displayName="Retroachievements Avatar" />
@@ -628,6 +642,7 @@ originally based on: "carbon"
 
 
 <!-- Subset options for help -->
+
   <subset name="helpsystem" displayName="${helpSubsetName}">
     <!-- <include name="standard" displayName="${gray}">./config/help/default.xml</include> -->
     <include name="colored" displayName="${colored}">./config/help/colorhelp.xml</include>
@@ -648,6 +663,10 @@ originally based on: "carbon"
 	</subset>
 	
 	<!-- Choix d'afficher les fanarts ou non -->
+	<subset name="spacer007" displayName="______________________________________________________________" appliesTo="---------------------|   Game&#160;View&#160;-&#160;Background   |---------------------">
+		<include name=" " displayName=" "/>
+	</subset>
+
 	<subset name="backgroundDisplay" displayName="${background.Display}" appliesTo="detailed, legendary, primacy, rvgm, primacy, gamecarousel, grid  (AUTO=FANART)">
 		<include name="auto" displayName="${auto}"/>
 		<include name="legacy" displayName="${legacy}"/>
@@ -666,9 +685,28 @@ originally based on: "carbon"
 		<include name="Dark" displayName="${dark}"/>
 		<include name="Light" displayName="${light}"/>
 	</subset>
+
+    <subset name="fanartOpacity" displayName="${fanartOpacity}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=70%)">
+        <include name="auto"/>
+        <include name="100 %"/>
+        <include name="90 %"/>
+        <include name="80 %"/>
+        <include name="70 %"/>
+        <include name="60 %"/>
+        <include name="50 %"/>
+        <include name="40 %"/>
+        <include name="30 %"/>
+        <include name="20 %"/>
+        <include name="10 %"/>
+        <include name="0 %"/>
+    </subset>
 	
 	<!-- Choix d'afficher les box en 2D ou 3D -->
-	<subset name="boxfrontDisplay" displayName="${boxfront.Display}" appliesTo="detailed, collector, rvgm, videofull, primacy, gamecarousel">
+	<subset name="spacer008" displayName="______________________________________________________________" appliesTo="------------------------|   Game&#160;View&#160;-&#160;Media   |------------------------">
+		<include name=" " displayName=" "/>
+	</subset>
+
+	<subset name="boxfrontDisplay" displayName="${boxfront.Display}" appliesTo="detailed, collector, rvgm, videofull, primacy, gamecarousel, grid, fanart">
 		<include name="2d" displayName="${2d}"/>
 		<include name="3d" displayName="${3d}"/>
 	</subset>
@@ -690,7 +728,7 @@ originally based on: "carbon"
 	<!-- MENU SPECIAL POUR LES VUES GAMECAROUSEL et COLLECTOR -->
 	<!-- ==================================================== -->
 	<!-- ==================================================== -->
-	<subset name="spacer001" displayName="______________________________________________________________" appliesTo="››››››››››››››››››››››››››››››››››››››   Gamecarousel&#160;and&#160;Collector&#160;views Options   ‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹">
+	<subset name="spacer001" displayName="______________________________________________________________" appliesTo="------------------|   Gamecarousel&#160;and&#160;Collector&#160;views Options   |------------------">
 		<include name=" " displayName=" "/>
 	</subset>
 	
@@ -753,6 +791,7 @@ originally based on: "carbon"
 			<include name="no" displayName="${no}"/>
 		</subset>
 	
+	
 	<!-- Choix de la direction de la roue, soit arrondi soit droite -->
 	<subset name="wheelshape" displayName="${wheel.shape}" appliesTo="gamecarousel, collector">
 		<include name="curved" displayName="${curved}"/>
@@ -797,7 +836,7 @@ originally based on: "carbon"
 	<!-- ======================================== -->
 	<!-- ======================================== -->
 	
-	<subset name="spacer002" displayName="______________________________________________________________" appliesTo="››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››››   GameList Options   ‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹‹">
+	<subset name="spacer002" displayName="______________________________________________________________" appliesTo="---------------------------|   GameList Options   |---------------------------">
 		<include name=" " displayName=" "/>
 	</subset>
 	
@@ -810,19 +849,7 @@ originally based on: "carbon"
 		<include name="charge-vector"/>
         <include name="flatwheat"/>
     </subset>
-	<subset name="gamelistLines" displayName="${gamelistLines}" appliesTo="detailed, collector, legendary, rvgm, videofull, primacy   (AUTO=17)">
-        <include name="auto"/>
-        <include name="9"/>
-        <include name="11"/>
-        <include name="13"/>
-        <include name="15"/>
-        <include name="17"/>
-        <include name="19"/>
-        <include name="21"/>
-        <include name="23"/>
-        <include name="25"/>
-		<include name="27"/>
-    </subset>
+
     <subset name="gamelistFontSize" displayName="${gamelistFontSize}" appliesTo="detailed, collector, legendary, rvgm, videofull, primacy   (AUTO=0.021)">
         <include name="auto"/>
 		<include name="0.017"/>
@@ -850,15 +877,66 @@ originally based on: "carbon"
         <include name="0.039"/>
         <include name="0.040"/>
     </subset>
-    <subset name="descriptionFontSize" displayName="${descriptionFontSize}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=0.023)">
+	<subset name="gamelistLines" displayName="${gamelistLines}" appliesTo="detailed, collector, legendary, rvgm, videofull, primacy   (AUTO=17)">
         <include name="auto"/>
-		<include name="mini"/>
-        <include name="small"/>
-        <include name="medium"/>
-        <include name="large"/>
-        <include name="maxi"/>
+        <include name="9"/>
+        <include name="11"/>
+        <include name="13"/>
+        <include name="15"/>
+        <include name="17"/>
+        <include name="19"/>
+        <include name="21"/>
+        <include name="23"/>
+        <include name="25"/>
+		<include name="27"/>
     </subset>
-    <subset name="fanartOpacity" displayName="${fanartOpacity}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=0.7)">
+
+	
+	<subset name="gamelistColor" displayName="${gamelistColor}" appliesTo="collector   (AUTO=Anthracite)">
+        <include name="auto"/>
+        <include name="Black" displayName="${colorBlack}"/>
+        <include name="Anthracite" displayName="${colorAnthracite}"/>
+        <include name="Slate Grey" displayName="${colorSlateGrey}"/>
+        <include name="Midnight Blue" displayName="${colorMidnightBlue}"/>
+        <include name="Petrol Blue" displayName="${colorPetrolBlue}"/>
+        <include name="Graphite Brown" displayName="${colorGraphiteBrown}"/>
+        <include name="Forest Green" displayName="${colorForestGreen}"/>
+        <include name="Dark Burgundy" displayName="${colorDarkBurgundy}"/>
+    </subset>
+
+    <subset name="gamelistOpacity" displayName="${gamelistOpacity}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=80%)">
+        <include name="auto"/>
+        <include name="100 %"/>
+        <include name="90 %"/>
+        <include name="80 %"/>
+        <include name="70 %"/>
+        <include name="60 %"/>
+        <include name="50 %"/>
+        <include name="40 %"/>
+        <include name="30 %"/>
+        <include name="20 %"/>
+        <include name="10 %"/>
+    </subset>
+
+		
+		<subset name="spacer009" displayName="______________________________________________________________" appliesTo="------------------------|   Information&#160;Panel   |------------------------">
+		<include name=" " displayName=" "/>
+	</subset>
+
+<!-- Choix de l'opacité de la zone description et statistiques -->
+	<subset name="infoPanelColor" displayName="${infoPanelColor}" appliesTo="gamecarousel, collector, fanart   (AUTO=Black)">
+        <include name="auto"/>
+        <include name="Black" displayName="${colorBlack}"/>
+        <include name="Anthracite" displayName="${colorAnthracite}"/>
+        <include name="Slate Grey" displayName="${colorSlateGrey}"/>
+        <include name="Midnight Blue" displayName="${colorMidnightBlue}"/>
+        <include name="Petrol Blue" displayName="${colorPetrolBlue}"/>
+        <include name="Graphite Brown" displayName="${colorGraphiteBrown}"/>
+        <include name="Forest Green" displayName="${colorForestGreen}"/>
+        <include name="Dark Burgundy" displayName="${colorDarkBurgundy}"/>
+    </subset>
+
+	<subset name="infoPanelOpacity" displayName="${infoPanelOpacity}" appliesTo="gamecarousel, collector, fanart   (AUTO=80%)">
         <include name="auto"/>
         <include name="100 %"/>
         <include name="90 %"/>
@@ -872,23 +950,24 @@ originally based on: "carbon"
         <include name="10 %"/>
         <include name="0 %"/>
     </subset>
-    <subset name="gamelistOpacity" displayName="${gamelistOpacity}" appliesTo="detailed, collector, rvgm, videofull   (AUTO=0.8)">
+
+
+
+	
+	<subset name="descriptionFontSize" displayName="${descriptionFontSize}" appliesTo="detailed, collector, rvgm, videofull, gamecarousel, grid, fanart">
         <include name="auto"/>
-        <include name="100 %"/>
-        <include name="90 %"/>
-        <include name="80 %"/>
-        <include name="70 %"/>
-        <include name="60 %"/>
-        <include name="50 %"/>
-        <include name="40 %"/>
-        <include name="30 %"/>
-        <include name="20 %"/>
-        <include name="10 %"/>
+		<include name="mini"/>
+        <include name="small"/>
+        <include name="medium"/>
+        <include name="large"/>
+        <include name="maxi"/>
     </subset>
+
 	
 
 	
 	<!-- Views  -->
+	<include>./config/gamelist/include/stats.xml</include>
 	<include>./config/gamelist/common.xml</include>
 	<include>./config/gamelist/detailed.xml</include>
 	<include>./config/gamelist/gamecarousel.xml</include>
@@ -907,6 +986,8 @@ originally based on: "carbon"
 	<include>./config/gamelist/boxes_gameName.xml</include>
 
 
+	<include>./config/gamelist/include/descriptions.xml</include>
+
 	<!-- Specific layout for systems -->
 	<include>./config/layouts/${system.theme}.xml</include>
 	<!-- Layout when help is disabled -->
@@ -914,4 +995,5 @@ originally based on: "carbon"
 	<!-- xml spécial si add-on arcade installé -->
 	<include ifSubset="add-on.Arcade:yes">${themePath}/config/layouts/add-on-arcade.xml</include>
   
+	<include>./config/gamelist/include/gamecarouselModernOverrides.xml</include>
 </theme>

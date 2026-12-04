@@ -1,13 +1,7 @@
-﻿<!--
-Theme: Animatix-DX for Retrobat / Batocera / Emuelec
-author: Snapouille
-license: creative commons CC-BY-NC-SA
-originally based on: "carbon"
--->
 <theme defaultView="detailed">
   <formatVersion>7</formatVersion>
   
-<customView extra="true" name="fanart" inherits="gamecarousel" displayName="${fanartview}">
+<customView extra="true" name="fanart" inherits="grid" displayName="${fanartview}">
 
 	<image name="BarAndRound, thumbnail-gamecarousel, cadre, ecran_console, console-collection, md_thumbnail, Chevron_haut, Chevron_bas, cadre_haut1, cadre_haut2, black_bg" extra="true">
 			<visible>false</visible>
@@ -35,9 +29,9 @@ originally based on: "carbon"
 
 <image name="figurines_fanart" extra="true">
 	<origin>0.5 0.5</origin>
-		<pos>0.7 0.52</pos>									
+		<pos>0.7 0.4575</pos>									
 	<!-- <pos ifHelpPrompts="false">0.3 0.84</pos> -->
-	<maxSize>0.11 0.25</maxSize>	
+	<maxSize>0.165 0.375</maxSize>	
 	<verticalAlignment>bottom</verticalAlignment>
 	<color>FFFFFF</color>
 	<zIndex>40</zIndex>
@@ -97,38 +91,7 @@ originally based on: "carbon"
 			<visible>false</visible>
 	</image>
 			
-	<gamecarousel name="gamecarousel">
-            <type>horizontal</type>
-            <origin>0 0</origin>
-            <pos>0.41 0.3</pos>
-            <size>0.71 1</size>
-            <backgroundColor>333333</backgroundColor>
-            <logoScale>2</logoScale>
-            <logoSize>0.08 0.4</logoSize>
-            <maxLogoCount>8</maxLogoCount>
-            <logoRotation>0</logoRotation>
-            <logoRotationOrigin>1 1</logoRotationOrigin>
-            <logoAlignment>bottom</logoAlignment>
-            <logoPos>0.066 0.38</logoPos>
-            <minLogoOpacity>0.3</minLogoOpacity>
-			<minLogoScale>0.8</minLogoScale>
-            <imageSource>box</imageSource>
-            <zIndex>21</zIndex>
-			<imageSource>thumbnail</imageSource>   <!-- text, image, thumbnail, marquee -->
-			<!-- <default>./../../art/divers/noboxart.png</default> -->
-			<!-- <gameImage>./../../art/divers/noboxart.png</gameImage> -->
-    </gamecarousel>
-		
-    <text name="gamecarouselLogoText">
-			<color>000000</color>
-			<!-- <glowColor>00000050</glowColor> -->
-			<!-- <glowSize>3</glowSize> -->
-			<!-- <glowOffset>3</glowOffset> -->
-			<lineSpacing>1.0</lineSpacing>
-			<fontSize>0.001</fontSize>
-    </text>
-		
-    <!-- Overlay background -->
+	<!-- Overlay background -->
     <image name="overlay" extra="true">
             <origin>0 0</origin>
             <pos>0 0</pos>
@@ -145,11 +108,8 @@ originally based on: "carbon"
 		<color>FFFFFF</color>
 		<colorEnd>FFFFFF</colorEnd>
 		<zIndex>14</zIndex>
-		<default>${themePath}/system/${system.theme}/background.png</default>
-		<default>${themePath}/system/${system.theme}/background.jpg</default>
-		<default>${themePath}/system/${system.theme}/background-grid.jpg</default>
 		<!-- <visible>exists({game:fanart})</visible> -->
-    </image>
+    <visible>true</visible><storyboard repeat="forever"/></image>
 
 	<image name="cartridge_ID" ifSubset="cartridgeDisplay:Show" extra="true">
 		<pos>0.7 0.175</pos>	
@@ -175,33 +135,7 @@ originally based on: "carbon"
     </image>
 	
 	<!-- Système avec un CD taille normale qui tourne -->
-	<image name="cartridge_ID" if="${system.theme} == '3do' || 
-								   ${system.theme} == 'amigacd32' || 
-								   ${system.theme} == 'amigacdtv' || 
-								   ${system.theme} == 'atarijaguarcd' || 
-								   ${system.theme} == 'cdi' ||
-								   ${system.theme} == 'daphne' ||	
-								   ${system.theme} == 'dreamcast' || 
-								   ${system.theme} == 'fmtowns' || 								   
-								   ${system.theme} == 'gc' || 
-								   ${system.theme} == 'naomi' ||
-								   ${system.theme} == 'naomi2' ||
-								   ${system.theme} == 'neogeocd' || 
-								   ${system.theme} == 'pce-cd' || 
-								   ${system.theme} == 'pcfx' || 
-								   ${system.theme} == 'ps2' || 
-								   ${system.theme} == 'ps3' || 
-								   ${system.theme} == 'psx' || 
-								   ${system.theme} == 'saturn' || 
-								   ${system.theme} == 'segacd' || 
-								   ${system.theme} == 'snes-msu1' || 
-								   ${system.theme} == 'singe' ||	
-								   ${system.theme} == 'triforce' || 
-								   ${system.theme} == 'wii' || 
-								   ${system.theme} == 'wiiu' || 
-								   ${system.theme} == 'windows' || 
-								   ${system.theme} == 'xbox' || 
-								   ${system.theme} == 'xbox360' " extra="true">
+	<image name="cartridge_ID" if="${system.theme} == '3do' ||             ${system.theme} == 'amigacd32' ||             ${system.theme} == 'amigacdtv' ||             ${system.theme} == 'atarijaguarcd' ||             ${system.theme} == 'cdi' ||            ${system.theme} == 'daphne' ||             ${system.theme} == 'dreamcast' ||             ${system.theme} == 'fmtowns' ||                        ${system.theme} == 'gc' ||             ${system.theme} == 'naomi' ||            ${system.theme} == 'naomi2' ||            ${system.theme} == 'neogeocd' ||             ${system.theme} == 'pce-cd' ||             ${system.theme} == 'pcfx' ||             ${system.theme} == 'ps2' ||             ${system.theme} == 'ps3' ||             ${system.theme} == 'psx' ||             ${system.theme} == 'saturn' ||             ${system.theme} == 'segacd' ||             ${system.theme} == 'snes-msu1' ||             ${system.theme} == 'singe' ||             ${system.theme} == 'triforce' ||             ${system.theme} == 'wii' ||             ${system.theme} == 'wiiu' ||             ${system.theme} == 'windows' ||             ${system.theme} == 'xbox' ||             ${system.theme} == 'xbox360' " extra="true">
 		<pos>0.7 0.19</pos>	
 		<maxSize>0.295 0.295</maxSize>
 		<zIndex>30</zIndex>
@@ -233,20 +167,8 @@ originally based on: "carbon"
     </image>
 	
 	<!-- BOITIER SPECIAL 3DO / COLLECTIONS -->
-	<gamecarousel name="gamecarousel" if="${system.theme} == 'psp'  ||
-										  {system.sortedBy} == 'Collections'  ||
-										  ${system.theme} == '3do' " extra="true">
-			<logoPos>0.050 0.38</logoPos>
-            <logoScale>2.25</logoScale>					
-    </gamecarousel>
-	
 	<!-- BOITIER SPECIAL PSP -->
-	<gamecarousel name="gamecarousel" if="${system.theme} == 'psp' " extra="true">
-			<logoPos>0.060 0.38</logoPos>
-            <logoScale>2.45</logoScale>					
-    </gamecarousel>
-	
-		<!-- GAMECUBE -->
+	<!-- GAMECUBE -->
 	<image name="cartridge_ID" if="${system.theme} == 'gc'  " extra="true">
 		<maxSize>0.194688 0.194688</maxSize>						
     </image>
@@ -263,28 +185,28 @@ originally based on: "carbon"
 		</shader>
 		
 		<size>0.19260415 0.2476852</size>									
-		<pos>0.86 0.525</pos>
+		<pos>0.8917 0.525</pos>
 		
 		<size if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.2 0.2</size>									
-		<pos  if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.856 0.513</pos>									
+		<pos if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.8877 0.513</pos>									
 		
 		<size if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.187 0.3</size>									
-		<pos  if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.8625 0.563</pos>									
+		<pos if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.8942 0.563</pos>									
 		
 		<size if="${system.theme} == 'pokemini'">0.168 0.2</size>									
-		<pos  if="${system.theme} == 'pokemini'">0.872 0.563</pos>	
+		<pos if="${system.theme} == 'pokemini'">0.9037 0.563</pos>	
 		
 		<size if="${system.theme} == 'nds' ">0.1125 0.3</size>									
-		<pos  if="${system.theme} == 'nds' ">0.90 0.563</pos>		
+		<pos if="${system.theme} == 'nds' ">0.9317 0.563</pos>		
 
 		<size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.161 0.273</size>									
-		<pos  if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.876 0.555</pos>	
+		<pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.9077 0.555</pos>	
 
 		<size if="${system.theme} == 'auto-verticalarcade' ">0.131 0.273</size>									
-		<pos  if="${system.theme} == 'auto-verticalarcade' ">0.891 0.54</pos>	
+		<pos if="${system.theme} == 'auto-verticalarcade' ">0.9227 0.54</pos>	
 
 		<size if="${system.theme} == 'arduboy' ">0.198 0.177</size>		
-		<pos  if="${system.theme} == 'arduboy' ">0.8575 0.51</pos>	
+		<pos if="${system.theme} == 'arduboy' ">0.8892 0.51</pos>	
 	</image>	
 
 	<video name="video-Preview" extra="true">
@@ -305,28 +227,28 @@ originally based on: "carbon"
 		</shader>
 		
 		<size>0.19260415 0.2476852</size>									
-		<pos>0.86 0.525</pos>
+		<pos>0.8917 0.525</pos>
 		
 		<size if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.2 0.2</size>									
-		<pos  if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.856 0.513</pos>									
+		<pos if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.8877 0.513</pos>									
 		
 		<size if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.187 0.3</size>									
-		<pos  if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.8625 0.563</pos>									
+		<pos if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.8942 0.563</pos>									
 		
 		<size if="${system.theme} == 'pokemini'">0.168 0.2</size>									
-		<pos  if="${system.theme} == 'pokemini'">0.872 0.563</pos>	
+		<pos if="${system.theme} == 'pokemini'">0.9037 0.563</pos>	
 		
 		<size if="${system.theme} == 'nds' ">0.1125 0.3</size>									
-		<pos  if="${system.theme} == 'nds' ">0.90 0.563</pos>		
+		<pos if="${system.theme} == 'nds' ">0.9317 0.563</pos>		
 
 		<size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.161 0.273</size>									
-		<pos  if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.876 0.555</pos>	
+		<pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.9077 0.555</pos>	
 
 		<size if="${system.theme} == 'auto-verticalarcade' ">0.131 0.273</size>									
-		<pos  if="${system.theme} == 'auto-verticalarcade' ">0.891 0.54</pos>	
+		<pos if="${system.theme} == 'auto-verticalarcade' ">0.9227 0.54</pos>	
 
 		<size if="${system.theme} == 'arduboy' ">0.198 0.177</size>		
-		<pos  if="${system.theme} == 'arduboy' ">0.8575 0.51</pos>			
+		<pos if="${system.theme} == 'arduboy' ">0.8892 0.51</pos>			
 	</video>	
 
 	<!-- Affichage et Animation LOGO des systèmes  -->	
@@ -334,22 +256,23 @@ originally based on: "carbon"
 		<maxSize>0.15 0.0825</maxSize>
 		<pos>0.977 0.525</pos>
 
-		<pos  if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.977 0.513</pos>									
+		<pos if="${system.theme} == '3ds' || ${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.977 0.513</pos>									
 		
-		<pos  if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.977 0.563</pos>									
+		<pos if="${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.977 0.563</pos>									
 						
-		<pos  if="${system.theme} == 'pokemini'">0.977 0.563</pos>	
+		<pos if="${system.theme} == 'pokemini'">0.977 0.563</pos>	
 							
-		<pos  if="${system.theme} == 'nds' ">0.977 0.563</pos>		
+		<pos if="${system.theme} == 'nds' ">0.977 0.563</pos>		
 									
-		<pos  if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.977 0.555</pos>	
+		<pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.977 0.555</pos>	
 							
-		<pos  if="${system.theme} == 'auto-verticalarcade' ">0.977 0.54</pos>	
+		<pos if="${system.theme} == 'auto-verticalarcade' ">0.977 0.54</pos>	
 
-		<pos  if="${system.theme} == 'arduboy' ">0.977 0.51</pos>	
+		<pos if="${system.theme} == 'arduboy' ">0.977 0.51</pos>	
     </image>	
 
-    <text name="name_Id">
+    <text name="name_Id" extra="true">
+<text>{game:name}</text><visible>true</visible><origin>0 0</origin><verticalAlignment>top</verticalAlignment><singleLineScroll>true</singleLineScroll>
             <pos>0.03 0.56</pos>
             <size>0.35 0.1</size>
 		    <fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
@@ -368,17 +291,17 @@ originally based on: "carbon"
 				<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext">
 				<animation property="opacity" to="0" duration="1" mode="linear"/>
 				</storyboard>
-				<storyboard ifSubset="cartridgeDisplay:Show"  event="deactivatePrev">
+				<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev">
 				<animation property="opacity" to="0" duration="1" mode="linear"/>
 		</storyboard>
     </text>
 
 	<datetime name="md_releasedate">
-            <pos>0.045 0.617</pos>
+            <pos>0.045 0.617</pos><origin>0.5 0.5</origin><size>0.031 0.05</size><fontSize>0.021</fontSize><color>fffc00</color>
     </datetime>
 		
 	<image name="md_flag">
-			<pos>0.069 0.6156481</pos>		
+			<pos>0.069 0.6156481</pos><maxSize>0.0166667 0.0194444</maxSize>		
 	</image>
 		
 	<text name="developer_Id">
@@ -387,7 +310,8 @@ originally based on: "carbon"
 			<zIndex>100</zIndex>
 	</text>
 	
-	<text name="genre_Id">
+	<text name="genre_Id" extra="true">
+<text>{game:genre}</text><visible>true</visible><origin>0 0</origin><color>${dataColor}</color><fontPath>./../../art/fonts/ubuntu.ttf</fontPath><alignment>left</alignment>
 			<fontSize>0.019</fontSize>
             <pos>0.03 0.632</pos>
 			<singleLineScroll>true</singleLineScroll>
@@ -402,7 +326,7 @@ originally based on: "carbon"
 				<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext">
 				<animation property="opacity" to="0" duration="1" mode="linear"/>
 				</storyboard>
-				<storyboard ifSubset="cartridgeDisplay:Show"  event="deactivatePrev">
+				<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev">
 				<animation property="opacity" to="0" duration="1" mode="linear"/>
 		</storyboard>
 	</text>
@@ -438,17 +362,17 @@ originally based on: "carbon"
 			<origin>0.5 0.5</origin>									
 			<size>0.01 0.0017</size>									
 			<pos>0.2055208 0.6637593</pos>	
-			<pos ifHelpPrompts="false">0.2055208 0.6967593</pos>
+			<pos ifHelpPrompts="false">0.2055208 0.6637593</pos>
 			<opacity>0.6</opacity>
 			<zIndex>100</zIndex>
 			<storyboard event="activate">   
-					<animation property="w" to="0.3510417" duration="300" mode="linear" />
+					<animation property="w" to="0.3510417" duration="300" mode="linear"/>
 			</storyboard>
 			<storyboard event="activateNext">        
-					<animation property="w" to="0.3510417" duration="300" mode="linear" />
+					<animation property="w" to="0.3510417" duration="300" mode="linear"/>
 			</storyboard>
 			<storyboard event="activatePrev">        
-					<animation property="w" to="0.3510417" duration="300" mode="linear" />
+					<animation property="w" to="0.3510417" duration="300" mode="linear"/>
 			</storyboard>      
 			<storyboard event="deactivateNext">
 				<animation property="opacity" to="0" mode="linear"/>
@@ -476,60 +400,65 @@ originally based on: "carbon"
 			<!-- <zIndex>100</zIndex> -->
 			<pos>0.03 0.67</pos>
 			<storyboard event="open">
-				<animation property="size" from="0.35 0" to="0.35 0.272" duration="600" mode="linear" />
+				<animation property="size" from="0.35 0" to="0.35 0.272" duration="600" mode="linear"/>
 			</storyboard>
 			<storyboard event="activateNext">        
-				<animation property="size" from="0.35 0" to="0.35 0.272" duration="600" mode="linear" />
+				<animation property="size" from="0.35 0" to="0.35 0.272" duration="600" mode="linear"/>
 			</storyboard>
 			<storyboard event="activatePrev">        
-				<animation property="size" from="0.35 0" to="0.35 0.272" duration="600" mode="linear" />
+				<animation property="size" from="0.35 0" to="0.35 0.272" duration="600" mode="linear"/>
 			</storyboard>      
 			<storyboard event="deactivateNext">
-				<animation property="opacity" to="0"  mode="linear"/>
+				<animation property="opacity" to="0" mode="linear"/>
 			</storyboard>
 			<storyboard event="deactivatePrev">
-				<animation property="opacity" to="0"  mode="linear"/>
+				<animation property="opacity" to="0" mode="linear"/>
 			</storyboard>
     </text>
 		
 	<image name="cadre_gauche" extra="true">
+		<path>${themePath}/art/divers/white.png</path><origin>0 0</origin><size>0.0031 0.315</size><color>${baseColor}</color><visible>true</visible><zIndex>57</zIndex>
 		  <pos>0.8168 0.07</pos>
 	</image>
 		
 	<image name="cadre_droit" extra="true">
+		<path>${themePath}/art/divers/white.png</path><origin>0 0</origin><size>0.0031 0.315</size><color>${baseColor}</color><visible>true</visible><zIndex>57</zIndex>
 		  <!-- <pos>0.163 0.09</pos> -->
 		  <pos>0.953 0.07</pos>
 	</image>
 		
 	<image name="cadre_haut" extra="true">
+		<path>${themePath}/art/divers/white.png</path><origin>0 0</origin><size>0.1394 0.006</size><color>${baseColor}</color><visible>true</visible><zIndex>57</zIndex>
 		  <pos>0.8168 0.07</pos>
 	</image>
 		
 	<image name="cadre_bas" extra="true">
+		<path>${themePath}/art/divers/white.png</path><origin>0 0</origin><size>0.1394 0.006</size><color>${baseColor}</color><visible>true</visible><zIndex>57</zIndex>
 		  <pos>0.8168 0.381</pos>
 	</image>
 		
 	<image name="AngleCadre" extra="static">
+		<path>${themePath}/art/divers/AngleCadre.png</path><origin>0.5 0.5</origin><size>0.0302083 0.0546296</size><color>${baseColor}</color><zIndex>57</zIndex><visible>true</visible>
 			<pos>0.8316667 0.3591667</pos>									
 	</image>
 
 	<image name="ca-tourne" extra="true">
 			<pos>0.8420833 0.3837037</pos>									
 			<storyboard event="open">
-				<animation property="opacity" to="1"   begin="1000" duration="10"  mode="linear"/>
+				<animation property="opacity" to="1" begin="1000" duration="10" mode="linear"/>
 				<animation property="x" to="0.9545833" begin="1000" duration="200" mode="linear"/>
 				<animation property="y" to="0.0725926" begin="1200" duration="300" mode="linear"/>
-				<animation property="x" to="0.818125"  begin="1500" duration="200" mode="linear"/>
+				<animation property="x" to="0.818125" begin="1500" duration="200" mode="linear"/>
 				<animation property="y" to="0.3837037" begin="1700" duration="300" mode="linear"/>
-				<animation property="opacity" to="0"   begin="2000" duration="10"  mode="linear"/>
+				<animation property="opacity" to="0" begin="2000" duration="10" mode="linear"/>
 			</storyboard>
 			<storyboard event="activate">
-				<animation property="opacity" to="1"   begin="50"   duration="10"  mode="linear"/>
-				<animation property="x" to="0.9545833" begin="50"   duration="200" mode="linear"/>
-				<animation property="y" to="0.0725926" begin="250"  duration="300" mode="linear"/>
-				<animation property="x" to="0.818125"  begin="550" duration="200" mode="linear"/>
+				<animation property="opacity" to="1" begin="50" duration="10" mode="linear"/>
+				<animation property="x" to="0.9545833" begin="50" duration="200" mode="linear"/>
+				<animation property="y" to="0.0725926" begin="250" duration="300" mode="linear"/>
+				<animation property="x" to="0.818125" begin="550" duration="200" mode="linear"/>
 				<animation property="y" to="0.3837037" begin="850" duration="300" mode="linear"/>
-				<animation property="opacity" to="0"   begin="1150" duration="10"  mode="linear"/>
+				<animation property="opacity" to="0" begin="1150" duration="10" mode="linear"/>
 			</storyboard>
 			<storyboard event="deactivate">
 				<animation property="opacity" to="0" duration="10" mode="linear"/>
@@ -537,7 +466,7 @@ originally based on: "carbon"
 	</image>
 		
 	<!-- Bordure gauche du cadre -->	
-	<image name="border_gauche"  extra="true">
+	<image name="border_gauche" extra="true">
 			<path>./../../art/divers/white.png</path>
 			<color>${dataColor}</color>
 			<origin>0.5 0.5</origin>									
@@ -557,6 +486,7 @@ originally based on: "carbon"
 	
 	<!-- Quadrillage au niveau des metadata (Nombre de parties, Dernier jeu, ...)  -->
 	<image name="info_background" extra="true">
+		<origin>0 0</origin><size>0.135 0.311</size><tile>true</tile><path>${themePath}/art/divers/bg_square.png</path><visible>true</visible>
          <pos>0.82 0.07</pos>
 		 <zIndex>36</zIndex>
     </image>
@@ -576,15 +506,15 @@ originally based on: "carbon"
 					
 	<!-- METADATA -->
 	<text name="md_playcount">
-		<pos>0.825 0.115</pos>		
+		<pos>0.825 0.115</pos><visible>true</visible><opacity>1</opacity><storyboard event="activate"></storyboard><storyboard event="deactivate"></storyboard>		
 	</text>
 	
 	<datetime name="md_lastplayed">
-		<pos>0.825 0.193</pos>
+		<pos>0.825 0.193</pos><visible>true</visible><opacity>1</opacity><storyboard event="activate"></storyboard><storyboard event="deactivate"></storyboard>
 	</datetime>
 	
 	<text name="md_gametime">
-		<pos>0.825 0.270</pos>	
+		<pos>0.825 0.270</pos><visible>true</visible><opacity>1</opacity><storyboard event="activate"></storyboard><storyboard event="deactivate"></storyboard>	
 	</text>
     
 	<text name="md_players">
@@ -594,6 +524,7 @@ originally based on: "carbon"
 
 	<!-- Barre and Round du Haut -->
 	<image name="BarAndRound2" extra="static">
+		<origin>0.5 0.5</origin><size>0.0510417 0.312963</size><path>${themePath}/art/divers/BarAndRound.png</path><color>${baseColor}</color><opacity>0</opacity>
 		<pos>0.935 0.073</pos>									
 		<zIndex>35</zIndex>
 		<flipX>true</flipX>
@@ -616,6 +547,7 @@ originally based on: "carbon"
 		
 	<!-- Barre and Round du BAS -->
 	<image name="BarAndRound" extra="true">
+		<origin>0.5 0.5</origin><size>0.0510417 0.312963</size><path>${themePath}/art/divers/BarAndRound.png</path><color>${baseColor}</color><opacity>0</opacity>
 		<pos>0.8665625 0.289</pos>
 		<zIndex>35</zIndex>
 		<storyboard event="open">
@@ -647,51 +579,51 @@ originally based on: "carbon"
 	</rating>
 
 	<image name="md_manual,md_nomanual">
-			<pos>0.976 0.105</pos>
+			<pos>0.972 0.105</pos>
 	</image>
 		
 	<image name="ghost_manual" extra="true">
-			<pos>0.976 0.105</pos>
+			<pos>0.972 0.105</pos>
 	</image>
 	
 	<image name="md_map, md_nomap">
-			<pos>0.976 0.155</pos>
+			<pos>0.972 0.155</pos>
 	</image>
 		
 	<image name="ghost_md_map" extra="true"> 
-			<pos>0.976 0.155</pos>
+			<pos>0.972 0.155</pos>
 	</image>
 		
 	 <image name="md_savestate,md_nosavestate">
-			  <pos>0.976 0.205</pos>
+			  <pos>0.972 0.205</pos>
 	</image>
 		
 	<image name="ghost_savestate" extra="true">
-			  <pos>0.976 0.205</pos>
+			  <pos>0.972 0.205</pos>
 	</image>
 		
 	<image name="md_kidgame, md_notkidgame"> 
-			<pos>0.976 0.255</pos>
+			<pos>0.972 0.255</pos>
 	</image>
 		
 	<image name="ghost_kidgame" extra="true"> 
-			<pos>0.976 0.255</pos>
+			<pos>0.972 0.255</pos>
 	</image>
 		
 	<image name="md_cheevos,md_notcheevos">
-			<pos>0.976 0.305</pos>
+			<pos>0.972 0.305</pos>
 	</image>
 		
 	<image name="ghost_cheevos" extra="true">
-			<pos>0.976 0.305</pos>
+			<pos>0.972 0.305</pos>
 	</image>
     
 	<image name="md_hidden">
-			<pos>0.976 0.355</pos>
+			<pos>0.972 0.355</pos>
 	</image>
 		
 	<image name="ghost_hidden" extra="true">
-			<pos>0.976 0.355</pos>
+			<pos>0.972 0.355</pos>
 	</image>
 		
 	<!-- La barre en bas Helpsystem -->
@@ -707,6 +639,74 @@ originally based on: "carbon"
 	
 	
 	
-</customView>
+<image name="topLine"><visible>false</visible></image><text name="md_genre"><visible>false</visible></text><text name="md_developer"><visible>false</visible></text><image name="cadre_droit_droit, cadre_bas_bas, extension_hor, extension_ver"><visible>false</visible></image><image name="shadow_cadre_droit, shadow_cadre_bas"><visible>false</visible></image><text name="md_lbl_players"><visible>false</visible></text><image name="stats-bar" extra="true"><visible>false</visible></image><imagegrid name="gamegrid">
+		<pos>0.40 0.65</pos>
+		<size>0.60 0.29</size>
+		<margin>0.005 0.006</margin>
+		<padding>0.005 0.025</padding> 
+		
+		<scrollDirection>horizontal</scrollDirection>
+		<autoLayout>5 1</autoLayout>
+		
+		<autoLayoutSelectedZoom>1.6</autoLayoutSelectedZoom>
+		<centerSelection>true</centerSelection>
+		<scrollLoop>true</scrollLoop>
+		<imageSource>thumbnail</imageSource>
+		<imageSource ifSubset="boxfrontDisplay:3d">boxart</imageSource>
+		<gameImage>./../../art/divers/noboxart.png</gameImage>
+		<zIndex>21</zIndex>
+		
+    </imagegrid>
+	
+	
+	
+    <gridtile name="default">
+      <padding>8</padding>
+      <backgroundCenterColor>FFFFFF00</backgroundCenterColor>
+      <backgroundEdgeColor>FFFFFF00</backgroundEdgeColor>
+      <imageSizeMode>maxSize</imageSizeMode>
+      <!-- <imageColor>FFFFFFAA</imageColor> -->
+      <!-- <reflexion>0.24 0.0</reflexion> -->
+    </gridtile>
+	
+    <gridtile name="selected">
+      <backgroundCenterColor>FFFFFF00</backgroundCenterColor>
+      <backgroundEdgeColor>FFFFFF00</backgroundEdgeColor>
+      <padding>64 34</padding>
+    </gridtile>
+	
+    <text name="gridtile">
+      <visible>false</visible>
+      <color>80808080</color>
+      <fontSize>0.016</fontSize>
+      <size>1 0</size>
+    </text>
+	
+    <text name="gridtile:selected">
+      <color>FFFFFF00</color>
+      <fontSize>0.035</fontSize>
+      <size>1 0</size>
+    </text>
+	
+    <ninepatch name="gridtile.background:selected">
+      <animateColorTime>0</animateColorTime>
+    </ninepatch>
+
+     
+	 
+	 
+	 <image name="gridtile.favorite">
+		 <origin>0 0</origin>
+         <path>./../../art/divers/favoris.png</path>
+         <pos>0.06 0.95</pos>
+		 <maxSize>0.09 0.09</maxSize>									
+         <color>f4ff1a</color>
+		 
+		<storyboard></storyboard>
+      </image>
+	 
+	 
+	 
+	  </customView>
 
 </theme>
