@@ -2,12 +2,18 @@
 <formatVersion>7</formatVersion>
 <!-- Russian -->
 <variables lang="ru">
+	<dx.aspect.recommended>рекомендуется 16:9</dx.aspect.recommended>
+	<menu.section.general>Общие</menu.section.general>
+	<menu.section.system>Вид системы</menu.section.system>
+	<menu.section.appearance>Оформление</menu.section.appearance>
+	<menu.section.customization>Персонализация</menu.section.customization>
+	<custom.media>Пользовательские медиа</custom.media>
 
 <subset.region>Регион</subset.region>
 <europe>Европа</europe>
 <usa>США</usa>
 <japan>Япония</japan>
-<systemViewName>Вид системы</systemViewName>
+<systemViewName>Тип вида системы</systemViewName>
 <systemBackgroundName>Справочная информация</systemBackgroundName>
 <systembackground.snap>Анимация аватара</systembackground.snap>
 <systembackground.carboncontrol>Проволочные рычаги</systembackground.carboncontrol>
@@ -69,7 +75,8 @@
 <mediumboxesview>Коробки - среднего размера</mediumboxesview>
 <smallboxesview>Коробки - малый размер</smallboxesview>
 <gameNameboxesview>Коробки - название игры</gameNameboxesview>
-<user.help>Помощь в создании логотипа и псевдонима</user.help>
+<user.help>Руководство по настройке</user.help>
+	<help.profile>Логотип и псевдоним</help.profile>
 
 <arcade.bar.type>Стиль бара для аркадных систем</arcade.bar.type>
 <classic>Классический</classic>
@@ -97,6 +104,11 @@
 <menu.spacer.gamelist>Настройки&#160;Gamelist</menu.spacer.gamelist>
 <menu.spacer.info>Информационная&#160;панель</menu.spacer.info>
 
+	<help.figurines>Дополнение фигурок</help.figurines>
+	<help.arcade>Дополнение Arcade</help.arcade>
+
+	<screenAspectRatio>Соотношение сторон экрана</screenAspectRatio>
+	<screenRatioDetected>Обнаружено</screenRatioDetected>
 </variables>
 
 </theme>

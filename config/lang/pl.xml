@@ -2,12 +2,18 @@
 <formatVersion>7</formatVersion>
 <!-- Polish -->
 <variables lang="pl">
+	<dx.aspect.recommended>zalecane 16:9</dx.aspect.recommended>
+	<menu.section.general>Ogólne</menu.section.general>
+	<menu.section.system>Widok systemu</menu.section.system>
+	<menu.section.appearance>Wygląd</menu.section.appearance>
+	<menu.section.customization>Personalizacja</menu.section.customization>
+	<custom.media>Własne multimedia</custom.media>
 
 <subset.region>Region</subset.region>
 <europe>Europa</europe>
 <usa>USA</usa>
 <japan>Japonia</japan>
-<systemViewName>Widok systemu</systemViewName>
+<systemViewName>Typ widoku systemu</systemViewName>
 <systemBackgroundName>Tło</systemBackgroundName>
 <systembackground.snap>Animacja awatara</systembackground.snap>
 <systembackground.carboncontrol>Dźwignie druciane</systembackground.carboncontrol>
@@ -68,7 +74,8 @@
 <bigboxesview>Pudełka - duży rozmiar</bigboxesview>
 <mediumboxesview>Pudełka - rozmiar średni</mediumboxesview>
 <smallboxesview>Pudełka - mały rozmiar</smallboxesview>
-<user.help>Pomoc dotycząca własnego logo i pseudonimu</user.help>
+<user.help>Przewodnik personalizacji</user.help>
+	<help.profile>Logo i pseudonim</help.profile>
 
 <arcade.bar.type>Styl baru dla systemów Arcade</arcade.bar.type>
 <classic>Klasyczny</classic>
@@ -96,6 +103,11 @@
 <menu.spacer.gamelist>Opcje&#160;Gamelist</menu.spacer.gamelist>
 <menu.spacer.info>Panel&#160;informacyjny</menu.spacer.info>
 
+	<help.figurines>Dodatek figurek</help.figurines>
+	<help.arcade>Dodatek Arcade</help.arcade>
+
+	<screenAspectRatio>Proporcje ekranu</screenAspectRatio>
+	<screenRatioDetected>Wykryto</screenRatioDetected>
 </variables>
 
 </theme>

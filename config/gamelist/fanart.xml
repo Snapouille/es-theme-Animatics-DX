@@ -40,6 +40,8 @@
 <!-- figurines systemes incluses dans le thème -->
 <image name="figurines_fanart" ifSubset="figurineDisplay:systemOnly">
 	<path>"${themePath}/art/figurines/" + {game:system:theme} + ".png"</path>
+	<path ifSubset="customMedia:yes">firstfile("${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({game:system:theme}) + ".png",
+		"${themePath}/art/figurines/" + {game:system:theme} + ".png")</path>
 </image>
 
 <!-- on recherche uniquement dans les Add-on, en premier par nom du jeu puis par famille -->
@@ -55,6 +57,12 @@
 	<path>firstfile(
 		"${themePath}/../zzz-DX_Add-On/_inc/figurines/gameName/" + lower(${fig_name}) + ".png",
 		"${themePath}/../zzz-DX_Add-On/_inc/figurines/family/" + lower(${fig_family}) + ".png",
+		"${themePath}/art/figurines/" + {game:system:theme} + ".png")
+	</path>
+	<path ifSubset="customMedia:yes">firstfile(
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/gameName/" + lower(${fig_name}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/family/" + lower(${fig_family}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({game:system:theme}) + ".png",
 		"${themePath}/art/figurines/" + {game:system:theme} + ".png")
 	</path>
 </image>

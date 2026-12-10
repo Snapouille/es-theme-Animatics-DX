@@ -1,149 +1,58 @@
-﻿<theme>
-<formatVersion>7</formatVersion>
-<variables>
-	<ArchOrNot ifArch="windows">ROOT OF RETROBAT FOLDER</ArchOrNot>
-	<ArchOrNot ifArch="windows" lang="fr">à la racine du répertoire RETROBAT</ArchOrNot>
-	<ArchOrNot ifArch="windows" lang="es">RAÍZ DE LA CARPETA RETROBAT</ArchOrNot>
-	<ArchOrNot ifNotArch="windows">SAME LEVEL THEN "themes" FOLDER</ArchOrNot>
-	<ArchOrNot ifNotArch="windows" lang="fr">au même niveau que le dossier "themes"</ArchOrNot>
-	<ArchOrNot ifNotArch="windows" lang="es">MISMO NIVEL QUE LA CARPETA "temas</ArchOrNot>
-	
-	<Racine ifArch="windows">Retrobat\emulationstation\.emulationstation\themes\es-theme-Animatics-DX</Racine>
-	<Racine ifNotArch="windows">\userdata\themes</Racine>
-	
-</variables>
-
-<view name="system">
-
-	<image name="helpFrame" extra="true">
-		<zIndex>30000</zIndex>
-		<tile>true</tile>
-		<path>./../../art/divers/white.png</path>
-		<color>eaffaa</color>
-		<size>0.36 1</size>
-		<pos>0.18 0.5</pos>
-		<origin>0.5 0.5</origin>
-	</image>
-	
-	<text name="helpInformations" extra="true">
-		<zIndex>30001</zIndex>
-		<size>0.35 0.79</size>
-		<pos>0.18 0.5</pos>
-		<origin>0.5 0.5</origin>
-		<fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
-		<fontSize>0.017</fontSize>
-		<alignment>center</alignment>
-		<verticalAlignment>center</verticalAlignment>
-		<color>000000</color>
-
-<!--english-->
-<text>==== HELP WITH LOGO AND CUSTOM NICKNAME ====
-________________________________________________________________________
-
-You will find two files at the root of the theme:
-${Racine}
-
-For the logo you need to replace the PNG file: "your-logo.png" 
-with your PNG file previously renamed "your-logo.png".
-
-For the nickname, you need to open the file "your-nickname.xml" 
-with a text editor and replace the text "Here Your NickName" 
-with the text of your choice.
-________________________________________________________________________
-
-NOW HERE'S HOW TO AVOID LOSING 
-YOUR LOGO AND NICKNAME
-WHEN YOU UPDATE YOUR THEME
-
-Copy the two files, "your-logo.png" and "your-nickname.xml".
-and paste them ${ArchOrNot}
-_________________________________________________________________________
-
-HOW TO HIDE THIS HELP?
-
-MAIN MENU
-USER INTERFACE SETTINGS
-THEME CONFIGURATION
-HELP FOR CUSTOM LOGO AND NICKNAME
-HIDE
-_________________________________________________________________________</text>
-
-
-
-<!--français-->
-<text lang="fr">==== AIDE POUR LE LOGO ET SURNOM CUSTOM ====
-________________________________________________________________________
-
-Vous trouverez deux fichiers à la racine du thème :
-${Racine}
-
-Pour le logo vous devez remplacer le fichier PNG : "your-logo.png" 
-par votre fichier PNG préalablement renommer "your-logo.png".
-
-Pour le surnom, il faut ouvrir le fichier "your-nickname.xml" 
-avec un éditeur de texte et remplacez le texte "Here Your NickName" 
-par le texte de votre choix.
-________________________________________________________________________
-
-MAINTENANT VOICI COMMENT EVITER DE PERDRE 
-VOTRE LOGO ET SURNOM
-LORS D'UNE MISE A JOUR DU THÈME
-
-Copiez les deux fichiers "your-logo.png" et "your-nickname.xml"
-et coller les ${ArchOrNot}
-_________________________________________________________________________
-
-COMMENT MASQUER CETTE AIDE ?
-
-MENU PRINCIPAL
-PARAMETRES D'AFFICHAGE
-CONFIGURATION DU THEME
-AIDE POUR LE LOGO ET LE SURNOM PERSO
-MASQUER
-_________________________________________________________________________
-
-
-
-</text>
-
-
-<!--espagnol-->
-<text lang="es">==== AYUDA CON LOGO Y NICK PERSONALIZADO ====
-________________________________________________________________________
-
-Encontrarás dos archivos en la raíz del tema:
-${Racine}
-
-Para el logo necesitas reemplazar el archivo PNG: "your-logo.png"  
-con tu archivo PNG previamente renombrado "your-logo.png" .
-
-Para el apodo, tienes que abrir el archivo "your-nickname.xml" 
-con un editor de texto y sustituir el texto "Here Your NickName" 
-por el texto de tu elección.
-________________________________________________________________________
-
-AHORA TE EXPLICAMOS CÓMO EVITAR PERDER 
-TU LOGO Y APODO
-CUANDO ACTUALICES TU TEMA
-
-Copia los dos archivos, "your-logo.png" y "your-nickname.xml"
-y pégalos ${ArchOrNot}
-_________________________________________________________________________
-
-¿CÓMO OCULTAR ESTA AYUDA?
-
-MENÚ PRINCIPAL
-CONFIGURACIÓN DE LA INTERFAZ DE USUARIO
-CONFIGURACIÓN DEL TEMA
-AYUDA PARA LOGOTIPO Y APODO PERSONALIZADOS
-OCULTAR
-_________________________________________________________________________
-
-</text>
-
-
-
-</text>
-</view>
-
+<theme>
+	<formatVersion>7</formatVersion>
+	<view name="system">
+		<!-- Fond noir plein écran derrière le guide actif -->
+		<image name="customGuideBlackBackground" extra="true" ifSubset="customHelp:LogoNickname|CustomMedia|FigurinesAddon|ArcadeAddon">
+			<pos>0 0</pos>
+			<origin>0 0</origin>
+			<size>1 1</size>
+			<zIndex>30000</zIndex>
+			<path>./../../art/divers/white.png</path>
+			<color>000000FF</color>
+		</image>
+		<image name="customGuideLogoNickname" extra="true" ifSubset="customHelp:LogoNickname">
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<size>1 1</size>
+			<size ifSubset="aspect-ratio:21-9">0.76190476 1</size>
+			<size ifSubset="aspect-ratio:4-3">1 0.75</size>
+			<zIndex>30001</zIndex>
+			<path>./../../art/help_flyer/logo_nickname_en.jpg</path>
+			<path lang="fr">./../../art/help_flyer/logo_nickname_fr.jpg</path>
+			<path lang="es">./../../art/help_flyer/logo_nickname_es.jpg</path>
+		</image>
+		<image name="customGuideCustomMedia" extra="true" ifSubset="customHelp:CustomMedia">
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<size>1 1</size>
+			<size ifSubset="aspect-ratio:21-9">0.76190476 1</size>
+			<size ifSubset="aspect-ratio:4-3">1 0.75</size>
+			<zIndex>30001</zIndex>
+			<path>./../../art/help_flyer/custom_media_en.jpg</path>
+			<path lang="fr">./../../art/help_flyer/custom_media_fr.jpg</path>
+			<path lang="es">./../../art/help_flyer/custom_media_es.jpg</path>
+		</image>
+		<image name="customGuideFigurinesAddon" extra="true" ifSubset="customHelp:FigurinesAddon">
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<size>1 1</size>
+			<size ifSubset="aspect-ratio:21-9">0.76190476 1</size>
+			<size ifSubset="aspect-ratio:4-3">1 0.75</size>
+			<zIndex>30001</zIndex>
+			<path>./../../art/help_flyer/figurines_addon_en.jpg</path>
+			<path lang="fr">./../../art/help_flyer/figurines_addon_fr.jpg</path>
+			<path lang="es">./../../art/help_flyer/figurines_addon_es.jpg</path>
+		</image>
+		<image name="customGuideArcadeAddon" extra="true" ifSubset="customHelp:ArcadeAddon">
+			<pos>0.5 0.5</pos>
+			<origin>0.5 0.5</origin>
+			<size>1 1</size>
+			<size ifSubset="aspect-ratio:21-9">0.76190476 1</size>
+			<size ifSubset="aspect-ratio:4-3">1 0.75</size>
+			<zIndex>30001</zIndex>
+			<path>./../../art/help_flyer/arcade_addon_en.jpg</path>
+			<path lang="fr">./../../art/help_flyer/arcade_addon_fr.jpg</path>
+			<path lang="es">./../../art/help_flyer/arcade_addon_es.jpg</path>
+		</image>
+	</view>
 </theme>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system">
+    <text name="studioHardwareType" extra="true">
+      <pos>-2 -2</pos>
+      <visible>false</visible>
+      <opacity>0</opacity>
+    </text>
+    <text name="studioReleaseYear" extra="true">
+      <pos>-2 -2</pos>
+      <visible>false</visible>
+      <opacity>0</opacity>
+    </text>
+    <image name="studioManufacturerFlag" extra="true">
+      <pos>-2 -2</pos>
+      <visible>false</visible>
+      <opacity>0</opacity>
+    </image>
+    <image name="studioV31ManufacturerDivider0" extra="true">
+      <pos>-2 -2</pos>
+      <visible>false</visible>
+      <opacity>0</opacity>
+    </image>
+    <image name="studioV31ManufacturerDivider1" extra="true">
+      <pos>-2 -2</pos>
+      <visible>false</visible>
+      <opacity>0</opacity>
+    </image>
+    <image name="studioGenericCategory_ports" extra="true">
+      <pos>-2 -2</pos>
+      <visible>false</visible>
+      <opacity>0</opacity>
+    </image>
+    <text name="studioManufacturerFallback" extra="true">
+      <pos>-2 -2</pos>
+      <visible>false</visible>
+      <opacity>0</opacity>
+    </text>
+    <image name="studioManufacturerLogo" extra="true">
+      <pos>0.145 0.135</pos>
+      <pos ifHelpPrompts="false">0.145 0.155</pos>
+    </image>
+    <text name="studioFullName" extra="true">
+      <pos>0.145 0.195</pos>
+      <pos ifHelpPrompts="false">0.145 0.215</pos>
+    </text>
+  </view>
+</theme>

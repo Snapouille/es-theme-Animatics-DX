@@ -28,6 +28,9 @@
 	
 	<image name="background-smooth" extra="true">
 		<size>1 1</size>
+		<size ifSubset="SystemView:figurines, aspect-ratio:4-3">0 1</size>
+		<size ifSubset="SystemView:figurines, aspect-ratio:16-10">0 1</size>
+		<size ifSubset="SystemView:figurines, aspect-ratio:21-9">1 0</size>
 		<pos>0.5 0.5</pos>
 		<pos ifSubset="SystemView:horizontal">0.5 0.45</pos>
 		<origin>0.5 0.5</origin>
@@ -38,6 +41,14 @@
 			"${themePath}/system/" + {system:theme} + "/background-grid.jpg",
 			"${themePath}/system/" + {system:theme} + "/background.jpg")
 		</path>
+	<path ifSubset="customMedia:yes">firstfile(
+			"${themePath}/../zzz-DX_Add-On/custom_wallpaper/" + lower({system:theme}) + ".jpg",
+		"${themePath}/system/" + {system:theme} + "/background-fanart.jpg",
+			"${themePath}/system/" + {system:theme} + "/background-grid.jpg",
+			"${themePath}/system/" + {system:theme} + "/background.jpg")
+		</path>
+		<path ifSubset="systembackground:studio">${themePath}/art/divers/studio.jpg</path>
+		<path ifSubset="systembackground:signature">${themePath}/art/divers/signature.jpg</path>
 	</image>
 	
 	<!-- Flip des background pour ces vues -->
@@ -114,6 +125,14 @@
 				   ${system.theme} == 'neogeocd' ">true</flipX>
 	</image>
 	
+	<!-- Fonds communs : pas de retournement selon le systeme -->
+	<image name="background-smooth" ifSubset="systembackground:studio|signature" extra="true">
+		<flipX>false</flipX>
+		<pos>0.5 0.5</pos>
+		<pos ifSubset="SystemView:grid, systembackground:studio">0.5 0.48</pos>
+		<pos ifSubset="SystemView:grid, systembackground:studio" ifHelpPrompts="false">0.5 0.5</pos>
+	</image>
+
 </view>
 
 
@@ -179,4 +198,18 @@
 </view>
 
   
+
+<!-- Figurine systeme sur les fonds fixes de la vue Grille -->
+<view name="system" ifSubset="SystemView:grid, systembackground:studio|signature">
+    <image name="grid_fixed_background_figurine" extra="true">
+        <path>"${themePath}/art/figurines/" + {system:theme} + ".png"</path>
+        <path ifSubset="customMedia:yes">firstfile("${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({system:theme}) + ".png", "${themePath}/art/figurines/" + {system:theme} + ".png")</path>
+        <origin>0.5 1</origin>
+        <pos>0.835 0.910</pos>
+        <pos ifHelpPrompts="false">0.835 0.960</pos>
+        <maxSize>0.30 0.55</maxSize>
+        <zIndex>20</zIndex>
+    </image>
+</view>
+
 </theme>

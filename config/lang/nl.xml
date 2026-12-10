@@ -2,12 +2,18 @@
 <formatVersion>7</formatVersion>
 <!-- Netherlands -->
 <variables lang="nl">
+	<dx.aspect.recommended>16:9 aanbevolen</dx.aspect.recommended>
+	<menu.section.general>Algemeen</menu.section.general>
+	<menu.section.system>Systeemweergave</menu.section.system>
+	<menu.section.appearance>Uiterlijk</menu.section.appearance>
+	<menu.section.customization>Personalisatie</menu.section.customization>
+	<custom.media>Aangepaste media</custom.media>
 
 <subset.region>Regio</subset.region>
 <europe>Europa</europe>
 <usa>USA</usa>
 <japan>Japan</japan>
-<systemViewName>Systeemoverzicht</systemViewName>
+<systemViewName>Type systeemweergave</systemViewName>
 <systemBackgroundName>Achtergrond</systemBackgroundName>
 <systembackground.snap>Avatar animatie</systembackground.snap>
 <systembackground.carboncontrol>Draadhendels</systembackground.carboncontrol>
@@ -69,7 +75,8 @@
 <mediumboxesview>Dozen - Middelgroot formaat</mediumboxesview>
 <smallboxesview>Dozen - Klein formaat</smallboxesview>
 <gameNameboxesview>Dozen - spelnaam</gameNameboxesview>
-<user.help>Hulp voor aangepast logo en bijnaam</user.help>
+<user.help>Personalisatiegids</user.help>
+	<help.profile>Logo en bijnaam</help.profile>
 
 <arcade.bar.type>Barstijl voor Arcade-systemen</arcade.bar.type>
 <classic>Klassiek</classic>
@@ -113,6 +120,11 @@
 <menu.spacer.gamelist>Gamelist-opties</menu.spacer.gamelist>
 <menu.spacer.info>Informatiepaneel</menu.spacer.info>
 
+	<help.figurines>Figurines-add-on</help.figurines>
+	<help.arcade>Arcade-add-on</help.arcade>
+
+	<screenAspectRatio>Beeldverhouding</screenAspectRatio>
+	<screenRatioDetected>Gedetecteerd</screenRatioDetected>
 </variables>
 
 </theme>

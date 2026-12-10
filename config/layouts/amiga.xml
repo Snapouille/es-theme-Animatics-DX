@@ -1,4 +1,4 @@
-﻿<theme>
+<theme>
 
 
 <view name="gamecarousel">
@@ -7,28 +7,60 @@
 	<image name="figurines,shadow_figurines" extra="true">
 		<pos>0.315 0.615</pos>									
 		<pos ifHelpPrompts="false">0.315 0.675</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.31500000 0.59500000</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.315 0.607</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.31500000 0.65500000</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.315 0.667</pos>
 		<maxSize>0.10 0.22</maxSize>	
+	<maxSize ifSubset="aspect-ratio:4-3">0.085 0.187</maxSize>
+	<maxSize ifSubset="aspect-ratio:16-10">0.094 0.2068</maxSize>
+		<x ifSubset="aspect-ratio:4-3,cartridgeDisplay:Show">0.305</x>
 	</image>
 	
 	<image name="ecran_console" extra="static">
 		<path>./../../system/amiga/ecran_console2.png</path>
-		<size>0.4197917 0.5694444</size>									
+		<size>0.4197917 0.5694444</size>
+		<size ifSubset="aspect-ratio:21-9">0.319841295 0.5694444</size>									
+		<size ifSubset="aspect-ratio:4-3">0.41979170 0.42708330</size>
+		<size ifSubset="aspect-ratio:16-10">0.41979166 0.51249996</size>
 		<pos>0.565625 0.6293519</pos>									
 		<pos ifHelpPrompts="false">0.555625 0.6893519</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.54062500 0.70053245</pos>									
+	<pos ifSubset="aspect-ratio:16-10">0.555625 0.65782412</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.53062500 0.76053245</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.545625 0.71782412</pos>
 	</image>
   
 	<video name="md_video">
-		<size>0.175 0.229</size>									
-		<pos>0.5911458 0.5066667</pos>									
+		<size>0.175 0.229</size>
+		<size ifSubset="aspect-ratio:21-9">0.133333333 0.229</size>									
+		<size ifSubset="aspect-ratio:4-3">0.17500000 0.17175000</size>
+		<size ifSubset="aspect-ratio:16-10">0.17499998 0.2061</size>
+		<pos>0.5911458 0.5066667</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.585069419 0.5066667</pos>									
 		<pos ifHelpPrompts="false">0.5811458 0.5666667</pos>
-	</video>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.575069419 0.5666667</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.56614580 0.60851855</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.5811458 0.54740744</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.55614580 0.66851855</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.5711458 0.60740744</pos>
+		</video>
 	
 	<!-- fond noir de l'écran -->
 	<image name="black_bg" extra="true">
-		<size>0.1770833 0.237037</size>									
-		<pos>0.5911458 0.5066667</pos>	
+		<size>0.1770833 0.237037</size>
+		<size ifSubset="aspect-ratio:21-9">0.134920610 0.237037</size>									
+		<size ifSubset="aspect-ratio:4-3">0.17708330 0.17777775</size>
+		<size ifSubset="aspect-ratio:16-10">0.17708328 0.2133333</size>
+		<pos>0.5911458 0.5066667</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.585069419 0.5066667</pos>	
 		<pos ifHelpPrompts="false">0.5811458 0.5666667</pos>
-	</image>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.575069419 0.5666667</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.56614580 0.60851855</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.5811458 0.54740744</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.55614580 0.66851855</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.5711458 0.60740744</pos>
+		</image>
 	
 	<!-- Pour l'amiga quand il est regroupé on est obliger de forcer le bureau large -->
 	<!-- le " ${system.theme} == 'amiga' " n'est pas pris en compte dans le gamecarousel.xml -->
@@ -65,14 +97,32 @@
 	<image name="background-room" extra="true">
 		<pos>0.5 0.46</pos>
 		<pos ifHelpPrompts="false">0.5 0.5</pos>
-	</image>
+	<pos ifSubset="aspect-ratio:4-3">0.56 0.46</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.524 0.46</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.56 0.5</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.524 0.5</pos>
+	<size ifSubset="aspect-ratio:4-3">0 1</size>
+	<size ifSubset="aspect-ratio:16-10">0 1</size>
+		</image>
 
 	<!-- Position et dimensions du cadre de la room -->
 	<image name="fanart-room, background-default-fanart" extra="true">
 		<size>0.3078125 0.3037037</size>
+		<size ifSubset="aspect-ratio:21-9">0 0.41000000</size>
+		<size ifSubset="aspect-ratio:4-3">0.428 0</size>
+		<size ifSubset="aspect-ratio:16-10">0.34201385 0</size>
+		<origin ifSubset="aspect-ratio:21-9">0.5 0</origin>
+		<origin ifSubset="aspect-ratio:4-3">0.5 0.5</origin>
+		<origin ifSubset="aspect-ratio:16-10">0.5 0.5</origin>
 		<pos>0.1140625 0.31</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.26796875 0.25685185</pos>
 		<pos ifHelpPrompts="false">0.1140625 0.35</pos>
-	</image>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.26796875 0.29685185</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.250625 0.46185185</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.26103125 0.46185185</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.250625 0.50185185</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.26103125 0.50185185</pos>
+		</image>
 		
 </view>
 
@@ -83,32 +133,74 @@
 		<pos ifHelpPrompts="false">0.305 0.675</pos>
 		<maxSize>0.10 0.22</maxSize>	
 		<x ifSubset="cartridgeDisplay:Show">0.31</x>
+		<pos ifSubset="aspect-ratio:4-3">0.305 0.595</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.305 0.607</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.305 0.655</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.305 0.667</pos>
+		<maxSize ifSubset="aspect-ratio:4-3">0.085 0.187</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.094 0.2068</maxSize>
+		<x ifSubset="aspect-ratio:4-3,cartridgeDisplay:Show">0.305</x>
+		<x ifSubset="aspect-ratio:16-10,cartridgeDisplay:Show">0.308</x>
 	</image>
 		
 	<image name="ecran_console" extra="static">
 		<path>./../../system/amiga/ecran_console2.png</path>
-		<size>0.4197917 0.5694444</size>									
-		<pos>0.545625 0.6293519</pos>									
+		<size>0.4197917 0.5694444</size>
+		<size ifSubset="aspect-ratio:4-3">0.41979170 0.42708330</size>
+		<size ifSubset="aspect-ratio:16-10">0.41979166 0.51249996</size>
+		<size ifSubset="aspect-ratio:21-9">0.319841295 0.5694444</size>									
+		<pos>0.545625 0.6293519</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.52062500 0.70053245</pos>									
+		<pos ifSubset="aspect-ratio:16-10">0.535625 0.65782412</pos>
 		<pos ifHelpPrompts="false">0.545625 0.6893519</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.52062500 0.76053245</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.535625 0.71782412</pos>
 	</image>
   
 	<image name="preview_titleshots_collector">
-		<size>0.175 0.229</size>									
-		<pos>0.5711458 0.5066667</pos>									
+		<size>0.175 0.229</size>
+		<size ifSubset="aspect-ratio:4-3">0.17500000 0.17175000</size>
+		<size ifSubset="aspect-ratio:16-10">0.175 0.2061</size>
+		<size ifSubset="aspect-ratio:21-9">0.133333333 0.229</size>									
+		<pos>0.5711458 0.5066667</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.54614580 0.60851855</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.5611458 0.54740744</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.565069419 0.5066667</pos>									
 		<pos ifHelpPrompts="false">0.5711458 0.5666667</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.54614580 0.66851855</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.5611458 0.60740744</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.565069419 0.5666667</pos>
 	</image>
 	
 	<video name="preview_video_collector">
-		<size>0.175 0.229</size>									
-		<pos>0.5711458 0.5066667</pos>									
+		<size>0.175 0.229</size>
+		<size ifSubset="aspect-ratio:4-3">0.17500000 0.17175000</size>
+		<size ifSubset="aspect-ratio:16-10">0.17499998 0.2061</size>
+		<size ifSubset="aspect-ratio:21-9">0.133333333 0.229</size>									
+		<pos>0.5711458 0.5066667</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.54614580 0.60851855</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.5611458 0.54740744</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.565069419 0.5066667</pos>									
 		<pos ifHelpPrompts="false">0.5711458 0.5666667</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.54614580 0.66851855</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.5611458 0.60740744</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.565069419 0.5666667</pos>
 	</video>
 	
 	<!-- fond noir de l'écran -->
 	<image name="black_bg" extra="true">
-		<size>0.1770833 0.237037</size>									
-		<pos>0.5711458 0.5066667</pos>	
+		<size>0.1770833 0.237037</size>
+		<size ifSubset="aspect-ratio:4-3">0.17708330 0.17777775</size>
+		<size ifSubset="aspect-ratio:16-10">0.17708328 0.2133333</size>
+		<size ifSubset="aspect-ratio:21-9">0.134920610 0.237037</size>									
+		<pos>0.5711458 0.5066667</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.54614580 0.60851855</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.5611458 0.54740744</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.565069419 0.5066667</pos>	
 		<pos ifHelpPrompts="false">0.5711458 0.5666667</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.54614580 0.66851855</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.5611458 0.60740744</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.565069419 0.5666667</pos>
 	</image>
 	
 	<!-- Pour l'amiga quand il est regroupé on est obliger de forcer le bureau large -->
@@ -143,15 +235,33 @@
 	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 	<!-- Position du décor de la room -->
 	<image name="background-room" extra="true">
+		<size ifSubset="aspect-ratio:4-3">0 1</size>
+		<size ifSubset="aspect-ratio:16-10">0 1</size>
 		<pos>0.5 0.46</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.56 0.46</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.524 0.46</pos>
 		<pos ifHelpPrompts="false">0.5 0.5</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.56 0.5</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.524 0.5</pos>
 	</image>
 
 	<!-- Position et dimensions du cadre de la room -->
 	<image name="fanart-room, background-default-fanart" extra="true">
 		<size>0.3078125 0.3037037</size>
+		<size ifSubset="aspect-ratio:4-3">0.428 0</size>
+		<size ifSubset="aspect-ratio:16-10">0.34201385 0</size>
+		<origin ifSubset="aspect-ratio:4-3">0.5 0.5</origin>
+		<origin ifSubset="aspect-ratio:16-10">0.5 0.5</origin>
+		<size ifSubset="aspect-ratio:21-9">0 0.41000000</size>
+		<origin ifSubset="aspect-ratio:21-9">0.5 0</origin>
 		<pos>0.1140625 0.31</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.250625 0.46185185</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.26103125 0.46185185</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.26796875 0.25685185</pos>
 		<pos ifHelpPrompts="false">0.1140625 0.35</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.250625 0.50185185</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.26103125 0.50185185</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.26796875 0.29685185</pos>
 	</image>
 		
 	
@@ -169,9 +279,18 @@
 	<image name="ecran_console" extra="static">
 			<path>./../../system/amiga/ecran_console.png</path>
 			<origin>0.5 0.5</origin>
-			<size>0.2979167 0.4916667</size>									
+			<size>0.2979167 0.4916667</size>
+			<size ifSubset="aspect-ratio:4-3">0.2979167 0.3687500</size>
+			<size ifSubset="aspect-ratio:16-10">0.2979167 0.4425000</size>
+			<size ifSubset="aspect-ratio:21-9">0.2269842 0.4916667</size>									
 			<pos>0.7005208 0.4271296</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.7005208 0.4271296</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.7005208 0.4271296</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7005208 0.4271296</pos>
 			<pos ifHelpPrompts="false">0.7005208 0.4471296</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.7005208 0.4471296</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.7005208 0.4471296</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.7005208 0.4471296</pos>
 			<scale>1</scale>
 			<opacity>1</opacity>
 			<color>FFFFFF</color>
@@ -193,9 +312,18 @@
   
   
 		<video name="md_video">
-			<size>0.2286458 0.3055556</size>									
-			<pos>0.7007813 0.3924074</pos>	
+			<size>0.2286458 0.3055556</size>
+			<size ifSubset="aspect-ratio:4-3">0.2286458 0.2291667</size>
+			<size ifSubset="aspect-ratio:16-10">0.2286458 0.2750000</size>
+			<size ifSubset="aspect-ratio:21-9">0.1742063 0.3055556</size>									
+			<pos>0.7007813 0.3924074</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.7007813 0.4010880</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.7007813 0.3958796</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7007193 0.3924074</pos>	
 			<pos ifHelpPrompts="false">0.7007813 0.4124074</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.7007813 0.4210879</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.7007813 0.4158796</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.7007193 0.4124074</pos>
 				<storyboard event="open">
 					<animation property="offsetX" to="0.05" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
@@ -212,9 +340,18 @@
 		
 		<!-- fond noir de l'écran -->
 		<image name="black_bg">
-			<size>0.2286458 0.3055556</size>									
+			<size>0.2286458 0.3055556</size>
+			<size ifSubset="aspect-ratio:4-3">0.2286458 0.2291667</size>
+			<size ifSubset="aspect-ratio:16-10">0.2286458 0.2750000</size>
+			<size ifSubset="aspect-ratio:21-9">0.1742063 0.3055556</size>									
 			<pos>0.7007813 0.3924074</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.7007813 0.4010880</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.7007813 0.3958796</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7007193 0.3924074</pos>
 			<pos ifHelpPrompts="false">0.7007813 0.4124074</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.7007813 0.4210879</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.7007813 0.4158796</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.7007193 0.4124074</pos>
 				<storyboard event="open">
 					<animation property="offsetX" to="0.05" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
@@ -230,10 +367,12 @@
   
   
   
-	<image name="md_thumbnail">
+	<image extra="true" name="dx_legendary_boxfront">
 		<origin>0.40 0.50</origin>
 		<pos>0.368 0.33</pos> 
 		<maxSize>0.23 0.54</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.23 0.4050000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.23 0.4860000</maxSize>
 		<scale>0.55</scale>
 		<zIndex>100</zIndex>
 		<roundCorners>0.01</roundCorners>

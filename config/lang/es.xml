@@ -2,12 +2,18 @@
 <formatVersion>7</formatVersion>
 <!-- Spanish -->
 <variables lang="es">
+	<dx.aspect.recommended>16:9 recomendado</dx.aspect.recommended>
+	<menu.section.general>General</menu.section.general>
+	<menu.section.system>Vista del sistema</menu.section.system>
+	<menu.section.appearance>Apariencia</menu.section.appearance>
+	<menu.section.customization>Personalización</menu.section.customization>
+	<custom.media>Medios personalizados</custom.media>
 
 <subset.region>Región</subset.region>
 <europe>Europa</europe>
 <usa>EE.UU.</usa>
 <japan>Japón</japan>
-<systemViewName>Vista del sistema</systemViewName>
+<systemViewName>Tipo de vista del sistema</systemViewName>
 <systemBackgroundName>Fondo</systemBackgroundName>
 <systembackground.snap>Animación de avatares</systembackground.snap>
 <systembackground.carboncontrol>Palancas de cable</systembackground.carboncontrol>
@@ -79,7 +85,8 @@
 <mediumboxesview>Cajas - Tamaño mediano</mediumboxesview>
 <smallboxesview>Cajas - Tamaño pequeño</smallboxesview>
 <gameNameboxesview>Cajas - nombre del juego</gameNameboxesview>
-<user.help>Ayuda para logotipo y apodo personalizados</user.help>
+<user.help>Guía de personalización</user.help>
+	<help.profile>Logo y apodo</help.profile>
 <subset.frameColor>color del cuadro</subset.frameColor>
 <subset.infoColor>Texto y color informativo</subset.infoColor>
 <gamelistFont>Lista de juegos: Tipo</gamelistFont>
@@ -174,6 +181,11 @@
 <menu.spacer.gamelist>Opciones&#160;de&#160;Gamelist</menu.spacer.gamelist>
 <menu.spacer.info>Panel&#160;de&#160;información</menu.spacer.info>
 
+	<help.figurines>Add-on de figuras</help.figurines>
+	<help.arcade>Add-on Arcade</help.arcade>
+
+	<screenAspectRatio>Formato de pantalla</screenAspectRatio>
+	<screenRatioDetected>Detectado</screenRatioDetected>
 </variables>
 
 </theme>

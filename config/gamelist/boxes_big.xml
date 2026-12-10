@@ -1,9 +1,4 @@
-﻿<!--
-Theme: Animatix-DX for Retrobat / Batocera / Emuelec
-author: Snapouille
-license: creative commons CC-BY-NC-SA
-originally based on: "carbon"
--->
+<?xml version='1.0' encoding='UTF-8'?>
 <theme defaultView="detailed">
   <formatVersion>7</formatVersion>
   
@@ -69,24 +64,12 @@ originally based on: "carbon"
 	
 	<image name="md_marquee">
 		<origin>0.50 0.50</origin>
-		<pos>0.237 0.06</pos>
-		<pos>0.237 0.06</pos>
 		<alignment>center</alignment>	
-		<maxSize>0.245 0.105</maxSize>
-		<opacity>0</opacity>
 		<zIndex>1000</zIndex>
-		<scale>0.55</scale>
-		<storyboard>
-			<animation property="opacity" to="1" begin="1000" duration="400" mode="linear"/>
-			<animation property="offsetY" from="0.1" to="0" begin="900" duration="600" mode="EaseInOut"/>
-		</storyboard>
-    </image>
+		<pos>0.2375 0.073</pos><maxSize>0.145 0.052</maxSize><scale>1</scale><opacity>1</opacity><storyboard event="activate"><animation property="opacity" to="1" duration="1"/><animation property="offsetY" to="0" duration="1"/></storyboard><storyboard event="open"><animation property="opacity" to="1" duration="1"/><animation property="offsetY" to="0" duration="1"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1"/><animation property="offsetY" to="0" duration="1"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="1" duration="1"/><animation property="offsetY" to="0" duration="1"/></storyboard></image>
 	
 	<image name="logo">
 	  <origin>0.50 0.50</origin>									
-	  <pos>0.263 0.893</pos>
-      <pos ifHelpPrompts="false">0.255 0.965</pos>
-	  <maxSize>0.11 0.05</maxSize>
 	  <scale>1</scale>
 	  <horizontalAlignment>right</horizontalAlignment>
 	  <verticalAlignment>bottom</verticalAlignment>
@@ -97,10 +80,17 @@ originally based on: "carbon"
 	  <path ifSubset="artworkregion:jp">./../../art/logos/jp/${system.theme}.png</path>
 	  <visible>true</visible>
 	  <linearSmooth>true</linearSmooth>
-		<storyboard>
-			<animation property="offsetY" from="0.1" to="0" begin="" duration="600" mode="easeInOut"/>
-		</storyboard>
-    </image>
+		<pos>0.268 0.88</pos><pos ifHelpPrompts="false">0.268 0.956</pos><maxSize>0.085 0.043</maxSize><autoFade>false</autoFade>
+<storyboard><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="open"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="activate"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="activateNext"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="activatePrev"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="scroll"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="deactivate"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="deactivateNext"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="deactivatePrev"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+</image>
 	
 	
     <imagegrid name="gamegrid">
@@ -123,7 +113,7 @@ originally based on: "carbon"
 			<itemTemplate>
 				<container>
 					<image name="thumbnail">
-						<!-- <linearSmooth>true</linearSmooth> -->
+						<linearSmooth>true</linearSmooth><!-- <linearSmooth>true</linearSmooth> -->
 						<visible if="${system.theme} == 'snes' || ${system.theme} == 'n64' || ${system.theme} == 'gameandwatch' || ${system.theme} == 'solarus'">false</visible>
 						<pos>0.5 0.6</pos>
 						<origin>0.5 0.6</origin>
@@ -132,25 +122,13 @@ originally based on: "carbon"
 						<path ifSubset="boxfrontDisplay:3d">firstfile({game:boxart},{game:thumbnail})</path>	 
 						<default ifSubset="boxfrontDisplay:2d">./../../art/divers/noboxart.png</default>
 						<default ifSubset="boxfrontDisplay:3d">./../../art/divers/noboxart_3d.png</default>
-						<storyboard event="open">
-							<animation property="rotation" to="5"     begin="" duration="100" autoreverse="true" mode="EaseInOut"/>
-							<animation property="offsetY" to="-0.004" begin="" duration="850" autoreverse="true" repeat="forever" mode="bump"/>
-						</storyboard>
-						<storyboard event="activate">
-							<animation property="rotation" to="5"     begin="" duration="100" autoreverse="true" mode="EaseInOut"/>
-							<animation property="offsetY" to="-0.004" begin="" duration="850" autoreverse="true" repeat="forever" mode="bump"/>
-						</storyboard>
-						<storyboard event="deactivate">
-							<animation property="offsetY" to="0"  begin="" duration="" mode="Linear"/>
-							<animation property="rotation" to="0" begin="" duration="" mode="Linear"/>
-						</storyboard>
-						<storyboard event="scroll">
-							<animation property="offsetY" to="0"  begin="" duration="" mode="Linear"/>
-							<animation property="rotation" to="0" begin="" duration="" mode="Linear"/>
-						</storyboard>
+						
+						
+						
+						
 					</image>
 					<image name="thumbnail">
-						<!-- <linearSmooth>true</linearSmooth> -->
+						<linearSmooth>true</linearSmooth><!-- <linearSmooth>true</linearSmooth> -->
 						<visible>false</visible>
 						<visible if="${system.theme} == 'snes' || ${system.theme} == 'n64' || ${system.theme} == 'gameandwatch'|| ${system.theme} == 'solarus'">{game:region} == 'jp'</visible>
 						<pos>0.5 0.6</pos>
@@ -162,25 +140,13 @@ originally based on: "carbon"
 						<path ifSubset="boxfrontDisplay:3d">firstfile({game:boxart},{game:thumbnail})</path>	 
 						<default ifSubset="boxfrontDisplay:2d">./../../art/divers/noboxart.png</default>
 						<default ifSubset="boxfrontDisplay:3d">./../../art/divers/noboxart_3d.png</default>
-						<storyboard event="open">
-							<animation property="rotation" to="95"     begin="" duration="100" autoreverse="true" mode="EaseInOut"/>
-							<animation property="offsetY" to="-0.004" begin="" duration="850" autoreverse="true" repeat="forever" mode="bump"/>
-						</storyboard>
-						<storyboard event="activate">
-							<animation property="rotation" to="95"     begin="" duration="100" autoreverse="true" mode="EaseInOut"/>
-							<animation property="offsetY" to="-0.004" begin="" duration="850" autoreverse="true" repeat="forever" mode="bump"/>
-						</storyboard>
-						<storyboard event="deactivate">
-							<animation property="offsetY" to="0"  begin="" duration="" mode="Linear"/>
-							<animation property="rotation" to="90" begin="" duration="" mode="Linear"/>
-						</storyboard>
-						<storyboard event="scroll">
-							<animation property="offsetY" to="0"  begin="" duration="" mode="Linear"/>
-							<animation property="rotation" to="90" begin="" duration="" mode="Linear"/>
-						</storyboard>
+						
+						
+						
+						
 					</image>
 					<image name="thumbnail">
-						<!-- <linearSmooth>true</linearSmooth> -->
+						<linearSmooth>true</linearSmooth><!-- <linearSmooth>true</linearSmooth> -->
 						<visible>false</visible>
 						<visible if="${system.theme} == 'snes' || ${system.theme} == 'n64' || ${system.theme} == 'gameandwatch'|| ${system.theme} == 'solarus'">{game:region} != 'jp'</visible>
 						<pos>0.5 0.6</pos>
@@ -191,24 +157,20 @@ originally based on: "carbon"
 						<path ifSubset="boxfrontDisplay:3d">firstfile({game:boxart},{game:thumbnail})</path>	 
 						<default ifSubset="boxfrontDisplay:2d">./../../art/divers/noboxart.png</default>
 						<default ifSubset="boxfrontDisplay:3d">./../../art/divers/noboxart_3d.png</default>
-						<storyboard event="open">
-							<animation property="rotation" to="5"     begin="" duration="100" autoreverse="true" mode="EaseInOut"/>
-							<animation property="offsetY" to="-0.004" begin="" duration="850" autoreverse="true" repeat="forever" mode="bump"/>
-						</storyboard>
-						<storyboard event="activate">
-							<animation property="rotation" to="5"    begin="" duration="100" autoreverse="true" mode="EaseInOut"/>
-							<animation property="offsetY" to="-0.004" begin="" duration="850" autoreverse="true" repeat="forever" mode="bump"/>
-						</storyboard>
-						<storyboard event="deactivate">
-							<animation property="offsetY" to="0"  begin="" duration="" mode="Linear"/>
-							<animation property="rotation" to="0" begin="" duration="" mode="Linear"/>
-						</storyboard>
-						<storyboard event="scroll">
-							<animation property="offsetY" to="0"  begin="" duration="" mode="Linear"/>
-							<animation property="rotation" to="0" begin="" duration="" mode="Linear"/>
-						</storyboard>
+						
+						
+						
+						
 					</image>
-				</container>
+				<image name="dx_boxes_selector">
+                    <path>${themePath}/art/divers/dx_boxes_selector.svg</path>
+                    <pos>0.5 0.5</pos><origin>0.5 0.5</origin><size>0.99 0.99</size>
+                    <color>${frameColor}</color><opacity>0</opacity><linearSmooth>true</linearSmooth>
+                    <storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard>
+                    <storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard>
+                    <storyboard event="deactivate"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard>
+                </image>
+                </container>
 			</itemTemplate>
 	  
 	  
@@ -256,14 +218,14 @@ originally based on: "carbon"
       <backgroundCornerSize>0.01 0.01</backgroundCornerSize>
       <selectionMode>image</selectionMode>
       <padding>12 12</padding>
-      <!-- <imageColor>A8A8A8FF</imageColor> -->
+      <imageColor>D0D0D0FF</imageColor>
     </gridtile>
 	
     <gridtile name="selected">
       <backgroundCenterColor>00000000</backgroundCenterColor>
       <backgroundEdgeColor>88BBFFFF</backgroundEdgeColor>
 	  <padding>4 4</padding>
-      <!-- <imageColor>FFFFFFFF</imageColor> -->
+      <imageColor>FFFFFFFF</imageColor>
     </gridtile>
 	    	
 	<image name="gridtile.favorite">
@@ -295,13 +257,9 @@ originally based on: "carbon"
 
 
 	<rating name="md_rating">
-	  <pos>0.285 0.364</pos>
-	  <size>0.03 0.045</size>
-	  <color>FFFF00</color>
 	  <horizontalAlignment>right</horizontalAlignment>
-	  <unfilledColor>606060</unfilledColor>
 	  <unfilledPath>:/star_filled.svg</unfilledPath>
-    </rating>  
+    <size>0.025 0.037</size><pos>0.285 0.368</pos><color>E1CB8A</color><unfilledColor>50575C</unfilledColor></rating>  
 	
 	
 	<video name="md_video">
@@ -346,7 +304,7 @@ originally based on: "carbon"
 		<size>0.0015625 0.001</size>									
 		<pos>0.3197917 0.3574074</pos>									
 		<storyboard event="activate">
-			<animation property="opacity" from="0" to="1" begin="" duration="100" mode="linear" />
+			<animation property="opacity" from="0" to="1" begin="" duration="100" mode="linear"/>
 			<animation property="h" to="0.0666667" begin="100" duration="300" mode="Linear"/>
 		</storyboard>
 	</image>
@@ -355,22 +313,16 @@ originally based on: "carbon"
 		<size>0.001 0.0027778</size>									
 		<pos>0.0130208 0.4240741</pos>									
 		<storyboard event="activate">
-			<animation property="opacity" from="0" to="1" begin="" duration="100" mode="linear" />
+			<animation property="opacity" from="0" to="1" begin="" duration="100" mode="linear"/>
 			<animation property="w" to="0.3083333" begin="100" duration="300" mode="Linear"/>
 		</storyboard>
 	</image>	
 	
 	<text name="md_name">
-        <size>0.310 0.08</size>
-        <pos>0.011 0.44</pos>
-        <fontSize>0.025</fontSize>
-    </text>
+        <pos>0.02 0.442</pos><size>0.29 0.04</size><fontSize>0.023</fontSize></text>
 	  
 	<text name="md_genre">
-        <pos>0.011 0.48</pos>
-        <size>0.310 0.033</size>
-        <fontSize>0.019</fontSize>
-    </text>
+        <pos>0.02 0.482</pos><size>0.29 0.028</size><fontSize>0.017</fontSize></text>
 	  
 	
 	<text name="md_description">
@@ -378,44 +330,51 @@ originally based on: "carbon"
 		<size>0.310 0.305</size>
 		<fontSize>0.023</fontSize>
 		<lineSpacing>1.3</lineSpacing>
-	</text>
+	<color>D1D5D8</color></text>
 	
 	
 	  <text name="md_developer"><visible>false</visible></text>
     <image name="boxes_publisher_logo" extra="true">
         <path>firstfile( lower({game:publisher}) == 'activision' &amp;&amp; {game:releasedate} &gt;= '19920101T000000' ? "${themePath}/art/publisher/activision1992.png" : lower({game:publisher}) == 'american softworks' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/american softworks1996.png" : lower({game:publisher}) == 'american softworks' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/american softworks1993.png" : lower({game:publisher}) == 'american softworks corporation' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/american softworks corporation1996.png" : lower({game:publisher}) == 'american softworks corporation' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/american softworks corporation1993.png" : lower({game:publisher}) == 'codemasters' &amp;&amp; {game:releasedate} &gt;= '20120101T000000' ? "${themePath}/art/publisher/codemasters2012.png" : lower({game:publisher}) == 'codemasters' &amp;&amp; {game:releasedate} &gt;= '20070101T000000' ? "${themePath}/art/publisher/codemasters2007.png" : lower({game:publisher}) == 'codemasters' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/codemasters1993.png" : lower({game:publisher}) == 'cryo interactive' &amp;&amp; {game:releasedate} &gt;= '19990101T000000' ? "${themePath}/art/publisher/cryo interactive1999.png" : lower({game:publisher}) == 'delphine software' &amp;&amp; {game:releasedate} &gt;= '19970101T000000' ? "${themePath}/art/publisher/delphine software1997.png" : lower({game:publisher}) == 'delphine software' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/delphine software1994.png" : lower({game:publisher}) == 'delphine software' &amp;&amp; {game:releasedate} &gt;= '19920101T000000' ? "${themePath}/art/publisher/delphine software1992.png" : lower({game:publisher}) == 'domark' &amp;&amp; {game:releasedate} &gt;= '19910101T000000' ? "${themePath}/art/publisher/domark1991.png" : lower({game:publisher}) == 'domark' &amp;&amp; {game:releasedate} &gt;= '19900101T000000' ? "${themePath}/art/publisher/domark1990.png" : lower({game:publisher}) == 'ea sports' &amp;&amp; {game:releasedate} &gt;= '20000101T000000' ? "${themePath}/art/publisher/ea sports2000.png" : lower({game:publisher}) == 'ea sports' &amp;&amp; {game:releasedate} &gt;= '19920101T000000' ? "${themePath}/art/publisher/ea sports1992.png" : lower({game:publisher}) == 'eidos interactive' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/eidos interactive2003.png" : lower({game:publisher}) == 'electronic arts' &amp;&amp; {game:releasedate} &gt;= '20000101T000000' ? "${themePath}/art/publisher/electronic arts 2000.png" : lower({game:publisher}) == 'gathering of developers' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/gathering of developers2003.png" : lower({game:publisher}) == 'gathering of developers' &amp;&amp; {game:releasedate} &gt;= '20010101T000000' ? "${themePath}/art/publisher/gathering of developers2001.png" : lower({game:publisher}) == 'hal laboratory' &amp;&amp; {game:releasedate} &gt;= '19980101T000000' ? "${themePath}/art/publisher/hal laboratory1998.png" : lower({game:publisher}) == 'hal laboratory' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/hal laboratory1994.png" : lower({game:publisher}) == 'hal laboratory' &amp;&amp; {game:releasedate} &gt;= '19900101T000000' ? "${themePath}/art/publisher/hal laboratory1990.png" : lower({game:publisher}) == 'infogrames' &amp;&amp; {game:releasedate} &gt;= '19990101T000000' ? "${themePath}/art/publisher/infogrames1999.png" : lower({game:publisher}) == 'infogrames' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/infogrames1996.png" : lower({game:publisher}) == 'konami' &amp;&amp; {game:releasedate} &gt;= '20130101T000000' ? "${themePath}/art/publisher/konami2013.png" : lower({game:publisher}) == 'konami' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/konami2003.png" : lower({game:publisher}) == 'microïds' &amp;&amp; {game:releasedate} &gt;= '20190101T000000' ? "${themePath}/art/publisher/microïds2019.png" : lower({game:publisher}) == 'microïds' &amp;&amp; {game:releasedate} &gt;= '20050101T000000' ? "${themePath}/art/publisher/microïds2005.png" : lower({game:publisher}) == 'microïds' &amp;&amp; {game:releasedate} &gt;= '19950101T000000' ? "${themePath}/art/publisher/microïds1995.png" : lower({game:publisher}) == 'psygnosis' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/psygnosis1996.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '20140101T000000' ? "${themePath}/art/publisher/sierra2014.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '20020101T000000' ? "${themePath}/art/publisher/sierra2002.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '20010101T000000' ? "${themePath}/art/publisher/sierra2001.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '19980101T000000' ? "${themePath}/art/publisher/sierra1998.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/sierra1993.png" : lower({game:publisher}) == 'thq' &amp;&amp; {game:releasedate} &gt;= '20110101T000000' ? "${themePath}/art/publisher/thq 2011.png" : lower({game:publisher}) == 'thq' &amp;&amp; {game:releasedate} &gt;= '20000101T000000' ? "${themePath}/art/publisher/thq2000.png" : lower({game:publisher}) == 'thq' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/thq1994.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '20170101T000000' ? "${themePath}/art/publisher/ubisoft2017.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/ubisoft2003.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '19950101T000000' ? "${themePath}/art/publisher/ubisoft1995.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '19900101T000000' ? "${themePath}/art/publisher/ubisoft1990.png" : lower({game:publisher}) == 'universal interactive' &amp;&amp; {game:releasedate} &gt;= '20020101T000000' ? "${themePath}/art/publisher/universal interactive2002.png" : lower({game:publisher}) == 'universal interactive' &amp;&amp; {game:releasedate} &gt;= '19970101T000000' ? "${themePath}/art/publisher/universal interactive1997.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19970101T000000' ? "${themePath}/art/publisher/virgin1997.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19950101T000000' ? "${themePath}/art/publisher/virgin1995.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/virgin1994.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19890101T000000' ? "${themePath}/art/publisher/virgin1989.png" : lower({game:publisher}) == 'warner bros. games' &amp;&amp; {game:releasedate} &gt;= '20050101T000000' ? "${themePath}/art/publisher/warner bros. games2005.png" : "${themePath}/art/publisher/" + lower({game:publisher}) + ".png", "${themePath}/art/publisher/" + lower({game:publisher}) + ".jpg")</path>
         <origin>0 0.5</origin>
-        <pos>0.011 0.857</pos>
-        <pos ifHelpPrompts="false">0.011 0.933</pos>
-        <maxSize>0.18 0.032</maxSize>
         <horizontalAlignment>left</horizontalAlignment>
         <color>FFFFFF</color><zIndex>52</zIndex>
         <visible if="${system.theme} == 'library'">false</visible>
-    </image>
+    <pos>0.021 0.88</pos><pos ifHelpPrompts="false">0.021 0.956</pos><maxSize>0.105 0.045</maxSize></image>
     <text name="boxes_publisher_text" extra="true">
         <text>{game:publisher}</text>
         <visible>!exists(firstfile( lower({game:publisher}) == 'activision' &amp;&amp; {game:releasedate} &gt;= '19920101T000000' ? "${themePath}/art/publisher/activision1992.png" : lower({game:publisher}) == 'american softworks' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/american softworks1996.png" : lower({game:publisher}) == 'american softworks' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/american softworks1993.png" : lower({game:publisher}) == 'american softworks corporation' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/american softworks corporation1996.png" : lower({game:publisher}) == 'american softworks corporation' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/american softworks corporation1993.png" : lower({game:publisher}) == 'codemasters' &amp;&amp; {game:releasedate} &gt;= '20120101T000000' ? "${themePath}/art/publisher/codemasters2012.png" : lower({game:publisher}) == 'codemasters' &amp;&amp; {game:releasedate} &gt;= '20070101T000000' ? "${themePath}/art/publisher/codemasters2007.png" : lower({game:publisher}) == 'codemasters' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/codemasters1993.png" : lower({game:publisher}) == 'cryo interactive' &amp;&amp; {game:releasedate} &gt;= '19990101T000000' ? "${themePath}/art/publisher/cryo interactive1999.png" : lower({game:publisher}) == 'delphine software' &amp;&amp; {game:releasedate} &gt;= '19970101T000000' ? "${themePath}/art/publisher/delphine software1997.png" : lower({game:publisher}) == 'delphine software' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/delphine software1994.png" : lower({game:publisher}) == 'delphine software' &amp;&amp; {game:releasedate} &gt;= '19920101T000000' ? "${themePath}/art/publisher/delphine software1992.png" : lower({game:publisher}) == 'domark' &amp;&amp; {game:releasedate} &gt;= '19910101T000000' ? "${themePath}/art/publisher/domark1991.png" : lower({game:publisher}) == 'domark' &amp;&amp; {game:releasedate} &gt;= '19900101T000000' ? "${themePath}/art/publisher/domark1990.png" : lower({game:publisher}) == 'ea sports' &amp;&amp; {game:releasedate} &gt;= '20000101T000000' ? "${themePath}/art/publisher/ea sports2000.png" : lower({game:publisher}) == 'ea sports' &amp;&amp; {game:releasedate} &gt;= '19920101T000000' ? "${themePath}/art/publisher/ea sports1992.png" : lower({game:publisher}) == 'eidos interactive' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/eidos interactive2003.png" : lower({game:publisher}) == 'electronic arts' &amp;&amp; {game:releasedate} &gt;= '20000101T000000' ? "${themePath}/art/publisher/electronic arts 2000.png" : lower({game:publisher}) == 'gathering of developers' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/gathering of developers2003.png" : lower({game:publisher}) == 'gathering of developers' &amp;&amp; {game:releasedate} &gt;= '20010101T000000' ? "${themePath}/art/publisher/gathering of developers2001.png" : lower({game:publisher}) == 'hal laboratory' &amp;&amp; {game:releasedate} &gt;= '19980101T000000' ? "${themePath}/art/publisher/hal laboratory1998.png" : lower({game:publisher}) == 'hal laboratory' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/hal laboratory1994.png" : lower({game:publisher}) == 'hal laboratory' &amp;&amp; {game:releasedate} &gt;= '19900101T000000' ? "${themePath}/art/publisher/hal laboratory1990.png" : lower({game:publisher}) == 'infogrames' &amp;&amp; {game:releasedate} &gt;= '19990101T000000' ? "${themePath}/art/publisher/infogrames1999.png" : lower({game:publisher}) == 'infogrames' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/infogrames1996.png" : lower({game:publisher}) == 'konami' &amp;&amp; {game:releasedate} &gt;= '20130101T000000' ? "${themePath}/art/publisher/konami2013.png" : lower({game:publisher}) == 'konami' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/konami2003.png" : lower({game:publisher}) == 'microïds' &amp;&amp; {game:releasedate} &gt;= '20190101T000000' ? "${themePath}/art/publisher/microïds2019.png" : lower({game:publisher}) == 'microïds' &amp;&amp; {game:releasedate} &gt;= '20050101T000000' ? "${themePath}/art/publisher/microïds2005.png" : lower({game:publisher}) == 'microïds' &amp;&amp; {game:releasedate} &gt;= '19950101T000000' ? "${themePath}/art/publisher/microïds1995.png" : lower({game:publisher}) == 'psygnosis' &amp;&amp; {game:releasedate} &gt;= '19960101T000000' ? "${themePath}/art/publisher/psygnosis1996.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '20140101T000000' ? "${themePath}/art/publisher/sierra2014.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '20020101T000000' ? "${themePath}/art/publisher/sierra2002.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '20010101T000000' ? "${themePath}/art/publisher/sierra2001.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '19980101T000000' ? "${themePath}/art/publisher/sierra1998.png" : lower({game:publisher}) == 'sierra' &amp;&amp; {game:releasedate} &gt;= '19930101T000000' ? "${themePath}/art/publisher/sierra1993.png" : lower({game:publisher}) == 'thq' &amp;&amp; {game:releasedate} &gt;= '20110101T000000' ? "${themePath}/art/publisher/thq 2011.png" : lower({game:publisher}) == 'thq' &amp;&amp; {game:releasedate} &gt;= '20000101T000000' ? "${themePath}/art/publisher/thq2000.png" : lower({game:publisher}) == 'thq' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/thq1994.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '20170101T000000' ? "${themePath}/art/publisher/ubisoft2017.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '20030101T000000' ? "${themePath}/art/publisher/ubisoft2003.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '19950101T000000' ? "${themePath}/art/publisher/ubisoft1995.png" : lower({game:publisher}) == 'ubisoft' &amp;&amp; {game:releasedate} &gt;= '19900101T000000' ? "${themePath}/art/publisher/ubisoft1990.png" : lower({game:publisher}) == 'universal interactive' &amp;&amp; {game:releasedate} &gt;= '20020101T000000' ? "${themePath}/art/publisher/universal interactive2002.png" : lower({game:publisher}) == 'universal interactive' &amp;&amp; {game:releasedate} &gt;= '19970101T000000' ? "${themePath}/art/publisher/universal interactive1997.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19970101T000000' ? "${themePath}/art/publisher/virgin1997.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19950101T000000' ? "${themePath}/art/publisher/virgin1995.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19940101T000000' ? "${themePath}/art/publisher/virgin1994.png" : lower({game:publisher}) == 'virgin' &amp;&amp; {game:releasedate} &gt;= '19890101T000000' ? "${themePath}/art/publisher/virgin1989.png" : lower({game:publisher}) == 'warner bros. games' &amp;&amp; {game:releasedate} &gt;= '20050101T000000' ? "${themePath}/art/publisher/warner bros. games2005.png" : "${themePath}/art/publisher/" + lower({game:publisher}) + ".png", "${themePath}/art/publisher/" + lower({game:publisher}) + ".jpg"))</visible>
         <visible if="${system.theme} == 'library'">false</visible>
-        <origin>0 0</origin><pos>0.011 0.845</pos>
-        <pos ifHelpPrompts="false">0.011 0.921</pos>
-        <size>0.18 0.039</size><alignment>left</alignment>
-        <verticalAlignment>top</verticalAlignment><fontSize>0.024</fontSize>
-        <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+        <origin>0 0</origin><alignment>left</alignment>
+        <verticalAlignment>top</verticalAlignment><fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
         <color>00d8ff</color><singleLineScroll>true</singleLineScroll><zIndex>51</zIndex>
-    </text>
+    <pos>0.021 0.864</pos><pos ifHelpPrompts="false">0.021 0.94</pos><size>0.105 0.034</size><fontSize>0.018</fontSize></text>
 	
 	<datetime name="md_releasedate">
-		<pos>0.01 0.870</pos>
-        <color>FFFF00</color>
-        <fontSize>0.035</fontSize>
-    </datetime>
+		<color>E1E5E8</color><pos>0.145 0.864</pos><pos ifHelpPrompts="false">0.145 0.94</pos><origin>0 0</origin><size>0.048 0.035</size><fontSize>0.023</fontSize></datetime>
 
 	<image name="md_flag">
-		<pos>0.073 0.895</pos>
-	</image>
+		<pos>0.195 0.88</pos><pos ifHelpPrompts="false">0.195 0.956</pos></image>
 	
   
- </customView>
+ 
+<!-- DX Boxes modern panel -->
+<image name="cadre_gauche, cadre_droit, cadre_haut, cadre_bas, cadre_droit_droit, cadre_bas_bas, shadow_cadre_droit, shadow_cadre_bas, stats-bar, info_background"><visible>false</visible></image>
+<image name="dx_boxes_stats" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.01 0.04</pos><size>0.14 0.31</size><color>121212</color><zIndex>11</zIndex><opacity>0.8</opacity><color ifSubset="infoPanelColor:Black">121212</color><color ifSubset="infoPanelColor:Anthracite">313131</color><color ifSubset="infoPanelColor:Slate Grey">3C444C</color><color ifSubset="infoPanelColor:Midnight Blue">222E3A</color><color ifSubset="infoPanelColor:Petrol Blue">223F43</color><color ifSubset="infoPanelColor:Graphite Brown">3C3531</color><color ifSubset="infoPanelColor:Forest Green">2F3F36</color><color ifSubset="infoPanelColor:Dark Burgundy">443138</color><opacity ifSubset="infoPanelOpacity:0 %">0.0</opacity><opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity><opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity><opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity><opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity><opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity><opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity><opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity><opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity><opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity><opacity ifSubset="infoPanelOpacity:100 %">1.0</opacity></image>
+<image name="dx_boxes_media" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.155 0.04</pos><size>0.165 0.31</size><color>121212</color><zIndex>11</zIndex><opacity>0.8</opacity><color ifSubset="infoPanelColor:Black">121212</color><color ifSubset="infoPanelColor:Anthracite">313131</color><color ifSubset="infoPanelColor:Slate Grey">3C444C</color><color ifSubset="infoPanelColor:Midnight Blue">222E3A</color><color ifSubset="infoPanelColor:Petrol Blue">223F43</color><color ifSubset="infoPanelColor:Graphite Brown">3C3531</color><color ifSubset="infoPanelColor:Forest Green">2F3F36</color><color ifSubset="infoPanelColor:Dark Burgundy">443138</color><opacity ifSubset="infoPanelOpacity:0 %">0.0</opacity><opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity><opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity><opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity><opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity><opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity><opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity><opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity><opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity><opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity><opacity ifSubset="infoPanelOpacity:100 %">1.0</opacity></image>
+<image name="dx_boxes_icons" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.01 0.355</pos><size>0.31 0.06</size><color>121212</color><zIndex>11</zIndex><opacity>0.8</opacity><color ifSubset="infoPanelColor:Black">121212</color><color ifSubset="infoPanelColor:Anthracite">313131</color><color ifSubset="infoPanelColor:Slate Grey">3C444C</color><color ifSubset="infoPanelColor:Midnight Blue">222E3A</color><color ifSubset="infoPanelColor:Petrol Blue">223F43</color><color ifSubset="infoPanelColor:Graphite Brown">3C3531</color><color ifSubset="infoPanelColor:Forest Green">2F3F36</color><color ifSubset="infoPanelColor:Dark Burgundy">443138</color><opacity ifSubset="infoPanelOpacity:0 %">0.0</opacity><opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity><opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity><opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity><opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity><opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity><opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity><opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity><opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity><opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity><opacity ifSubset="infoPanelOpacity:100 %">1.0</opacity></image>
+<image name="dx_boxes_desc" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.01 0.43</pos><size>0.31 0.402</size><color>121212</color><zIndex>11</zIndex><opacity>0.8</opacity><color ifSubset="infoPanelColor:Black">121212</color><color ifSubset="infoPanelColor:Anthracite">313131</color><color ifSubset="infoPanelColor:Slate Grey">3C444C</color><color ifSubset="infoPanelColor:Midnight Blue">222E3A</color><color ifSubset="infoPanelColor:Petrol Blue">223F43</color><color ifSubset="infoPanelColor:Graphite Brown">3C3531</color><color ifSubset="infoPanelColor:Forest Green">2F3F36</color><color ifSubset="infoPanelColor:Dark Burgundy">443138</color><opacity ifSubset="infoPanelOpacity:0 %">0.0</opacity><opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity><opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity><opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity><opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity><opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity><opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity><opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity><opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity><opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity><opacity ifSubset="infoPanelOpacity:100 %">1.0</opacity><size ifHelpPrompts="false">0.31 0.478</size></image>
+<image name="dx_boxes_footer" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.01 0.84</pos><size>0.31 0.083</size><color>121212</color><zIndex>11</zIndex><opacity>0.8</opacity><color ifSubset="infoPanelColor:Black">121212</color><color ifSubset="infoPanelColor:Anthracite">313131</color><color ifSubset="infoPanelColor:Slate Grey">3C444C</color><color ifSubset="infoPanelColor:Midnight Blue">222E3A</color><color ifSubset="infoPanelColor:Petrol Blue">223F43</color><color ifSubset="infoPanelColor:Graphite Brown">3C3531</color><color ifSubset="infoPanelColor:Forest Green">2F3F36</color><color ifSubset="infoPanelColor:Dark Burgundy">443138</color><opacity ifSubset="infoPanelOpacity:0 %">0.0</opacity><opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity><opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity><opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity><opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity><opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity><opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity><opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity><opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity><opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity><opacity ifSubset="infoPanelOpacity:100 %">1.0</opacity><pos ifHelpPrompts="false">0.01 0.916</pos></image>
+<image name="dx_boxes_statsep0" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.022 0.118</pos><size>0.116 0.001</size><color>FFFFFF25</color><zIndex>56</zIndex></image>
+<image name="dx_boxes_statsep1" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.022 0.192</pos><size>0.116 0.001</size><color>FFFFFF25</color><zIndex>56</zIndex></image>
+<image name="dx_boxes_statsep2" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.022 0.266</pos><size>0.116 0.001</size><color>FFFFFF25</color><zIndex>56</zIndex></image>
+<image name="dx_boxes_iconsep" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.17 0.365</pos><size>0.001 0.04</size><color>FFFFFF35</color><zIndex>56</zIndex></image>
+<image name="dx_boxes_descsep" extra="true"><path>${themePath}/art/divers/white.png</path><origin>0 0</origin><pos>0.02 0.512</pos><size>0.29 0.001</size><color>FFFFFF35</color><zIndex>56</zIndex></image>
+<text name="md_lbl_playcount, md_lbl_lastplayed, md_lbl_gametime"><fontSize>0.019</fontSize><color>B8C0C5</color></text>
+<text name="md_playcount, md_gametime"><fontSize>0.022</fontSize></text>
+<datetime name="md_lastplayed"><origin>0 0</origin><pos>0.021 0.166</pos><size>0.118 0.025</size><alignment>right</alignment><fontSize>0.021</fontSize><singleLineScroll>true</singleLineScroll></datetime>
+<text name="md_players"><origin>0 0</origin><pos>0.021 0.307</pos><size>0.118 0.029</size><fontPath>${themePath}/art/fonts/ubuntu-bold.ttf</fontPath><fontSize>0.023</fontSize><alignment>right</alignment><color>${dataColor}</color></text>
+<text name="md_lbl_playcount"><origin>0 0</origin><pos>0.021 0.065</pos><size>0.119 0.024</size><alignment>left</alignment><fontSize>0.019</fontSize></text><text name="md_playcount"><origin>0 0</origin><pos>0.021 0.092</pos><size>0.118 0.025</size><alignment>right</alignment><fontSize>0.021</fontSize><singleLineScroll>true</singleLineScroll></text><text name="md_lbl_lastplayed"><origin>0 0</origin><pos>0.021 0.139</pos><size>0.119 0.024</size><alignment>left</alignment><fontSize>0.019</fontSize></text><text name="md_lbl_gametime"><origin>0 0</origin><pos>0.021 0.213</pos><size>0.119 0.024</size><alignment>left</alignment><fontSize>0.019</fontSize></text><text name="md_gametime"><origin>0 0</origin><pos>0.021 0.24</pos><size>0.118 0.025</size><alignment>right</alignment><fontSize>0.021</fontSize><singleLineScroll>true</singleLineScroll></text><text name="md_lbl_players"><visible>true</visible><origin>0 0</origin><pos>0.021 0.28</pos><size>0.118 0.024</size><alignment>left</alignment><color>B8C0C5</color><fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath><fontSize>0.019</fontSize><text>Number of players:</text><text lang="fr">Nombre de joueurs :</text><text lang="de">Spieleranzahl:</text><text lang="es">Número de jugadores:</text><text lang="it">Numero di giocatori:</text><text lang="pt">Número de jogadores:</text></text><image name="dx_boxes_stats_outline" extra="true"><path>${themePath}/art/divers/dx_boxes_stats_normal.svg</path><origin>0 0</origin><pos>0.01 0.04</pos><size>0.14 0.31</size><color>${frameColor}</color><opacity>0.72</opacity><zIndex>57</zIndex></image><image name="dx_boxes_media_outline" extra="true"><path>${themePath}/art/divers/dx_boxes_media_normal.svg</path><origin>0 0</origin><pos>0.155 0.04</pos><size>0.165 0.31</size><color>${frameColor}</color><opacity>0.72</opacity><zIndex>57</zIndex></image><image name="dx_boxes_icons_outline" extra="true"><path>${themePath}/art/divers/dx_boxes_icons_normal.svg</path><origin>0 0</origin><pos>0.01 0.355</pos><size>0.31 0.06</size><color>${frameColor}</color><opacity>0.72</opacity><zIndex>57</zIndex></image><image name="dx_boxes_desc_outline" extra="true"><path>${themePath}/art/divers/dx_boxes_desc_normal.svg</path><origin>0 0</origin><pos>0.01 0.43</pos><size>0.31 0.402</size><color>${frameColor}</color><opacity>0.72</opacity><zIndex>57</zIndex><path ifHelpPrompts="false">${themePath}/art/divers/dx_boxes_desc_nohelp.svg</path><size ifHelpPrompts="false">0.31 0.478</size></image><image name="dx_boxes_footer_outline" extra="true"><path>${themePath}/art/divers/dx_boxes_footer_normal.svg</path><origin>0 0</origin><pos>0.01 0.84</pos><size>0.31 0.083</size><color>${frameColor}</color><opacity>0.72</opacity><zIndex>57</zIndex><pos ifHelpPrompts="false">0.01 0.916</pos></image></customView>
   
   
   

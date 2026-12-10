@@ -1,4 +1,4 @@
-﻿<theme>
+<theme>
   
   
 <view name="gamecarousel">
@@ -7,27 +7,56 @@
 		<visible>true</visible>
 		<pos>0.69 0.825</pos>	
 		<pos ifHelpPrompts="false">0.69 0.875</pos>
+    <pos ifSubset="aspect-ratio:4-3">0.66500000 0.83013890</pos>	
+    <pos ifSubset="aspect-ratio:16-10">0.68 0.82705556</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.66500000 0.88013890</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.68 0.87705556</pos>
     </image>
 	
 	<image name="ecran_console" extra="static">
 		<path>./../../art/screen/vintage.png</path>
-		<size>0.3807292 0.4527778</size>									
+		<size>0.3807292 0.4527778</size>
+		<size ifSubset="aspect-ratio:21-9">0.290079390 0.4527778</size>									
+		<size ifSubset="aspect-ratio:4-3">0.38072920 0.33958335</size>
+		<size ifSubset="aspect-ratio:16-10">0.38072916 0.40750002</size>
 		<pos>0.4476563 0.6191667</pos>	
 		<pos ifHelpPrompts="false">0.4476563 0.6491667</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.42265630 0.67576392</pos>	
+	<pos ifSubset="aspect-ratio:16-10">0.4376563 0.64180559</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.42265630 0.70576392</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4376563 0.67180559</pos>
 	</image>
 
 	<video name="md_video">
-		<pos>0.4132813 0.6001852</pos>	
+		<pos>0.4132813 0.6001852</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.421465824 0.6001852</pos>	
 		<pos ifHelpPrompts="false">0.4132813 0.6301852</pos>
-		<size>0.2401042 0.312963</size>									
-	</video>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.421465824 0.6301852</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.38828130 0.66152780</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4032813 0.62472224</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.38828130 0.69152780</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4032813 0.65472224</pos>
+		<size>0.2401042 0.312963</size>
+		<size ifSubset="aspect-ratio:21-9">0.182936533 0.312963</size>									
+	<size ifSubset="aspect-ratio:4-3">0.24010420 0.23472225</size>
+	<size ifSubset="aspect-ratio:16-10">0.24010418 0.2816667</size>
+		</video>
 	
 	<!-- fond noir de l'écran -->
 	<image name="black_bg" extra="true">
-		<size>0.2401042 0.312963</size>									
-		<pos>0.4132813 0.6001852</pos>	
+		<size>0.2401042 0.312963</size>
+		<size ifSubset="aspect-ratio:21-9">0.182936533 0.312963</size>									
+		<size ifSubset="aspect-ratio:4-3">0.24010420 0.23472225</size>
+		<size ifSubset="aspect-ratio:16-10">0.24010418 0.2816667</size>
+		<pos>0.4132813 0.6001852</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.421465824 0.6001852</pos>	
 		<pos ifHelpPrompts="false">0.4132813 0.6301852</pos>
-	</image>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.421465824 0.6301852</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.38828130 0.66152780</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.4032813 0.62472224</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.38828130 0.69152780</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4032813 0.65472224</pos>
+		</image>
 	
 </view>
 
@@ -35,34 +64,72 @@
 
 	<image name="Consoles" extra="static">
 		<visible>true</visible>
-		<pos>0.67 0.825</pos>	
+		<pos>0.67 0.825</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.64500000 0.83013890</pos>	
+		<pos ifSubset="aspect-ratio:16-10">0.66 0.82705556</pos>
 		<pos ifHelpPrompts="false">0.67 0.89</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.64500000 0.89513890</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.66 0.89205556</pos>
     </image>
 	
 	<image name="ecran_console" extra="static">
 		<path>./../../art/screen/vintage.png</path>
-		<size>0.3807292 0.4527778</size>									
-		<pos>0.4476563 0.6191667</pos>	
+		<size>0.3807292 0.4527778</size>
+		<size ifSubset="aspect-ratio:4-3">0.38072920 0.33958335</size>
+		<size ifSubset="aspect-ratio:16-10">0.38072916 0.40750002</size>
+		<size ifSubset="aspect-ratio:21-9">0.290079390 0.4527778</size>									
+		<pos>0.4476563 0.6191667</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.42265630 0.67576392</pos>	
+		<pos ifSubset="aspect-ratio:16-10">0.4376563 0.64180559</pos>
 		<pos ifHelpPrompts="false">0.4476563 0.6491667</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.42265630 0.70576392</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4376563 0.67180559</pos>
 	</image>
 
 	<image name="preview_titleshots_collector">
-		<pos>0.4132813 0.6001852</pos>	
+		<pos>0.4132813 0.6001852</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.38828130 0.66152780</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4032813 0.62472224</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.421465824 0.6001852</pos>	
 		<pos ifHelpPrompts="false">0.4132813 0.6301852</pos>
-		<size>0.2401042 0.312963</size>									
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.38828130 0.69152780</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4032813 0.65472224</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.421465824 0.6301852</pos>
+		<size>0.2401042 0.312963</size>
+		<size ifSubset="aspect-ratio:4-3">0.24010420 0.23472225</size>
+		<size ifSubset="aspect-ratio:16-10">0.2401042 0.2816667</size>
+		<size ifSubset="aspect-ratio:21-9">0.182936533 0.312963</size>									
 	</image>
 	
 	<video name="preview_video_collector">
-		<pos>0.4132813 0.6001852</pos>	
+		<pos>0.4132813 0.6001852</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.38828130 0.66152780</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4032813 0.62472224</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.421465824 0.6001852</pos>	
 		<pos ifHelpPrompts="false">0.4132813 0.6301852</pos>
-		<size>0.2401042 0.312963</size>									
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.38828130 0.69152780</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4032813 0.65472224</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.421465824 0.6301852</pos>
+		<size>0.2401042 0.312963</size>
+		<size ifSubset="aspect-ratio:4-3">0.24010420 0.23472225</size>
+		<size ifSubset="aspect-ratio:16-10">0.24010418 0.2816667</size>
+		<size ifSubset="aspect-ratio:21-9">0.182936533 0.312963</size>									
 	</video>
 	
 	<!-- fond noir de l'écran -->
 	<image name="black_bg" extra="true">
-		<size>0.2401042 0.312963</size>									
-		<pos>0.4132813 0.6001852</pos>	
+		<size>0.2401042 0.312963</size>
+		<size ifSubset="aspect-ratio:4-3">0.24010420 0.23472225</size>
+		<size ifSubset="aspect-ratio:16-10">0.24010418 0.2816667</size>
+		<size ifSubset="aspect-ratio:21-9">0.182936533 0.312963</size>									
+		<pos>0.4132813 0.6001852</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.38828130 0.66152780</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4032813 0.62472224</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.421465824 0.6001852</pos>	
 		<pos ifHelpPrompts="false">0.4132813 0.6301852</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.38828130 0.69152780</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4032813 0.65472224</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.421465824 0.6301852</pos>
 	</image>
 	
 </customView>
@@ -87,20 +154,29 @@
 					
 	<image name="ecran_console" extra="static">
 			<pos>0.495 0.19</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.4950000 0.1900000</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.4950000 0.1900000</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.542433 0.19</pos>
 		    <pos ifHelpPrompts="false">0.495 0.22</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.4950000 0.2200000</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4950000 0.2200000</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.542433 0.22</pos>
 			<size>0.4427083 0.525</size>
+			<size ifSubset="aspect-ratio:4-3">0.4427083 0.3937500</size>
+			<size ifSubset="aspect-ratio:16-10">0.4427083 0.4725000</size>
+			<size ifSubset="aspect-ratio:21-9">0.3373016 0.525</size>
 			<scale>0.9</scale>
 			<opacity>1</opacity>
 			<color>FFFFFF</color>
 			<zIndex>31</zIndex>
 			
 				<storyboard event="open">
-					<animation property="offsetX" to="0.045"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.045" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
 				<storyboard event="activate">
-					<animation property="offsetX" to="0.045"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.045" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
@@ -113,16 +189,25 @@
   
 		<video name="md_video">
 		  <pos>0.66 0.3788</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.6600000 0.3316000</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.6600000 0.3599200</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6681473 0.3788</pos>
 		  <pos ifHelpPrompts="false">0.66 0.4088</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.6600000 0.3616000</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.6600000 0.3899200</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.6681473 0.4088</pos>
 		  <size>0.22 0.277</size>
+			<size ifSubset="aspect-ratio:4-3">0.2200000 0.2077500</size>
+			<size ifSubset="aspect-ratio:16-10">0.2200000 0.2493000</size>
+			<size ifSubset="aspect-ratio:21-9">0.167619 0.277</size>
 		  
 				<storyboard event="open">
-					<animation property="offsetX" to="0.045"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.045" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
 				<storyboard event="activate">
-					<animation property="offsetX" to="0.045"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.045" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
@@ -135,16 +220,25 @@
 		<!-- fond noir de l'écran -->
 		<image name="black_bg">
 		  <pos>0.66 0.3788</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.6600000 0.3316000</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.6600000 0.3599200</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6681473 0.3788</pos>
 		  <pos ifHelpPrompts="false">0.66 0.4088</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.6600000 0.3616000</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.6600000 0.3899200</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.6681473 0.4088</pos>
 		  <size>0.22 0.29</size>
+			<size ifSubset="aspect-ratio:4-3">0.2200000 0.2175000</size>
+			<size ifSubset="aspect-ratio:16-10">0.2200000 0.2610000</size>
+			<size ifSubset="aspect-ratio:21-9">0.167619 0.29</size>
 		  
 				<storyboard event="open">
-					<animation property="offsetX" to="0.045"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.045" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
 				<storyboard event="activate">
-					<animation property="offsetX" to="0.045"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.045" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
@@ -155,10 +249,12 @@
   
   
   
-	<image name="md_thumbnail">
+	<image extra="true" name="dx_legendary_boxfront">
 		<origin>0.40 0.50</origin>
 		<pos>0.368 0.33</pos> 
 		<maxSize>0.23 0.54</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.23 0.4050000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.23 0.4860000</maxSize>
 		<scale>0.55</scale>
 		<zIndex>100</zIndex>
 		<roundCorners>0.01</roundCorners>
@@ -184,10 +280,12 @@
   
   
   
-	<image name="md_thumbnail">
+	<image extra="true" name="dx_legendary_boxfront">
 		<origin>0.40 0.50</origin>
 		<pos>0.368 0.33</pos> 
 		<maxSize>0.23 0.54</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.23 0.4050000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.23 0.4860000</maxSize>
 		<scale>0.55</scale>
 		<zIndex>100</zIndex>
 		<roundCorners>0.01</roundCorners>

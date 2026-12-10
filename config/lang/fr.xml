@@ -2,12 +2,18 @@
 <formatVersion>7</formatVersion>
 <!-- French -->
 <variables lang="fr">
+	<dx.aspect.recommended>16/9 recommandé</dx.aspect.recommended>
+	<menu.section.general>Général</menu.section.general>
+	<menu.section.system>Vue Système</menu.section.system>
+	<menu.section.appearance>Apparence</menu.section.appearance>
+	<menu.section.customization>Personnalisation</menu.section.customization>
+	<custom.media>Médias personnalisés</custom.media>
 
 <subset.region>Région</subset.region>
 <europe>Europe</europe>
 <usa>USA</usa>
 <japan>Japon</japan>
-<systemViewName>Vue Système</systemViewName>
+<systemViewName>Type de vue système</systemViewName>
 <systemBackgroundName>Arrière-plan</systemBackgroundName>
 <systembackground.snap>Avatar animation</systembackground.snap>
 <systembackground.carboncontrol>Manettes fil de fer</systembackground.carboncontrol>
@@ -61,7 +67,8 @@
 <color>Colorés</color>
 <blackandwhite>Noir et Blanc</blackandwhite>
 <custom>Personnalisé</custom>
-<user.help>Aide logo et surnom perso</user.help>
+<user.help>Guide de personnalisation</user.help>
+	<help.profile>Logo et pseudo</help.profile>
 <user.logo>Votre Logo</user.logo>
 <user.username>Votre surnom</user.username>
 <system-description>Descriptions des systèmes</system-description>
@@ -233,6 +240,11 @@
 <menu.spacer.gamelist>Options&#160;Gamelist</menu.spacer.gamelist>
 <menu.spacer.info>Panneau&#160;d'informations</menu.spacer.info>
 
+	<help.figurines>Add-on Figurines</help.figurines>
+	<help.arcade>Add-on Arcade</help.arcade>
+
+	<screenAspectRatio>Format de l’écran</screenAspectRatio>
+	<screenRatioDetected>Détecté</screenRatioDetected>
 </variables>
 
 </theme>

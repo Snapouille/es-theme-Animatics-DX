@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<theme><formatVersion>7</formatVersion><!-- Boxes Big / Medium / Small: late overrides after system layouts and descriptions. --><customView name="boxes_big, boxes_medium, boxes_small"><image name="boxes_publisher_logo"><maxSize>0.087 0.043</maxSize><origin>0 0.5</origin></image><text name="boxes_publisher_text"><size>0.087 0.033</size><pos>0.021 0.878000</pos><pos ifHelpPrompts="false">0.021 0.902000</pos></text><datetime name="md_releasedate"><size>0.045 0.033</size><origin>0 0</origin><fontSize>0.023</fontSize><pos>0.12 0.878000</pos><pos ifHelpPrompts="false">0.12 0.902000</pos></datetime><image name="md_flag"><origin>0.5 0.5</origin><maxSize>0.025 0.026</maxSize><pos>0.185 0.894500</pos><pos ifHelpPrompts="false">0.185 0.918500</pos></image><image name="logo"><maxSize>0.085 0.043</maxSize><origin>0.5 0.5</origin><pos>0.265 0.894500</pos><pos ifHelpPrompts="false">0.265 0.918500</pos></image><image name="down_BottomFrame"><size>1 0.00185</size>
+        <color>${frameColor}</color>
+        <opacity>0.72</opacity>
+    <pos>0.5 0.999075</pos></image><image name="md_cheevos"><color>E1CB8A</color></image><video name="md_video">
+        <pos>0.2375 0.229</pos>
+        <maxSize>0.144 0.216</maxSize>
+    </video>
+    <image name="md_image">
+        <pos>0.2375 0.229</pos>
+        <maxSize>0.144 0.216</maxSize>
+    </image>
+    <image name="md_marquee">
+        <pos>0.2375 0.089</pos>
+        <maxSize>0.145 0.060</maxSize>
+    <autoFade>false</autoFade><opacity>1</opacity><storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><storyboard event="deactivateNext"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><storyboard event="deactivatePrev"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard></image>
+    <text name="md_playcount">
+        <pos>0.021 0.082</pos>
+        <size>0.118 0.027</size>
+        <fontSize>0.023</fontSize>
+        <opacity>1</opacity>
+        <storyboard event="activate">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="open">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="scroll">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivate">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activateNext">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activatePrev">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivateNext">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivatePrev">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+    </text>
+    <datetime name="md_lastplayed">
+        <pos>0.021 0.147</pos>
+        <size>0.118 0.027</size>
+        <fontSize>0.023</fontSize>
+        <opacity>1</opacity>
+        <storyboard event="activate">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="open">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="scroll">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivate">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activateNext">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activatePrev">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivateNext">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivatePrev">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+    </datetime>
+    <text name="md_gametime">
+        <pos>0.021 0.212</pos>
+        <size>0.118 0.027</size>
+        <fontSize>0.023</fontSize>
+        <opacity>1</opacity>
+        <storyboard event="activate">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="open">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="scroll">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivate">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activateNext">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activatePrev">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivateNext">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivatePrev">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+    </text>
+    <text name="md_players">
+        <pos>0.021 0.284</pos>
+        <size>0.118 0.048</size>
+        <fontPath>${themePath}/art/fonts/players_snap.ttf</fontPath>
+        <fontSize>0.034</fontSize>
+        <opacity>1</opacity>
+        <storyboard event="activate">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="open">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="scroll">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivate">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activateNext">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="activatePrev">
+            <animation property="opacity" from="0" to="1" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivateNext">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivatePrev">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+    </text>
+    <image name="up_BottomFrame">
+        <size>1 0.00185</size>
+        <color>${frameColor}</color>
+        <opacity>0.72</opacity>
+    <pos>0.5 0.947</pos><pos ifHelpPrompts="false">2 2</pos></image>
+    <image name="left_BottomFrame">
+        <size>0.00104 0.05115</size>
+        <color>${frameColor}</color>
+        <opacity>0.72</opacity>
+    <pos>0.00052 0.9735</pos><pos ifHelpPrompts="false">2 2</pos></image>
+    <image name="right_BottomFrame">
+        <size>0.00104 0.05115</size>
+        <color>${frameColor}</color>
+        <opacity>0.72</opacity>
+    <pos>0.99948 0.9735</pos><pos ifHelpPrompts="false">2 2</pos></image>
+    <image name="dx_boxes_icons">
+        <pos>0.01 0.361111</pos>
+        <size>0.31 0.055</size>
+    </image>
+    <image name="dx_boxes_icons_outline">
+        <pos>0.01 0.361111</pos>
+        <size>0.31 0.055</size>
+    </image>
+    <text name="md_description">
+        <pos>0.020 0.528000</pos>
+        <pos ifHelpPrompts="false">0.020 0.540000</pos>
+        <size>0.290 0.276</size>
+        <size ifHelpPrompts="false">0.290 0.276</size>
+        <size ifSubset="descriptionFontSize:mini">0.290 0.274</size>
+        <size ifHelpPrompts="false" ifSubset="descriptionFontSize:mini">0.290 0.274</size>
+        <size ifSubset="descriptionFontSize:small">0.290 0.266</size>
+        <size ifHelpPrompts="false" ifSubset="descriptionFontSize:small">0.290 0.266</size>
+        <size ifSubset="descriptionFontSize:large">0.290 0.262</size>
+        <size ifHelpPrompts="false" ifSubset="descriptionFontSize:large">0.290 0.262</size>
+        <fontSize>0.023</fontSize>
+        <fontSize ifSubset="descriptionFontSize:auto">0.023</fontSize><fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize><fontSize ifSubset="descriptionFontSize:small">0.020</fontSize><fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize><fontSize ifSubset="descriptionFontSize:large">0.026</fontSize><fontSize ifSubset="descriptionFontSize:maxi">0.032</fontSize><lineSpacing>1.3</lineSpacing>
+    <pos ifSubset="descriptionFontSize:small">0.020 0.540000</pos><pos ifHelpPrompts="false" ifSubset="descriptionFontSize:small">0.020 0.552000</pos><pos ifSubset="descriptionFontSize:large">0.020 0.540000</pos>
+        <pos ifHelpPrompts="false" ifSubset="descriptionFontSize:large">0.020 0.552000</pos>
+        <!-- 4:3 description geometry; other ratios and maxi retain their original values. -->
+        <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:auto">0.020 0.528000</pos>
+        <pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:auto">0.020 0.540000</pos>
+        <size ifSubset="aspect-ratio:4-3, descriptionFontSize:auto">0.290 0.297000</size>
+        <size ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:auto">0.290 0.297000</size>
+        <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:mini">0.020 0.528000</pos>
+        <pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:mini">0.020 0.540000</pos>
+        <size ifSubset="aspect-ratio:4-3, descriptionFontSize:mini">0.290 0.287741</size>
+        <size ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:mini">0.290 0.287741</size>
+        <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:small">0.020 0.530000</pos>
+        <pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:small">0.020 0.542000</pos>
+        <size ifSubset="aspect-ratio:4-3, descriptionFontSize:small">0.290 0.295000</size>
+        <size ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:small">0.290 0.295000</size>
+        <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:medium">0.020 0.528000</pos>
+        <pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:medium">0.020 0.540000</pos>
+        <size ifSubset="aspect-ratio:4-3, descriptionFontSize:medium">0.290 0.292370</size>
+        <size ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:medium">0.290 0.292370</size>
+        <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:large">0.020 0.530000</pos>
+        <pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:large">0.020 0.542000</pos>
+        <size ifSubset="aspect-ratio:4-3, descriptionFontSize:large">0.290 0.288519</size>
+        <size ifHelpPrompts="false" ifSubset="aspect-ratio:4-3, descriptionFontSize:large">0.290 0.288519</size>
+        <!-- 16:10 maxi: +8 px at 1080p. -->
+        <size ifSubset="aspect-ratio:16-10, descriptionFontSize:maxi">0.290 0.283407</size>
+        <size ifHelpPrompts="false" ifSubset="aspect-ratio:16-10, descriptionFontSize:maxi">0.290 0.283407</size>
+        <!-- 21:9 small: move up 5 px, keep height to remove next-line fragments. -->
+        <pos ifSubset="aspect-ratio:21-9, descriptionFontSize:small">0.020 0.535370</pos>
+        <pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9, descriptionFontSize:small">0.020 0.547370</pos>
+        <size ifSubset="aspect-ratio:21-9, descriptionFontSize:small">0.290 0.256741</size>
+        <size ifHelpPrompts="false" ifSubset="aspect-ratio:21-9, descriptionFontSize:small">0.290 0.256741</size>
+    </text>
+<text name="md_lbl_playcount"><pos>0.021 0.061</pos></text><image name="dx_boxes_statsep0"><pos>0.022 0.113</pos></image><text name="md_lbl_lastplayed"><pos>0.021 0.126</pos></text><image name="dx_boxes_statsep1"><pos>0.022 0.178</pos></image><text name="md_lbl_gametime"><pos>0.021 0.191</pos></text><image name="dx_boxes_statsep2"><pos>0.022 0.243</pos></image><text name="md_lbl_players"><pos>0.021 0.258</pos></text><image name="md_manual,md_nomanual"><pos>0.033501 0.388611</pos></image><image name="md_savestate,md_nosavestate"><pos>0.060501 0.388611</pos></image><image name="md_kidgame, md_notkidgame"><pos>0.087501 0.388611</pos></image><image name="md_map, md_nomap"><pos>0.114500 0.388611</pos></image><image name="md_cheevos,md_notcheevos"><pos>0.141500 0.388611</pos></image><image name="ghost_md_map" extra="true"><pos>0.114500 0.388611</pos><origin>0.5 0.5</origin><maxSize>0.02 0.03</maxSize><storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><opacity>1</opacity></image><rating name="md_rating"><pos>0.270771 0.370111</pos></rating><image name="dx_boxes_iconsep"><pos>0.165000 0.371611</pos></image><image name="boxes_publisher_logo"><autoFade>false</autoFade><opacity>1</opacity><storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><storyboard event="deactivateNext"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><storyboard event="deactivatePrev"><animation property="opacity" to="0" duration="1" mode="linear"/></storyboard><pos>0.021 0.894500</pos><pos ifHelpPrompts="false">0.021 0.918500</pos></image><image name="ghost_manual" extra="true"><pos>0.033501 0.388611</pos><origin>0.5 0.5</origin><maxSize>0.02 0.03</maxSize><storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><opacity>1</opacity></image><image name="ghost_savestate" extra="true"><pos>0.060501 0.388611</pos><origin>0.5 0.5</origin><maxSize>0.02 0.03</maxSize><storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><opacity>1</opacity></image><image name="ghost_kidgame" extra="true"><pos>0.087501 0.388611</pos><origin>0.5 0.5</origin><maxSize>0.02 0.03</maxSize><storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><opacity>1</opacity></image><image name="ghost_cheevos" extra="true"><pos>0.141500 0.388611</pos><origin>0.5 0.5</origin><maxSize>0.02 0.03</maxSize><storyboard event="open"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="scroll"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="activatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivate"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivateNext"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><storyboard event="deactivatePrev"><animation property="opacity" to="1" duration="1" mode="linear"/></storyboard><opacity>1</opacity></image><image name="black_BottomFrame"><pos>0.5 0.973</pos><size>1 0.054</size><pos ifHelpPrompts="false">2 2</pos></image><helpsystem name="help"><fontSize>0.0266</fontSize><pos>0.01 0.962</pos></helpsystem><image name="dx_boxes_desc"><pos>0.01 0.427222</pos><size>0.31 0.414667</size><size ifHelpPrompts="false">0.31 0.438667</size></image><image name="dx_boxes_desc_outline"><pos>0.01 0.427222</pos><size>0.31 0.414667</size><size ifHelpPrompts="false">0.31 0.438667</size></image><image name="dx_boxes_footer"><pos>0.01 0.853</pos><pos ifHelpPrompts="false">0.01 0.877</pos></image><image name="dx_boxes_footer_outline"><pos>0.01 0.853</pos><pos ifHelpPrompts="false">0.01 0.877</pos></image><text name="md_name"><pos>0.02 0.439222</pos></text><text name="md_genre"><pos>0.02 0.479222</pos></text><image name="dx_boxes_descsep"><pos>0.02 0.509222</pos></image><image name="logo"><scale>1</scale><autoFade>false</autoFade><storyboard><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="open"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="activate"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="activateNext"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="activatePrev"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="scroll"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="deactivate"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="deactivateNext"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+<storyboard event="deactivatePrev"><animation property="offsetX" from="0" to="0" duration="1" mode="linear"/><animation property="offsetY" from="0" to="0" duration="1" mode="linear"/><animation property="scale" from="1" to="1" duration="1" mode="linear"/><animation property="opacity" from="1" to="1" duration="1" mode="linear"/></storyboard>
+</image></customView>
+    <!-- Game Name has its own geometry: publisher moves down 0.076 without help. -->
+    <customView name="boxes_gameName">
+        <text name="md_description">
+            <size ifHelpPrompts="false">0.310 0.305</size>
+            <pos ifHelpPrompts="false">0.011 0.558</pos>
+        </text>
+    </customView>
+</theme>

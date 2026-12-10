@@ -1,9 +1,4 @@
-﻿<!--
-Theme: Animatix-DX for Retrobat / Batocera / Emuelec
-author: Snapouille
-license: creative commons CC-BY-NC-SA
-originally based on: "carbon"
--->
+<?xml version='1.0' encoding='UTF-8'?>
 <theme defaultView="detailed">
   <formatVersion>7</formatVersion>
   
@@ -87,133 +82,46 @@ originally based on: "carbon"
 		<path ifSubset="artworkregion:jp">${themePath}/art/controllers2/jp/${system.theme}.png</path>
 		
 		<!-- pad ARCADE rouge -->
-		<path if="${system.theme} == 'alphadenshi' 
-				|| 	 ${system.theme} == 'arcade'
-				|| 	 ${system.theme} == 'atari'
-				|| 	 ${system.theme} == 'auto-verticalarcade'
-				|| 	 ${system.theme} == 'banpresto'
-				|| 	 ${system.theme} == 'cps1'
-				|| 	 ${system.theme} == 'cps2'
-				|| 	 ${system.theme} == 'cps3'
-				|| 	 ${system.theme} == 'dataeast'
-				|| 	 ${system.theme} == 'fba'
-				|| 	 ${system.theme} == 'fbn'
-				|| 	 ${system.theme} == 'fbneo'
-				|| 	 ${system.theme} == 'gaelco'
-				|| 	 ${system.theme} == 'gottlieb'
-				|| 	 ${system.theme} == 'hikaru'
-				|| 	 ${system.theme} == 'igs'
-				|| 	 ${system.theme} == 'irem'
-				|| 	 ${system.theme} == 'kaneko'
-				|| 	 ${system.theme} == 'midway'
-				|| 	 ${system.theme} == 'model2'
-				|| 	 ${system.theme} == 'namco'
-				|| 	 ${system.theme} == 'namco2x6'
-				|| 	 ${system.theme} == 'nichibutsu'
-				|| 	 ${system.theme} == 'nintendo'
-				|| 	 ${system.theme} == 'psikyo'
-				|| 	 ${system.theme} == 'sega'
-				|| 	 ${system.theme} == 'segastv'
-				|| 	 ${system.theme} == 'seibukaihatsu'
-				|| 	 ${system.theme} == 'taito'
-				|| 	 ${system.theme} == 'tecmo'
-				|| 	 ${system.theme} == 'triforce'
-				|| 	 ${system.theme} == 'universal'
-		">${themePath}/art/controllers2/arcade01.png</path>
+		<path if="${system.theme} == 'alphadenshi'      ||   ${system.theme} == 'arcade'     ||   ${system.theme} == 'atari'     ||   ${system.theme} == 'auto-verticalarcade'     ||   ${system.theme} == 'banpresto'     ||   ${system.theme} == 'cps1'     ||   ${system.theme} == 'cps2'     ||   ${system.theme} == 'cps3'     ||   ${system.theme} == 'dataeast'     ||   ${system.theme} == 'fba'     ||   ${system.theme} == 'fbn'     ||   ${system.theme} == 'fbneo'     ||   ${system.theme} == 'gaelco'     ||   ${system.theme} == 'gottlieb'     ||   ${system.theme} == 'hikaru'     ||   ${system.theme} == 'igs'     ||   ${system.theme} == 'irem'     ||   ${system.theme} == 'kaneko'     ||   ${system.theme} == 'midway'     ||   ${system.theme} == 'model2'     ||   ${system.theme} == 'namco'     ||   ${system.theme} == 'namco2x6'     ||   ${system.theme} == 'nichibutsu'     ||   ${system.theme} == 'nintendo'     ||   ${system.theme} == 'psikyo'     ||   ${system.theme} == 'sega'     ||   ${system.theme} == 'segastv'     ||   ${system.theme} == 'seibukaihatsu'     ||   ${system.theme} == 'taito'     ||   ${system.theme} == 'tecmo'     ||   ${system.theme} == 'triforce'     ||   ${system.theme} == 'universal'   ">${themePath}/art/controllers2/arcade01.png</path>
 		
 		<!-- pad ARCADE bleu -->
-		<path if="${system.theme} == 'atlus' 
-				|| 	 ${system.theme} == 'chihiro'
-				|| 	 ${system.theme} == 'jaleco'
-				|| 	 ${system.theme} == 'lindbergh'
-				|| 	 ${system.theme} == 'mame'
-				|| 	 ${system.theme} == 'mitchell'
-				|| 	 ${system.theme} == 'snk'
-				|| 	 ${system.theme} == 'technos'
-				|| 	 ${system.theme} == 'teknoparrot'
-				|| 	 ${system.theme} == 'visco'
-				|| 	 ${system.theme} == 'zinc'
-		">${themePath}/art/controllers2/arcade02.png</path>
+		<path if="${system.theme} == 'atlus'      ||   ${system.theme} == 'chihiro'     ||   ${system.theme} == 'jaleco'     ||   ${system.theme} == 'lindbergh'     ||   ${system.theme} == 'mame'     ||   ${system.theme} == 'mitchell'     ||   ${system.theme} == 'snk'     ||   ${system.theme} == 'technos'     ||   ${system.theme} == 'teknoparrot'     ||   ${system.theme} == 'visco'     ||   ${system.theme} == 'zinc'   ">${themePath}/art/controllers2/arcade02.png</path>
 		
 		
 		<!-- pad ARCADE vert -->
-		<path if="${system.theme} == 'atomiswave' 
-				|| 	 ${system.theme} == 'cave'
-				|| 	 ${system.theme} == 'cave3rd'
-				|| 	 ${system.theme} == 'hbmame'
-				|| 	 ${system.theme} == 'model3'
-				|| 	 ${system.theme} == 'naomi'
-				|| 	 ${system.theme} == 'naomi2'
-				|| 	 ${system.theme} == 'naomigd'
-				|| 	 ${system.theme} == 'nmk'
-				|| 	 ${system.theme} == 'sammy'
-		">${themePath}/art/controllers2/arcade03.png</path>
+		<path if="${system.theme} == 'atomiswave'      ||   ${system.theme} == 'cave'     ||   ${system.theme} == 'cave3rd'     ||   ${system.theme} == 'hbmame'     ||   ${system.theme} == 'model3'     ||   ${system.theme} == 'naomi'     ||   ${system.theme} == 'naomi2'     ||   ${system.theme} == 'naomigd'     ||   ${system.theme} == 'nmk'     ||   ${system.theme} == 'sammy'   ">${themePath}/art/controllers2/arcade03.png</path>
 		
 		
 		<!-- pad ARCADE orange -->
-		<path if="${system.theme} == 'comad' 
-				|| 	 ${system.theme} == 'daphne'
-				|| 	 ${system.theme} == 'konami'
-				|| 	 ${system.theme} == 'toaplan'
-		">${themePath}/art/controllers2/arcade04.png</path>
+		<path if="${system.theme} == 'comad'      ||   ${system.theme} == 'daphne'     ||   ${system.theme} == 'konami'     ||   ${system.theme} == 'toaplan'   ">${themePath}/art/controllers2/arcade04.png</path>
 		
 		
 		<!-- pad ARCADE bleu ciel -->
-		<path if="${system.theme} == 'centurye' 
-				|| 	 ${system.theme} == 'semicom'
-				|| 	 ${system.theme} == 'vsc'
-		">${themePath}/art/controllers2/arcade05.png</path>
+		<path if="${system.theme} == 'centurye'      ||   ${system.theme} == 'semicom'     ||   ${system.theme} == 'vsc'   ">${themePath}/art/controllers2/arcade05.png</path>
 				
 		<!-- pad ARCADE jaune -->
-		<path if="${system.theme} == 'capcom' 
-				|| 	 ${system.theme} == 'eighting'
-				|| 	 ${system.theme} == 'incredibletech'
-		">${themePath}/art/controllers2/arcade06.png</path>
+		<path if="${system.theme} == 'capcom'      ||   ${system.theme} == 'eighting'     ||   ${system.theme} == 'incredibletech'   ">${themePath}/art/controllers2/arcade06.png</path>
 		
 				
 		<!-- pad ARCADE violet -->
-		<path if="${system.theme} == 'vvs' 
-		">${themePath}/art/controllers2/arcade07.png</path>
+		<path if="${system.theme} == 'vvs'    ">${themePath}/art/controllers2/arcade07.png</path>
 		
 		
 		<!-- Pinball -->
-		<path if="${system.theme} == 'fpinball' 
-				|| 	 ${system.theme} == 'pinballfx'
-				|| 	 ${system.theme} == 'pinballfx2'
-				|| 	 ${system.theme} == 'pinballfx3'
-				|| 	 ${system.theme} == 'pinballm'
-				|| 	 ${system.theme} == 'vpinball'
-				|| 	 ${system.theme} == 'zaccariapinball'
-		">${themePath}/art/controllers2/pinball.png</path>
+		<path if="${system.theme} == 'fpinball'      ||   ${system.theme} == 'pinballfx'     ||   ${system.theme} == 'pinballfx2'     ||   ${system.theme} == 'pinballfx3'     ||   ${system.theme} == 'pinballm'     ||   ${system.theme} == 'vpinball'     ||   ${system.theme} == 'zaccariapinball'   ">${themePath}/art/controllers2/pinball.png</path>
 		
 		
 		<!-- pad "Fantasy" -->
-		<path if="${system.theme} == 'pico8' 
-				|| 	 ${system.theme} == 'pygame'
-				|| 	 ${system.theme} == 'pyxel'
-				|| 	 ${system.theme} == 'tic-80'
-				|| 	 ${system.theme} == 'tic80'
-				|| 	 ${system.theme} == 'uzebox'
-				|| 	 ${system.theme} == 'wasm4'
-		">${themePath}/art/controllers2/fantasy01.png</path>
+		<path if="${system.theme} == 'pico8'      ||   ${system.theme} == 'pygame'     ||   ${system.theme} == 'pyxel'     ||   ${system.theme} == 'tic-80'     ||   ${system.theme} == 'tic80'     ||   ${system.theme} == 'uzebox'     ||   ${system.theme} == 'wasm4'   ">${themePath}/art/controllers2/fantasy01.png</path>
 		
 		<!-- pad Megadrive -->
-		<path if="${system.theme} == 'megadrive-msu' 
-				|| 	 ${system.theme} == 'megadrivemsu'
-				|| 	 ${system.theme} == 'msu-md'
-		">${themePath}/art/controllers2/megadrive.png</path>
+		<path if="${system.theme} == 'megadrive-msu'      ||   ${system.theme} == 'megadrivemsu'     ||   ${system.theme} == 'msu-md'   ">${themePath}/art/controllers2/megadrive.png</path>
 		
 		<!-- pad SNES -->
-		<path if="${system.theme} == 'snes-msu' 
-				|| 	 ${system.theme} == 'snes-msu1'
-				|| 	 ${system.theme} == 'snesh'
-				|| 	 ${system.theme} == 'snesmsu1'
-		">${themePath}/art/controllers2/snes.png</path>
+		<path if="${system.theme} == 'snes-msu'      ||   ${system.theme} == 'snes-msu1'     ||   ${system.theme} == 'snesh'     ||   ${system.theme} == 'snesmsu1'   ">${themePath}/art/controllers2/snes.png</path>
 		
 		<!-- pad TurbographX tg16 -->
-		<path if="${system.theme} == 'tg-cd' 
-				|| 	 ${system.theme} == 'tg16cd'
-		">${themePath}/art/controllers2/tg16.png</path>
+		<path if="${system.theme} == 'tg-cd'      ||   ${system.theme} == 'tg16cd'   ">${themePath}/art/controllers2/tg16.png</path>
 		
 	</image>
 
@@ -240,7 +148,7 @@ originally based on: "carbon"
 				<opacity>1</opacity>
 		</image>	
 		
-		<image name="frame_barreAnim_haut"  extra="true">
+		<image name="frame_barreAnim_haut" extra="true">
 				<size>0.0151042 0.012963</size>									
 				<pos>0.5153646 0.055</pos>		
 
@@ -253,7 +161,7 @@ originally based on: "carbon"
 				
 		</image>
 
-		<image name="frame_barreAnim_bas"  extra="true">
+		<image name="frame_barreAnim_bas" extra="true">
 				<size>0.0151042 0.012963</size>									
 				<pos>0.293 0.718</pos>		
 
@@ -563,50 +471,7 @@ originally based on: "carbon"
 	
 	
 	
-	<!-- barres animées du coin supérieur gauche -->
-	<image name="up_left_bar, left_up_bar" extra="true">
-		<path>./../../art/divers/white.png</path>
-		<color>${baseColor}</color>
-		<zIndex>18</zIndex>
-		<origin>0.5 0.5</origin>
-	</image>
-
-	<!-- barre haut coin supérieur gauche -->
-	<image name="up_left_bar" extra="true">
-		<size>0.2869792 0.0046296</size>									
-		<pos>0.1434896 0.0023148</pos>									
-									
-		<storyboard>
-			<animation property="offsetX" from="0" to="-0.11" begin="1100" duration="650" mode="linear"/>
-			<animation property="offsetX" from="-0.11" to="-0.21" begin="5100" duration="900" mode="EaseIn"/>
-			<animation property="offsetX" to="0" begin="6500" duration="2000" mode="EaseOutCubic"/>
-			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
-			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
-			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
-		</storyboard>
-	  
-	</image>
 	
-	<!-- barre gauche coin supérieur gauche -->
-	<image name="left_up_bar" extra="true">
-		<size>0.0026042 0.3703704</size>									
-		<pos>0.0013021 0.0898148</pos>									
-
-		<storyboard>
-			<animation property="size" to="0.0026042 0.5555556" begin="1100" duration="650" mode="linear"/>
-			<animation property="pos" to="0.0013021 0.2824074" begin="1100" duration="650" mode="linear"/>
-			
-			<animation property="size" to="0.0026042 0.7092593" begin="5100" duration="900" mode="EaseIn"/>
-			<animation property="pos" to="0.0013021 0.31" begin="5100" duration="900" mode="EaseIn"/>
-			
-			<animation property="size" to="0.0026042 0.3703704" begin="6500" duration="900" mode="EaseOutCubic"/>
-			<animation property="pos" to="0.0013021 0.11" begin="6500" duration="900" mode="EaseOutCubic"/>
-			
-			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
-			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
-			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
-		</storyboard>
-	</image>
 	
 	
 	
@@ -619,6 +484,60 @@ originally based on: "carbon"
 	
 		
   </view>
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
+  
+  
+  
+  
+  
+  
+  
+    
+  
   
   
   
@@ -720,6 +639,54 @@ originally based on: "carbon"
 	  
       
     </view>
+	
+	
+	
+	
+	
+	
+		
+
+	
+	
+	
+	
+	
+	
+		
+
+	
+	
+	
+	
+	
+	
+		
+
+	
+	
+	
+	
+	
+	
+		
+
+	
+	
+	
+	
+	
+	
+		
+
+	
+	
+	
+	
+	
+	
+		
+
 	
 	
 	
@@ -848,6 +815,21 @@ originally based on: "carbon"
 	
 	
 	<view name="system" ifSubset="SystemView:horizontal">
+        <image name="horizontalHardwarebg" extra="true" ifSubset="system-description:Show"><path>${themePath}/art/wheelstats/horizontal-hardware-show-bg.svg</path><origin>0 0</origin><pos>0.67440 0.03500</pos><pos ifHelpPrompts="false">0.67440 0.07500</pos><size>0.27520 0.31200</size><zIndex>1850</zIndex><opacity>0.85</opacity></image>
+        <image name="horizontalHardwareframe" extra="true" ifSubset="system-description:Show"><path>${themePath}/art/wheelstats/horizontal-hardware-show-frame.svg</path><origin>0 0</origin><pos>0.67440 0.03500</pos><pos ifHelpPrompts="false">0.67440 0.07500</pos><size>0.27520 0.31200</size><zIndex>1851</zIndex><color>${frameColor}</color><color ifSubset="frame_color:Dimgrey">696969</color><color ifSubset="frame_color:Silver">C0C0C0</color><color ifSubset="frame_color:Ivory">FFFFF0</color><color ifSubset="frame_color:Lavenderblush">FFF0F5</color><color ifSubset="frame_color:Mistyrose">FFE4E1</color><color ifSubset="frame_color:Lightpink">FFB6C1</color><color ifSubset="frame_color:Deeppink">FF1493</color><color ifSubset="frame_color:Palevioletred">DB7093</color><color ifSubset="frame_color:Plum">DDA0DD</color><color ifSubset="frame_color:Orchid">DA70D6</color><color ifSubset="frame_color:Darkorchid">9932CC</color><color ifSubset="frame_color:Slateblue">6A5ACD</color><color ifSubset="frame_color:Mediumpurple">9370DB</color><color ifSubset="frame_color:Rosybrown">BC8F8F</color><color ifSubset="frame_color:Lightcoral">F08080</color><color ifSubset="frame_color:Tomato">FF6347</color><color ifSubset="frame_color:Orangered">FF4500</color><color ifSubset="frame_color:Crimson">DC143C</color><color ifSubset="frame_color:Lightsalmon">FFA07A</color><color ifSubset="frame_color:Darksalmon">E9967A</color><color ifSubset="frame_color:Indianred">CD5C5C</color><color ifSubset="frame_color:Firebrick">B22222</color><color ifSubset="frame_color:Maroon">800000</color><color ifSubset="frame_color:Papayawhip">FFEFD5</color><color ifSubset="frame_color:Peachpuff">FFDAB9</color><color ifSubset="frame_color:Tan">D2B48C</color><color ifSubset="frame_color:Sandybrown">F4A460</color><color ifSubset="frame_color:Darkorange">FF8C00</color><color ifSubset="frame_color:Chocolate">D2691E</color><color ifSubset="frame_color:Peru">CD853F</color><color ifSubset="frame_color:Sunny">fdde0b</color><color ifSubset="frame_color:Yellowgreen">9ACD32</color><color ifSubset="frame_color:Chartreuse">7FFF00</color><color ifSubset="frame_color:Lime">00FF00</color><color ifSubset="frame_color:Springgreen">00FF7F</color><color ifSubset="frame_color:Darkseagreen">8FBC8F</color><color ifSubset="frame_color:Lightcyan">E0FFFF</color><color ifSubset="frame_color:Paleturquoise">AFEEEE</color><color ifSubset="frame_color:Aquamarine">7FFFD4</color><color ifSubset="frame_color:Aqua">00FFFF</color><color ifSubset="frame_color:Turquoise">40E0D0</color><color ifSubset="frame_color:Teal">008080</color><color ifSubset="frame_color:Cadetblue">5F9EA0</color><color ifSubset="frame_color:Lightskyblue">87CEFA</color><color ifSubset="frame_color:Skyblue">87CEEB</color><color ifSubset="frame_color:Deepskyblue">00BFFF</color><color ifSubset="frame_color:Cornflowerblue">6495ED</color><color ifSubset="frame_color:Steelblue">4682B4</color><color ifSubset="frame_color:Royalblue">4169E1</color><color ifSubset="frame_color:Midnightblue">191970</color></image>
+        <image name="horizontalHardwareDivider" extra="true" ifSubset="system-description:Show"><path>${themePath}/art/divers/white.png</path><origin>0.5 0.5</origin><pos>0.81200 0.16300</pos><pos ifHelpPrompts="false">0.81200 0.20300</pos><size>0.205 0.0014</size><color>${frameColor}</color><color ifSubset="frame_color:Dimgrey">696969</color><color ifSubset="frame_color:Silver">C0C0C0</color><color ifSubset="frame_color:Ivory">FFFFF0</color><color ifSubset="frame_color:Lavenderblush">FFF0F5</color><color ifSubset="frame_color:Mistyrose">FFE4E1</color><color ifSubset="frame_color:Lightpink">FFB6C1</color><color ifSubset="frame_color:Deeppink">FF1493</color><color ifSubset="frame_color:Palevioletred">DB7093</color><color ifSubset="frame_color:Plum">DDA0DD</color><color ifSubset="frame_color:Orchid">DA70D6</color><color ifSubset="frame_color:Darkorchid">9932CC</color><color ifSubset="frame_color:Slateblue">6A5ACD</color><color ifSubset="frame_color:Mediumpurple">9370DB</color><color ifSubset="frame_color:Rosybrown">BC8F8F</color><color ifSubset="frame_color:Lightcoral">F08080</color><color ifSubset="frame_color:Tomato">FF6347</color><color ifSubset="frame_color:Orangered">FF4500</color><color ifSubset="frame_color:Crimson">DC143C</color><color ifSubset="frame_color:Lightsalmon">FFA07A</color><color ifSubset="frame_color:Darksalmon">E9967A</color><color ifSubset="frame_color:Indianred">CD5C5C</color><color ifSubset="frame_color:Firebrick">B22222</color><color ifSubset="frame_color:Maroon">800000</color><color ifSubset="frame_color:Papayawhip">FFEFD5</color><color ifSubset="frame_color:Peachpuff">FFDAB9</color><color ifSubset="frame_color:Tan">D2B48C</color><color ifSubset="frame_color:Sandybrown">F4A460</color><color ifSubset="frame_color:Darkorange">FF8C00</color><color ifSubset="frame_color:Chocolate">D2691E</color><color ifSubset="frame_color:Peru">CD853F</color><color ifSubset="frame_color:Sunny">fdde0b</color><color ifSubset="frame_color:Yellowgreen">9ACD32</color><color ifSubset="frame_color:Chartreuse">7FFF00</color><color ifSubset="frame_color:Lime">00FF00</color><color ifSubset="frame_color:Springgreen">00FF7F</color><color ifSubset="frame_color:Darkseagreen">8FBC8F</color><color ifSubset="frame_color:Lightcyan">E0FFFF</color><color ifSubset="frame_color:Paleturquoise">AFEEEE</color><color ifSubset="frame_color:Aquamarine">7FFFD4</color><color ifSubset="frame_color:Aqua">00FFFF</color><color ifSubset="frame_color:Turquoise">40E0D0</color><color ifSubset="frame_color:Teal">008080</color><color ifSubset="frame_color:Cadetblue">5F9EA0</color><color ifSubset="frame_color:Lightskyblue">87CEFA</color><color ifSubset="frame_color:Skyblue">87CEEB</color><color ifSubset="frame_color:Deepskyblue">00BFFF</color><color ifSubset="frame_color:Cornflowerblue">6495ED</color><color ifSubset="frame_color:Steelblue">4682B4</color><color ifSubset="frame_color:Royalblue">4169E1</color><color ifSubset="frame_color:Midnightblue">191970</color><opacity>0.55</opacity><zIndex>1851</zIndex></image>
+        <image name="Color Logos" extra="static" ifSubset="system-description:Show"><origin>0.5 0.5</origin><pos>0.81200 0.10500</pos><pos ifHelpPrompts="false">0.81200 0.14500</pos><maxSize>0.205 0.095</maxSize><zIndex>1852</zIndex></image>
+        <image name="Consoles" extra="static" ifSubset="system-description:Show"><origin>0.5 0.5</origin><pos>0.81200 0.25400</pos><pos ifHelpPrompts="false">0.81200 0.29400</pos><maxSize>0.1824 0.152</maxSize><zIndex>1852</zIndex></image>
+        <image name="horizontalHardwarebg" extra="true" ifSubset="system-description:Hide"><path>${themePath}/art/wheelstats/horizontal-hardware-hide-bg.svg</path><origin>0 0</origin><pos>0.67440 0.03500</pos><pos ifHelpPrompts="false">0.67440 0.07500</pos><size>0.27520 0.60400</size><zIndex>1850</zIndex><opacity>0.85</opacity></image>
+        <image name="horizontalHardwareframe" extra="true" ifSubset="system-description:Hide"><path>${themePath}/art/wheelstats/horizontal-hardware-hide-frame.svg</path><origin>0 0</origin><pos>0.67440 0.03500</pos><pos ifHelpPrompts="false">0.67440 0.07500</pos><size>0.27520 0.60400</size><zIndex>1851</zIndex><color>${frameColor}</color><color ifSubset="frame_color:Dimgrey">696969</color><color ifSubset="frame_color:Silver">C0C0C0</color><color ifSubset="frame_color:Ivory">FFFFF0</color><color ifSubset="frame_color:Lavenderblush">FFF0F5</color><color ifSubset="frame_color:Mistyrose">FFE4E1</color><color ifSubset="frame_color:Lightpink">FFB6C1</color><color ifSubset="frame_color:Deeppink">FF1493</color><color ifSubset="frame_color:Palevioletred">DB7093</color><color ifSubset="frame_color:Plum">DDA0DD</color><color ifSubset="frame_color:Orchid">DA70D6</color><color ifSubset="frame_color:Darkorchid">9932CC</color><color ifSubset="frame_color:Slateblue">6A5ACD</color><color ifSubset="frame_color:Mediumpurple">9370DB</color><color ifSubset="frame_color:Rosybrown">BC8F8F</color><color ifSubset="frame_color:Lightcoral">F08080</color><color ifSubset="frame_color:Tomato">FF6347</color><color ifSubset="frame_color:Orangered">FF4500</color><color ifSubset="frame_color:Crimson">DC143C</color><color ifSubset="frame_color:Lightsalmon">FFA07A</color><color ifSubset="frame_color:Darksalmon">E9967A</color><color ifSubset="frame_color:Indianred">CD5C5C</color><color ifSubset="frame_color:Firebrick">B22222</color><color ifSubset="frame_color:Maroon">800000</color><color ifSubset="frame_color:Papayawhip">FFEFD5</color><color ifSubset="frame_color:Peachpuff">FFDAB9</color><color ifSubset="frame_color:Tan">D2B48C</color><color ifSubset="frame_color:Sandybrown">F4A460</color><color ifSubset="frame_color:Darkorange">FF8C00</color><color ifSubset="frame_color:Chocolate">D2691E</color><color ifSubset="frame_color:Peru">CD853F</color><color ifSubset="frame_color:Sunny">fdde0b</color><color ifSubset="frame_color:Yellowgreen">9ACD32</color><color ifSubset="frame_color:Chartreuse">7FFF00</color><color ifSubset="frame_color:Lime">00FF00</color><color ifSubset="frame_color:Springgreen">00FF7F</color><color ifSubset="frame_color:Darkseagreen">8FBC8F</color><color ifSubset="frame_color:Lightcyan">E0FFFF</color><color ifSubset="frame_color:Paleturquoise">AFEEEE</color><color ifSubset="frame_color:Aquamarine">7FFFD4</color><color ifSubset="frame_color:Aqua">00FFFF</color><color ifSubset="frame_color:Turquoise">40E0D0</color><color ifSubset="frame_color:Teal">008080</color><color ifSubset="frame_color:Cadetblue">5F9EA0</color><color ifSubset="frame_color:Lightskyblue">87CEFA</color><color ifSubset="frame_color:Skyblue">87CEEB</color><color ifSubset="frame_color:Deepskyblue">00BFFF</color><color ifSubset="frame_color:Cornflowerblue">6495ED</color><color ifSubset="frame_color:Steelblue">4682B4</color><color ifSubset="frame_color:Royalblue">4169E1</color><color ifSubset="frame_color:Midnightblue">191970</color></image>
+        <image name="horizontalHardwareDivider" extra="true" ifSubset="system-description:Hide"><path>${themePath}/art/divers/white.png</path><origin>0.5 0.5</origin><pos>0.81200 0.24500</pos><pos ifHelpPrompts="false">0.81200 0.28500</pos><size>0.205 0.0014</size><color>${frameColor}</color><color ifSubset="frame_color:Dimgrey">696969</color><color ifSubset="frame_color:Silver">C0C0C0</color><color ifSubset="frame_color:Ivory">FFFFF0</color><color ifSubset="frame_color:Lavenderblush">FFF0F5</color><color ifSubset="frame_color:Mistyrose">FFE4E1</color><color ifSubset="frame_color:Lightpink">FFB6C1</color><color ifSubset="frame_color:Deeppink">FF1493</color><color ifSubset="frame_color:Palevioletred">DB7093</color><color ifSubset="frame_color:Plum">DDA0DD</color><color ifSubset="frame_color:Orchid">DA70D6</color><color ifSubset="frame_color:Darkorchid">9932CC</color><color ifSubset="frame_color:Slateblue">6A5ACD</color><color ifSubset="frame_color:Mediumpurple">9370DB</color><color ifSubset="frame_color:Rosybrown">BC8F8F</color><color ifSubset="frame_color:Lightcoral">F08080</color><color ifSubset="frame_color:Tomato">FF6347</color><color ifSubset="frame_color:Orangered">FF4500</color><color ifSubset="frame_color:Crimson">DC143C</color><color ifSubset="frame_color:Lightsalmon">FFA07A</color><color ifSubset="frame_color:Darksalmon">E9967A</color><color ifSubset="frame_color:Indianred">CD5C5C</color><color ifSubset="frame_color:Firebrick">B22222</color><color ifSubset="frame_color:Maroon">800000</color><color ifSubset="frame_color:Papayawhip">FFEFD5</color><color ifSubset="frame_color:Peachpuff">FFDAB9</color><color ifSubset="frame_color:Tan">D2B48C</color><color ifSubset="frame_color:Sandybrown">F4A460</color><color ifSubset="frame_color:Darkorange">FF8C00</color><color ifSubset="frame_color:Chocolate">D2691E</color><color ifSubset="frame_color:Peru">CD853F</color><color ifSubset="frame_color:Sunny">fdde0b</color><color ifSubset="frame_color:Yellowgreen">9ACD32</color><color ifSubset="frame_color:Chartreuse">7FFF00</color><color ifSubset="frame_color:Lime">00FF00</color><color ifSubset="frame_color:Springgreen">00FF7F</color><color ifSubset="frame_color:Darkseagreen">8FBC8F</color><color ifSubset="frame_color:Lightcyan">E0FFFF</color><color ifSubset="frame_color:Paleturquoise">AFEEEE</color><color ifSubset="frame_color:Aquamarine">7FFFD4</color><color ifSubset="frame_color:Aqua">00FFFF</color><color ifSubset="frame_color:Turquoise">40E0D0</color><color ifSubset="frame_color:Teal">008080</color><color ifSubset="frame_color:Cadetblue">5F9EA0</color><color ifSubset="frame_color:Lightskyblue">87CEFA</color><color ifSubset="frame_color:Skyblue">87CEEB</color><color ifSubset="frame_color:Deepskyblue">00BFFF</color><color ifSubset="frame_color:Cornflowerblue">6495ED</color><color ifSubset="frame_color:Steelblue">4682B4</color><color ifSubset="frame_color:Royalblue">4169E1</color><color ifSubset="frame_color:Midnightblue">191970</color><opacity>0.55</opacity><zIndex>1851</zIndex></image>
+        <image name="Color Logos" extra="static" ifSubset="system-description:Hide"><origin>0.5 0.5</origin><pos>0.81200 0.14500</pos><pos ifHelpPrompts="false">0.81200 0.18500</pos><maxSize>0.220 0.155</maxSize><zIndex>1852</zIndex></image>
+        <image name="Consoles" extra="static" ifSubset="system-description:Hide"><origin>0.5 0.5</origin><pos>0.81200 0.44200</pos><pos ifHelpPrompts="false">0.81200 0.48200</pos><maxSize>0.204 0.2635</maxSize><zIndex>1852</zIndex></image>
+
+        <text name="system_description" ifSubset="system-description:Show" extra="true">
+            <zIndex>1852</zIndex><fontSize>0.019</fontSize><alignment>left</alignment><verticalAlignment>top</verticalAlignment><origin>0 0</origin><pos>0.68640 0.385</pos><pos ifHelpPrompts="false">0.68640 0.425</pos><size>0.25120 0.238</size>
+        </text>
+
 	
 		
 		<!-- barre cadre droit de l'aide à suppr si pas d'aide afficher -->
@@ -858,6 +840,72 @@ originally based on: "carbon"
 	
 	
 	</view>
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
 	
 	
 	
@@ -940,8 +988,10 @@ originally based on: "carbon"
 		</text> 
 	
 		<text name="system_description" ifSubset="system-description:Show" extra="true">
-			<pos>1.0819 0.64</pos>
-			<size>0.317 0.293</size>
+			<alignment>left</alignment>
+			<fontSize>0.0220</fontSize>
+			<pos>1.0975 0.64</pos>
+			<size>0.3014 0.293</size>
 			<color>${infoColor}</color>
 			<autoScroll>vertical</autoScroll>
 
@@ -967,30 +1017,26 @@ originally based on: "carbon"
 						
 					<!-- </image> -->
 	
-		<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" ifHelpPrompts="false" extra="true">
-			<storyboard>
-				<animation property="offsetX" to="0.005"/>
-				<animation property="offsetY" to="-0.02"/>
-				<animation property="opacity" to="0"/>
-				<animation property="opacity" from="0" to="1" begin="700" duration="300" mode="Linear"/>
-			</storyboard>
-		</text>
+		
 		
 		
 		<!-- Placement des stats détaillés avec la HelpPrompts -->
-		<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" ifHelpPrompts="true" extra="true">
-			<storyboard>
-				<animation property="offsetY" to="0.005"/>
-				<animation property="opacity" to="0"/>
-				<animation property="opacity" from="0" to="1" begin="300" duration="1300" mode="linear"/>
-			</storyboard>
-		</text>
+		
 		
 		
 		
 		
 	
 	</view>
+	
+	
+
+	
+	
+
+	
+	
+
 	
 	
 <!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
@@ -1063,6 +1109,27 @@ originally based on: "carbon"
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
 <!-- '''''''''''''''''''''''''''''''''''''''''''''''' -->
 <!-- '''''''''' SYSTEM WHEEL ANIMATICS  ''''''''''''' -->
@@ -1078,15 +1145,30 @@ originally based on: "carbon"
 				<animation property="saturation" to="0" begin="4300" duration="2500" autoreverse="true" mode="easeInOut"/>
 				<animation property="scale" to="0.9" begin="10000" duration="300" autoreverse="true" mode="Bump"/>
 		</storyboard>
+		<storyboard event="activate" repeatAt="300" ifSubset="systembackground:studio">
+				<animation property="scale" to="1" begin="" duration="300" mode="EaseInOut"/>
+				<animation property="saturation" to="0" begin="2150" duration="1250" autoreverse="true" mode="easeInOut"/>
+				<animation property="scale" to="0.9" begin="10000" duration="300" autoreverse="true" mode="Bump"/>
+		</storyboard>
 		<storyboard event="scroll">
 				<animation property="scale" from="1" to="0.65" begin="" duration="1" mode="linear"/>    
 				<animation property="offsetX" from="0" to="0.03" begin="1000" duration="1000" mode="EaseInOut"/>
 				<animation property="offsetX" from="0.03" to="0.3" begin="5000" duration="1500" mode="EaseInOut"/>
 		</storyboard>
+		<storyboard event="scroll" ifSubset="systembackground:studio">
+				<animation property="scale" from="1" to="0.65" begin="" duration="1" mode="linear"/>    
+				<animation property="offsetX" from="0" to="0.03" begin="500" duration="500" mode="EaseInOut"/>
+				<animation property="offsetX" from="0.03" to="0.3" begin="2500" duration="750" mode="EaseInOut"/>
+		</storyboard>
 		<storyboard event="deactivate">
 			<animation property="scale" to="0.65" duration="100"/>
 				<animation property="offsetX" from="0" to="0.03" begin="1000" duration="1000" mode="EaseInOut"/>
 				<animation property="offsetX" from="0.03" to="0.3" begin="5000" duration="1500" mode="EaseInOut"/>
+		</storyboard>		
+    <storyboard event="deactivate" ifSubset="systembackground:studio">
+			<animation property="scale" to="0.65" duration="100"/>
+				<animation property="offsetX" from="0" to="0.03" begin="500" duration="500" mode="EaseInOut"/>
+				<animation property="offsetX" from="0.03" to="0.3" begin="2500" duration="750" mode="EaseInOut"/>
 		</storyboard>		
     </image>
 	
@@ -1109,10 +1191,34 @@ originally based on: "carbon"
 			
 		</storyboard>
 		
+		<storyboard ifSubset="systembackground:studio">
+			<animation property="offsetX" to="-0.34375" begin="3250" duration="750" mode="EaseOutCubic"/>
+			
+			<animation property="scale" to="0.9" begin="14000" duration="250" autoreverse="true" mode="bump"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+			
+		</storyboard>
+		
 		<!-- Rotation à -90° avec Zoom - -->
 		<storyboard if="${system.theme} == 'astrocade' || ${system.theme} == 'channelf' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor'">
 		
 			<animation property="offsetX" to="-0.34375" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			
+			<animation property="rotation" to="-90" begin="14000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
+			<animation property="scale" to="0.6" begin="14250" duration="250" mode="linear"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+		</storyboard>
+		
+		<storyboard if="${system.theme} == 'astrocade' || ${system.theme} == 'channelf' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor'" ifSubset="systembackground:studio">
+		
+			<animation property="offsetX" to="-0.34375" begin="3250" duration="750" mode="EaseOutCubic"/>
 			
 			<animation property="rotation" to="-90" begin="14000" duration="500" mode="linear"/>
 			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
@@ -1138,10 +1244,37 @@ originally based on: "carbon"
 		</storyboard>
 		
 		
+		<storyboard if="${system.theme} == 'colecovision' || ${system.theme} == 'intellivision' || ${system.theme} == 'setup' || ${system.theme} == 'sg-1000' || ${system.theme} == 'vc4000' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu'" ifSubset="systembackground:studio">
+		
+			<animation property="offsetX" to="-0.34375" begin="3250" duration="750" mode="EaseOutCubic"/>
+			
+			<animation property="rotation" to="90" begin="14000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
+			<animation property="scale" to="0.6" begin="14250" duration="250" mode="linear"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+		</storyboard>
+		
+		
 		<!-- Rotation à -90° avec Zoom + -->
 		<storyboard if="${system.theme} == 'apfm1000' ||  ${system.theme} == 'arcadia' ||  ${system.theme} == 'arduboy' ||  ${system.theme} == 'atari5200' ||  ${system.theme} == 'gb' ||  ${system.theme} == 'gbc' ||  ${system.theme} == 'megaduck' ||  ${system.theme} == 'odyssey2' ||  ${system.theme} == 'pokemini' ||  ${system.theme} == 'pv1000' || ${system.theme} == 'scummvm' || ${system.theme} == 'scv' || ${system.theme} == 'supervision' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus'">
 		
 			<animation property="offsetX" to="-0.34375" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			
+			<animation property="rotation" to="-90" begin="14000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
+			<animation property="scale" to="1.5" begin="14250" duration="250" mode="linear"/>
+			
+			<animation property="rotation" to="360" begin="20000" duration="500" mode="linear"/>
+			<animation property="scale" to="0.5" begin="20000" duration="150" mode="linear"/>
+			<animation property="scale" to="1" begin="20250" duration="350" mode="linear"/>
+		</storyboard>
+		
+	<storyboard if="${system.theme} == 'apfm1000' ||  ${system.theme} == 'arcadia' ||  ${system.theme} == 'arduboy' ||  ${system.theme} == 'atari5200' ||  ${system.theme} == 'gb' ||  ${system.theme} == 'gbc' ||  ${system.theme} == 'megaduck' ||  ${system.theme} == 'odyssey2' ||  ${system.theme} == 'pokemini' ||  ${system.theme} == 'pv1000' || ${system.theme} == 'scummvm' || ${system.theme} == 'scv' || ${system.theme} == 'supervision' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus'" ifSubset="systembackground:studio">
+		
+			<animation property="offsetX" to="-0.34375" begin="3250" duration="750" mode="EaseOutCubic"/>
 			
 			<animation property="rotation" to="-90" begin="14000" duration="500" mode="linear"/>
 			<animation property="scale" to="0.5" begin="14000" duration="250" mode="linear"/>
@@ -1170,6 +1303,14 @@ originally based on: "carbon"
 			<animation property="offsetY" to="0.114" begin="8000" duration="500" mode="EaseInOut"/>
 		</storyboard>
 
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="offsetX" to="-0.34375" begin="3250" duration="750" mode="EaseOutCubic"/>
+			
+			<animation property="scale" to="0.4" begin="4000" duration="250" mode="EaseInOut"/>
+			<animation property="offsetX" to="-0.28" begin="4000" duration="250" mode="EaseInOut"/>
+			<animation property="offsetY" to="0.114" begin="4000" duration="250" mode="EaseInOut"/>
+		</storyboard>
+
 	</image>
 
 
@@ -1183,14 +1324,32 @@ originally based on: "carbon"
 		<size>0.323 0.315</size>
 		<color>${infoColor}</color>
 		<autoScroll>vertical</autoScroll>
-		<alignment>right</alignment>
+		<alignment>left</alignment>
 		<storyboard>
 			<animation property="offsetX" to="-0.415" begin="6500" duration="1500" mode="EaseOutCubic"/>
+		</storyboard>	
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="offsetX" to="-0.415" begin="3250" duration="750" mode="EaseOutCubic"/>
 		</storyboard>	
 	</text>
 	
 	
 </view>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -1345,6 +1504,7 @@ originally based on: "carbon"
 	
 	<!-- On affiche l'icone STAT seulement si l'utilisateur à choisi Total des jeux ou stats détaillés -->
 	<image name="stats-icon" ifSubset="InfoCustomView:total|detailed" extra="true">
+		<visible>true</visible>
 		<color>FFFFFF</color>
 		<size>0.028125 0.05</size>									
 		<pos>0.0510417 0.3138889</pos>									
@@ -1718,11 +1878,19 @@ originally based on: "carbon"
 		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3361979 0.28</size>
 		<pos>0.0129792 0.1107778</pos>
 		<alignment>center</alignment>
+	
+		<size ifSubset="aspect-ratio:4-3">0.6953541 0.2800000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.5333541 0.2800000</size>
+		<size ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.4833541 0.2800000</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.3201979 0.2800000</size>
+	
+		<pos ifSubset="aspect-ratio:4-3">0.0209792 0.1107778</pos>
 	</text>
 
 	<!-- Ajustement vertical du nombre total de jeux -->
 	<text name="systemInfo" ifSubset="InfoCustomView:total" extra="static">
 		<pos>0.0129792 0.1097778</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.0209792 0.1097778</pos>
 	</text>
 	
 	<!-- Ligne décorative sous les encadrements -->
@@ -1984,6 +2152,11 @@ originally based on: "carbon"
 		<color>000000</color>
 		<zIndex>16</zIndex>
 		<opacity>0.85</opacity>
+	
+		<size ifSubset="aspect-ratio:4-3">0.2545938 0.3178333</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.4165938 0.2848500</size>
+		<size ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.4665938 0.2683583</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.6286438 0.2353750</size>
 	</image>
 	<image name="desc_new_top" extra="true">
 		<path>${themePath}/art/divers/white.png</path>
@@ -2016,6 +2189,11 @@ originally based on: "carbon"
 		<color>${baseColor}</color>
 		<zIndex>19</zIndex>
 		<opacity>1</opacity>
+	
+		<pos ifSubset="aspect-ratio:4-3">0.7340000 0.3692222</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.5720000 0.3362389</pos>
+		<pos ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.5220000 0.3197472</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.3599500 0.2867639</pos>
 	</image>
 	<image name="desc_new_left" extra="true">
 		<path>${themePath}/art/divers/white.png</path>
@@ -2032,6 +2210,11 @@ originally based on: "carbon"
 		<color>${baseColor}</color>
 		<zIndex>19</zIndex>
 		<opacity>1</opacity>
+	
+		<size ifSubset="aspect-ratio:4-3">0.0015625 0.3178333</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.0015625 0.2848500</size>
+		<size ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.0015625 0.2683583</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.0015625 0.2353750</size>
 	</image>
 	<image name="desc_new_right" extra="true">
 		<path>${themePath}/art/divers/white.png</path>
@@ -2048,6 +2231,11 @@ originally based on: "carbon"
 		<color>${baseColor}</color>
 		<zIndex>19</zIndex>
 		<opacity>1</opacity>
+	
+		<size ifSubset="aspect-ratio:4-3">0.0015625 0.3178333</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.0015625 0.2848500</size>
+		<size ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.0015625 0.2683583</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.0015625 0.2353750</size>
 	</image>
 	<image name="desc_new_tl_h" extra="true">
 		<path>${themePath}/art/divers/white.png</path>
@@ -2096,6 +2284,11 @@ originally based on: "carbon"
 		<color>${baseColor}</color>
 		<zIndex>19</zIndex>
 		<opacity>1</opacity>
+	
+		<pos ifSubset="aspect-ratio:4-3">0.9578638 0.3678300</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.9578638 0.3348467</pos>
+		<pos ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.9578638 0.3183550</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.9578638 0.2853717</pos>
 	</image>
 	<image name="desc_new_br_v" extra="true">
 		<path>${themePath}/art/divers/white.png</path>
@@ -2112,6 +2305,11 @@ originally based on: "carbon"
 		<color>${baseColor}</color>
 		<zIndex>19</zIndex>
 		<opacity>1</opacity>
+	
+		<pos ifSubset="aspect-ratio:4-3">0.9870338 0.3345000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.9870338 0.3015167</pos>
+		<pos ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.9870338 0.2850250</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.9870338 0.2520417</pos>
 	</image>
 	<image name="desc_new_separator" extra="true">
 		<path>${themePath}/art/divers/white.png</path>
@@ -2134,17 +2332,37 @@ originally based on: "carbon"
 		<origin>0 0</origin>
 		<verticalAlignment>top</verticalAlignment>
 		<fontSize>0.024</fontSize>
+		<fontSize ifSubset="aspect-ratio:5-4">0.0204</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3">0.0204</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0216</fontSize>
 		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide">0.027</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:5-4">0.02295</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.02295</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:16-10">0.0243</fontSize>
 		<fontSize ifSubset="user-logo:none,user-username:none">0.028</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none,aspect-ratio:5-4">0.0238</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.0238</fontSize>
+		<fontSize ifSubset="user-logo:none,user-username:none,aspect-ratio:16-10">0.0252</fontSize>
 		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.028</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:5-4">0.0238</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.0238</fontSize>
+		<fontSize ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:16-10">0.0252</fontSize>
 		<pos>0.7460000 0.1157037</pos>
 		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.5840000 0.1193037</pos>
 		<pos ifSubset="user-logo:none,user-username:none">0.5340000 0.1205037</pos>
 		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.3719500 0.1253037</pos>
 		<size>0.2305938 0.2542963</size>
+		<size ifSubset="aspect-ratio:4-3|5-4">0.2305938 0.2452963</size>
+		<size ifSubset="aspect-ratio:4-3">0.2305938 0.2332963</size>
 		<size ifSubset="system-consoles:Hide,system-controllers:Hide">0.3925938 0.2177130</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3|5-4">0.3925938 0.2087130</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,aspect-ratio:4-3">0.3925938 0.1967130</size>
 		<size ifSubset="user-logo:none,user-username:none">0.4425938 0.205</size>
+		<size ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3|5-4">0.4425938 0.1960000</size>
+		<size ifSubset="user-logo:none,user-username:none,aspect-ratio:4-3">0.4425938 0.1840000</size>
 		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.6046438 0.1696454</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3|5-4">0.6046438 0.1606454</size>
+		<size ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none,aspect-ratio:4-3">0.6046438 0.1486454</size>
 	</text>
 	<text name="desc_new_year" extra="true">
 		<origin>0 0.5</origin>
@@ -2271,4 +2489,8 @@ originally based on: "carbon"
 </view>
 </feature>
   
+
+
+
+
 </theme>

@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='UTF-8'?>
 <theme>
 	<formatVersion>7</formatVersion>
 	<!-- detailed.xml - Standard -->
@@ -120,6 +121,18 @@
 			<size>0.001 0.001</size>
 			<pos>0.70 0.775</pos>
 			<fontSize>0.022</fontSize>
+			<fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize>
+			<fontSize ifSubset="descriptionFontSize:small">0.020</fontSize>
+			<fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize>
+			<fontSize ifSubset="descriptionFontSize:large">0.026</fontSize>
+			<fontSize ifSubset="descriptionFontSize:maxi">0.032</fontSize>
+			<fontSize ifSubset="descriptionFontSize:auto">0.022</fontSize>
+		
+			<lineSpacing ifSubset="descriptionFontSize:mini">1.26</lineSpacing>
+			<lineSpacing ifSubset="descriptionFontSize:small">1.26</lineSpacing>
+			<lineSpacing ifSubset="descriptionFontSize:medium">1.26</lineSpacing>
+			<lineSpacing ifSubset="descriptionFontSize:large">1.26</lineSpacing>
+			<lineSpacing ifSubset="descriptionFontSize:maxi">1.26</lineSpacing>
 		</text>
 	</customView>
 
@@ -147,27 +160,27 @@
 	<!-- Boxes - dimensions propres aux quatre vues -->
 	<customView name="boxes_big">
 		<text name="md_description">
-			<pos>0.011 0.520</pos>
-			<size>0.310 0.305</size>
-			<size ifHelpPrompts="false">0.300 0.388</size>
+			<pos>0.020 0.525</pos>
+			<size>0.290 0.295</size>
+			<size ifHelpPrompts="false">0.290 0.371</size>
 			<lineSpacing>1.3</lineSpacing>
 			<fontSize>0.023</fontSize>
 		</text>
 	</customView>
 	<customView name="boxes_medium">
 		<text name="md_description">
-			<pos>0.011 0.520</pos>
-			<size>0.310 0.305</size>
-			<size ifHelpPrompts="false">0.300 0.388</size>
+			<pos>0.020 0.525</pos>
+			<size>0.290 0.295</size>
+			<size ifHelpPrompts="false">0.290 0.371</size>
 			<lineSpacing>1.3</lineSpacing>
 			<fontSize>0.023</fontSize>
 		</text>
 	</customView>
 	<customView name="boxes_small">
 		<text name="md_description">
-			<pos>0.011 0.520</pos>
-			<size>0.310 0.305</size>
-			<size ifHelpPrompts="false">0.300 0.388</size>
+			<pos>0.020 0.525</pos>
+			<size>0.290 0.295</size>
+			<size ifHelpPrompts="false">0.290 0.371</size>
 			<lineSpacing>1.3</lineSpacing>
 			<fontSize>0.023</fontSize>
 		</text>
@@ -181,4 +194,19 @@
 			<fontSize>0.023</fontSize>
 		</text>
 	</customView>
+	<!-- DETAILED - 4/3 : surcharge finale des descriptions -->
+	<view name="detailed" ifSubset="aspect-ratio:4-3" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots'">
+		<text name="md_description">
+			<pos>0.25 0.739</pos>
+			<size>0.429334375 0.238</size>
+			<fontSize ifSubset="descriptionFontSize:mini">0.015</fontSize>
+			<fontSize ifSubset="descriptionFontSize:small">0.019</fontSize>
+			<fontSize ifSubset="descriptionFontSize:medium">0.021</fontSize>
+			<fontSize ifSubset="descriptionFontSize:large">0.024</fontSize>
+			<fontSize ifSubset="descriptionFontSize:maxi">0.029</fontSize>
+			<fontSize ifSubset="descriptionFontSize:auto">0.019</fontSize>
+		</text>
+	</view>
+	<!-- Figurama - ajustement des hauteurs sans aide -->
+
 </theme>

@@ -1059,4 +1059,600 @@
 </customView>
  
  
+
+<customView name="rvgm" inherits="detailed" ifSubset="aspect-ratio:16-9">
+    <screenshader name="detailed-footer-blur" extra="true"><visible>false</visible><size>0 0</size></screenshader>
+    <image name="detailed-footer-bg, detailed-footer-top, detailed-footer-bottom, detailed-footer-left, detailed-footer-right, detailed-footer-sep1, detailed-footer-sep2" extra="true"><visible>false</visible></image>
+    <container name="detailed_rating_group_with, detailed_rating_group_without" extra="true"><visible>false</visible></container>
+    <image name="rvgm-publisher-icon" extra="true"><visible>true</visible><pos>0.0338542 0.7477037</pos></image>
+    <image name="publisher_logo" extra="true"><visible>false</visible></image>
+    <text name="publisher_text" extra="true"><visible>false</visible></text>
+    <text name="rvgm_publisher_fallback" extra="true"><visible>false</visible></text>
+    <text name="md_publisher"><visible>true</visible><pos>0.1264063 0.7486296</pos></text>
+    <image name="rvgm-developer-icon" extra="true"><pos>0.0338542 0.7862963</pos></image>
+    <text name="md_developer"><pos>0.1264063 0.7862963</pos></text>
+    <text name="md_players"><origin>0 0.5</origin><pos>0.027 0.914</pos><pos ifHelpPrompts="false">0.027 0.929</pos><size>0.165 0.05</size><alignment>left</alignment><fontSize>0.0465</fontSize></text>
+    <rating name="md_rating"><visible>true</visible><origin>0 0.5</origin><pos>0.219 0.916</pos><pos ifHelpPrompts="false">0.219 0.931</pos><size>0.089 0.02934</size><horizontalAlignment>left</horizontalAlignment></rating>
+    <text name="md_description">
+      <origin>0.5 0.5</origin>
+      <pos>0.530 0.821</pos><pos ifHelpPrompts="false">0.530 0.831</pos>
+      <size>0.315 0.223</size><size ifHelpPrompts="false">0.315 0.243</size>
+      <fontSize>0.020</fontSize>
+      <fontSize ifSubset="descriptionFontSize:auto">0.020</fontSize>
+      <fontSize ifSubset="descriptionFontSize:mini">0.016</fontSize>
+      <fontSize ifSubset="descriptionFontSize:small">0.020</fontSize>
+      <fontSize ifSubset="descriptionFontSize:medium">0.023</fontSize>
+      <fontSize ifSubset="descriptionFontSize:large">0.026</fontSize>
+      <fontSize ifSubset="descriptionFontSize:maxi">0.031</fontSize>
+    </text>
+    <image name="md_image"><size if="${system.theme} == 'vectrex'">0.175 0.4148148</size><pos if="${system.theme} == 'vectrex'">0.53 0.45</pos></image>
+    <video name="md_video"><size if="${system.theme} == 'vectrex'">0.175 0.4148148</size><pos if="${system.theme} == 'vectrex'">0.53 0.45</pos></video>
+  </customView>
+<customView name="rvgm" inherits="detailed" ifSubset="aspect-ratio:21-9">
+    <screenshader name="detailed-footer-blur" extra="true">
+      <visible>false</visible>
+      <size>0 0</size>
+    </screenshader>
+    <image name="detailed-footer-bg, detailed-footer-top, detailed-footer-bottom, detailed-footer-left, detailed-footer-right, detailed-footer-sep1, detailed-footer-sep2" extra="true">
+      <visible>false</visible>
+    </image>
+    <container name="detailed_rating_group_with, detailed_rating_group_without" extra="true">
+      <visible>false</visible>
+    </container>
+    <image name="rvgm-publisher-icon" extra="true">
+      <visible>true</visible>
+      <pos>0.0338542 0.7477037</pos>
+    </image>
+    <image name="publisher_logo" extra="true">
+      <visible>false</visible>
+    </image>
+    <text name="publisher_text" extra="true">
+      <visible>false</visible>
+    </text>
+    <text name="rvgm_publisher_fallback" extra="true">
+      <visible>false</visible>
+    </text>
+    <text name="md_publisher">
+      <visible>true</visible>
+      <pos>0.1264063 0.7486296</pos>
+    </text>
+    <image name="rvgm-developer-icon" extra="true">
+      <pos>0.0338542 0.7862963</pos>
+    </image>
+    <text name="md_developer">
+      <pos>0.1264063 0.7862963</pos>
+    </text>
+    <text name="md_players">
+      <origin>0 0.5</origin>
+      <pos>0.027 0.914</pos>
+      <pos ifHelpPrompts="false">0.027 0.929</pos>
+      <size>0.1257143 0.05</size>
+      <alignment>left</alignment>
+      <fontSize>0.050</fontSize>
+    </text>
+    <rating name="md_rating">
+      <visible>true</visible>
+      <origin>0 0.5</origin>
+      <pos>0.223 0.916</pos>
+      <pos ifHelpPrompts="false">0.223 0.931</pos>
+      <size>0.0678095 0.02934</size>
+      <horizontalAlignment>left</horizontalAlignment>
+    </rating>
+    <text name="md_description">
+      <origin>0.5 0.5</origin>
+      <pos>0.530 0.8135</pos>
+      <pos ifHelpPrompts="false">0.530 0.8235</pos>
+      <size>0.280 0.208</size>
+      <size ifHelpPrompts="false">0.280 0.228</size>
+      <fontSize>0.0220</fontSize>
+      <fontSize ifSubset="descriptionFontSize:auto">0.0220</fontSize>
+      <fontSize ifSubset="descriptionFontSize:mini">0.0176</fontSize>
+      <fontSize ifSubset="descriptionFontSize:small">0.0220</fontSize>
+      <fontSize ifSubset="descriptionFontSize:medium">0.0253</fontSize>
+      <fontSize ifSubset="descriptionFontSize:large">0.0286</fontSize>
+      <fontSize ifSubset="descriptionFontSize:maxi">0.0341</fontSize>
+    </text>
+    <image name="md_image">
+      <size>0.25476190 0.414815</size>
+      <size if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.29714286 0.388</size>
+      <size if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.17904762 0.375</size>
+      <size if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.20611115 0.421296</size>
+      <size if="${system.theme} == '3ds'">0.26666667 0.375</size>
+      <size if="${system.theme} == 'pokemini'">0.24380952 0.38</size>
+      <size if="${system.theme} == 'supervision'">0.16076190 0.375</size>
+      <size if="${system.theme} == 'nds' ">0.15238095 0.495</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.16914286 0.375</size>
+      <size if="${system.theme} == 'auto-verticalarcade' ">0.15238095 0.415</size>
+      <size if="${system.theme} == 'arduboy' ">0.25476190 0.298</size>
+      <size if="${system.theme} == 'wasm4' ">0.17500000 0.407407</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.23809524 0.37037</size>
+      <size if="${system.theme} == 'vectrex'">0.13333333 0.4148148</size>
+    </image>
+    <video name="md_video">
+      <size>0.25476190 0.414815</size>
+      <size if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.29714286 0.388</size>
+      <size if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.17904762 0.375</size>
+      <size if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.20611115 0.421296</size>
+      <size if="${system.theme} == '3ds'">0.26666667 0.375</size>
+      <size if="${system.theme} == 'pokemini'">0.24380952 0.38</size>
+      <size if="${system.theme} == 'supervision'">0.16076190 0.375</size>
+      <size if="${system.theme} == 'nds' ">0.15238095 0.495</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.16914286 0.375</size>
+      <size if="${system.theme} == 'auto-verticalarcade' ">0.15238095 0.415</size>
+      <size if="${system.theme} == 'arduboy' ">0.25476190 0.298</size>
+      <size if="${system.theme} == 'wasm4' ">0.17500000 0.407407</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.23809524 0.37037</size>
+      <size if="${system.theme} == 'vectrex'">0.13333333 0.4148148</size>
+    </video>
+    <image name="md_image_new" extra="true" if="{system.manufacturer} == 'Collections' || ${system.theme} == 'fbneo' || ${system.theme} == 'mame' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor' ">
+      <maxSize>0.25476190 0.415741</maxSize>
+    </image>
+    <video name="md_video_new" extra="true" if="{system.manufacturer} == 'Collections' || ${system.theme} == 'fbneo' || ${system.theme} == 'mame' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor' ">
+      <maxSize>0.25476190 0.415741</maxSize>
+    </video>
+    <text name="md_developer, md_publisher, md_playcount, md_gametime">
+      <fontSize>0.0220</fontSize>
+    </text>
+    <datetime name="md_releasedate, md_lastplayed">
+      <fontSize>0.0220</fontSize>
+    </datetime>
+    <image name="rvgm-developer-icon" extra="true">
+      <size>0.01031749 0.0259259</size>
+    </image>
+    <image name="rvgm-publisher-icon" extra="true">
+      <size>0.01031749 0.025</size>
+    </image>
+    <image name="rvgm-genre-icon" extra="true">
+      <size>0.01031749 0.025</size>
+    </image>
+    <image name="rvgm-date-icon" extra="true">
+      <size>0.01031749 0.0222222</size>
+    </image>
+    <image name="rvgm-playcount-icon" extra="true">
+      <size>0.01031749 0.025</size>
+    </image>
+    <image name="rvgm-lastplayed-icon" extra="true">
+      <size>0.01031749 0.0222222</size>
+    </image>
+    <image name="rvgm-gametime-icon" extra="true">
+      <size>0.01031749 0.0231481</size>
+    </image>
+    <image name="controller2" extra="true"><pos>0.448 0.155</pos><maxSize>0.090 0.15</maxSize></image>
+    <image name="md_marquee"><pos>0.572 0.15</pos><maxSize>0.137 0.15</maxSize></image>
+    <textlist name="gamelist" extra="true"><scrollbarColor>00000000</scrollbarColor></textlist>
+    <text name="md_genre"><fontSize>0.022</fontSize></text>
+  </customView>
+<customView name="rvgm" inherits="detailed" ifSubset="aspect-ratio:4-3">
+    <screenshader name="detailed-footer-blur" extra="true">
+      <visible>false</visible>
+      <size>0 0</size>
+    </screenshader>
+    <image name="detailed-footer-bg, detailed-footer-top, detailed-footer-bottom, detailed-footer-left, detailed-footer-right, detailed-footer-sep1, detailed-footer-sep2" extra="true">
+      <visible>false</visible>
+    </image>
+    <container name="detailed_rating_group_with, detailed_rating_group_without" extra="true">
+      <visible>false</visible>
+    </container>
+    <image name="rvgm-publisher-icon" extra="true">
+      <visible>true</visible>
+      <pos>0.0338542 0.7477037</pos>
+    </image>
+    <image name="publisher_logo" extra="true">
+      <visible>false</visible>
+    </image>
+    <text name="publisher_text" extra="true">
+      <visible>false</visible>
+    </text>
+    <text name="rvgm_publisher_fallback" extra="true">
+      <visible>false</visible>
+    </text>
+    <text name="md_publisher">
+      <visible>true</visible>
+      <pos>0.1264063 0.7486296</pos>
+    </text>
+    <image name="rvgm-developer-icon" extra="true">
+      <pos>0.0338542 0.7862963</pos>
+    </image>
+    <text name="md_developer">
+      <pos>0.1264063 0.7862963</pos>
+    </text>
+    <text name="md_players">
+      <origin>0 0.5</origin>
+      <pos>0.027 0.914</pos>
+      <pos ifHelpPrompts="false">0.027 0.929</pos>
+      <size>0.17 0.05</size>
+      <alignment>left</alignment>
+      <fontSize>0.0465</fontSize>
+    </text>
+    <rating name="md_rating">
+      <visible>true</visible>
+      <origin>0 0.5</origin>
+      <pos>0.219 0.914</pos>
+      <pos ifHelpPrompts="false">0.219 0.929</pos>
+      <size>0.105 0.02934</size>
+      <horizontalAlignment>left</horizontalAlignment>
+    </rating>
+    <text name="md_description">
+      <origin>0.5 0.5</origin>
+      <pos>0.53 0.819</pos>
+      <pos ifHelpPrompts="false">0.53 0.834</pos>
+      <size>0.34 0.24</size>
+      <size ifHelpPrompts="false">0.34 0.26</size>
+      <fontSize>0.0189</fontSize>
+      <fontSize ifSubset="descriptionFontSize:auto">0.0189</fontSize>
+      <fontSize ifSubset="descriptionFontSize:mini">0.0151</fontSize>
+      <fontSize ifSubset="descriptionFontSize:small">0.0189</fontSize>
+      <fontSize ifSubset="descriptionFontSize:medium">0.0218</fontSize>
+      <fontSize ifSubset="descriptionFontSize:large">0.0246</fontSize>
+      <fontSize ifSubset="descriptionFontSize:maxi">0.0293</fontSize>
+    </text>
+    <image name="md_image">
+      <size>0.3500000 0.3256492</size>
+      <size if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.3500000 0.2611538</size>
+      <size if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.2632000 0.3150000</size>
+      <size if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.3029834 0.3538886</size>
+      <size if="${system.theme} == '3ds'">0.3500000 0.2812500</size>
+      <size if="${system.theme} == 'pokemini'">0.3500000 0.3117188</size>
+      <size if="${system.theme} == 'supervision'">0.2363200 0.3150000</size>
+      <size if="${system.theme} == 'nds' ">0.2240000 0.4158000</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.2486400 0.3150000</size>
+      <size if="${system.theme} == 'auto-verticalarcade' ">0.2240000 0.3486000</size>
+      <size if="${system.theme} == 'arduboy' ">0.3500000 0.2339439</size>
+      <size if="${system.theme} == 'wasm4' ">0.2572500 0.3422219</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.3500000 0.3111108</size>
+      <size if="${system.theme} == 'vectrex'">0.196875 0.35</size>
+      <pos>0.53 0.425</pos>
+      <pos if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.53 0.425</pos>
+      <pos if="${system.theme} == '3ds'">0.53 0.425</pos>
+      <pos if="${system.theme} == 'pokemini'">0.53 0.425</pos>
+      <pos if="${system.theme} == 'supervision'">0.53 0.425</pos>
+      <pos if="${system.theme} == 'nds' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'auto-verticalarcade' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'arduboy' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'wasm4' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'vectrex'">0.53 0.425</pos>
+    </image>
+    <video name="md_video">
+      <size>0.3500000 0.3256492</size>
+      <size if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.3500000 0.2611538</size>
+      <size if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.2632000 0.3150000</size>
+      <size if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.3029834 0.3538886</size>
+      <size if="${system.theme} == '3ds'">0.3500000 0.2812500</size>
+      <size if="${system.theme} == 'pokemini'">0.3500000 0.3117188</size>
+      <size if="${system.theme} == 'supervision'">0.2363200 0.3150000</size>
+      <size if="${system.theme} == 'nds' ">0.2240000 0.4158000</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.2486400 0.3150000</size>
+      <size if="${system.theme} == 'auto-verticalarcade' ">0.2240000 0.3486000</size>
+      <size if="${system.theme} == 'arduboy' ">0.3500000 0.2339439</size>
+      <size if="${system.theme} == 'wasm4' ">0.2572500 0.3422219</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.3500000 0.3111108</size>
+      <size if="${system.theme} == 'vectrex'">0.196875 0.35</size>
+      <pos>0.53 0.425</pos>
+      <pos if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.53 0.425</pos>
+      <pos if="${system.theme} == '3ds'">0.53 0.425</pos>
+      <pos if="${system.theme} == 'pokemini'">0.53 0.425</pos>
+      <pos if="${system.theme} == 'supervision'">0.53 0.425</pos>
+      <pos if="${system.theme} == 'nds' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'auto-verticalarcade' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'arduboy' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'wasm4' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.53 0.425</pos>
+      <pos if="${system.theme} == 'vectrex'">0.53 0.425</pos>
+    </video>
+    <image name="md_image_new" extra="true" if="{system.manufacturer} == 'Collections' || ${system.theme} == 'fbneo' || ${system.theme} == 'mame' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor' ">
+      <maxSize>0.3500000 0.3263761</maxSize>
+      <pos>0.53 0.425</pos>
+    </image>
+    <video name="md_video_new" extra="true" if="{system.manufacturer} == 'Collections' || ${system.theme} == 'fbneo' || ${system.theme} == 'mame' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor' ">
+      <maxSize>0.3500000 0.3263761</maxSize>
+      <pos>0.53 0.425</pos>
+    </video>
+    <text name="md_developer, md_publisher, md_playcount, md_gametime">
+      <fontSize>0.019</fontSize>
+    </text>
+    <datetime name="md_releasedate, md_lastplayed">
+      <fontSize>0.019</fontSize>
+    </datetime>
+    <datetime name="md_lastplayed">
+      <fontSize>0.0175</fontSize>
+      <size>0.102 0.025</size>
+      <origin>0 0.5</origin>
+      <x>0.24052</x>
+    </datetime>
+    <text name="md_playcount, md_gametime">
+      <fontSize>0.0175</fontSize>
+      <size>0.102 0.025</size>
+      <origin>0 0.5</origin>
+      <x>0.24052</x>
+    </text>
+    <text name="md_gametime">
+      <y>0.8636111</y>
+    </text>
+    <image name="rvgm-developer-icon" extra="true">
+      <size>0.0180556 0.0259259</size>
+    </image>
+    <image name="rvgm-publisher-icon" extra="true">
+      <size>0.0180556 0.0250000</size>
+    </image>
+    <image name="rvgm-genre-icon" extra="true">
+      <size>0.0180556 0.0250000</size>
+    </image>
+    <image name="rvgm-date-icon" extra="true">
+      <size>0.0180556 0.0222222</size>
+    </image>
+    <image name="rvgm-playcount-icon" extra="true">
+      <size>0.0180556 0.0250000</size>
+    </image>
+    <image name="rvgm-lastplayed-icon" extra="true">
+      <size>0.0180556 0.0222222</size>
+    </image>
+    <image name="rvgm-gametime-icon" extra="true">
+      <size>0.0180556 0.0231481</size>
+    </image>
+    <image name="controller2" extra="true">
+      <pos>0.425 .145</pos>
+      <maxSize>0.12 0.13</maxSize>
+      <y>.145</y>
+      <y if="${system.theme} == 'amstradcpc'">.145</y>
+      <y if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == '3ds' || ${system.theme} == 'xbox360'">.145</y>
+      <y if="${system.theme} == 'wii'">.145</y>
+    </image>
+    <image name="md_marquee">
+      <pos>0.60 .145</pos>
+      <maxSize>0.21 0.13</maxSize>
+      <y>.145</y>
+      <y if="${system.theme} == 'amstradcpc'">.145</y>
+      <y if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == '3ds' || ${system.theme} == 'xbox360'">.145</y>
+      <y if="${system.theme} == 'wii'">.145</y>
+    </image>
+    <textlist name="gamelist" extra="true">
+      <scrollbarColor>00000000</scrollbarColor>
+    </textlist>
+    <text name="md_genre">
+      <fontSize>0.019</fontSize>
+    </text>
+    <image name="cartridge_ID" extra="true" ifSubset="cartridgeDisplay:Show">
+      <pos>0.2048 -0.07</pos>
+      <maxSize>0.2574 0.30888</maxSize>
+      <maxSize if="${system.theme} == 'switch'">0.19305 0.23166</maxSize>
+      <storyboard event="open">
+        <animation property="opacity" to="1" begin="2000" duration="1" mode="linear"/>
+        <animation property="offsetY" from="-0.40" to="0.6584185" begin="2000" duration="800" mode="EaseOut"/>
+        <animation enabled="exists({game:boxback})" property="offsetY" to="-0.060" begin="9000" duration="600" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="opacity" to="0" begin="9600" duration="100" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="opacity" to="1" begin="18500" duration="1" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="offsetY" to="0.6584185" begin="18500" duration="700" mode="EaseOut"/>
+      </storyboard>
+      <storyboard event="activateNext">
+        <animation property="opacity" to="1" begin="2000" duration="1" mode="linear"/>
+        <animation property="offsetY" from="-0.40" to="0.6584185" begin="2000" duration="800" mode="EaseOut"/>
+        <animation enabled="exists({game:boxback})" property="offsetY" to="-0.060" begin="9000" duration="600" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="opacity" to="0" begin="9600" duration="100" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="opacity" to="1" begin="18500" duration="1" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="offsetY" to="0.6584185" begin="18500" duration="700" mode="EaseOut"/>
+      </storyboard>
+      <storyboard event="activatePrev">
+        <animation property="opacity" to="1" begin="2000" duration="1" mode="linear"/>
+        <animation property="offsetY" from="-0.40" to="0.6584185" begin="2000" duration="800" mode="EaseOut"/>
+        <animation enabled="exists({game:boxback})" property="offsetY" to="-0.060" begin="9000" duration="600" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="opacity" to="0" begin="9600" duration="100" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="opacity" to="1" begin="18500" duration="1" mode="linear"/>
+        <animation enabled="exists({game:boxback})" property="offsetY" to="0.6584185" begin="18500" duration="700" mode="EaseOut"/>
+      </storyboard>
+      <storyboard event="deactivateNext">
+        <animation property="opacity" to="0" mode="linear"/>
+      </storyboard>
+      <storyboard event="deactivatePrev">
+        <animation property="opacity" to="0" mode="linear"/>
+      </storyboard>
+    </image>
+    <image name="cartridge_ID" extra="true" if="${system.theme} == 'amstradcpc'">
+      <pos>0.2048 -0.07</pos>
+      <maxSize>0.2574 0.30888</maxSize>
+    </image>
+  </customView>
+<customView name="rvgm" inherits="detailed" ifSubset="aspect-ratio:16-10">
+    <screenshader name="detailed-footer-blur" extra="true">
+      <visible>false</visible>
+      <size>0 0</size>
+    </screenshader>
+    <image name="detailed-footer-bg, detailed-footer-top, detailed-footer-bottom, detailed-footer-left, detailed-footer-right, detailed-footer-sep1, detailed-footer-sep2" extra="true">
+      <visible>false</visible>
+    </image>
+    <container name="detailed_rating_group_with, detailed_rating_group_without" extra="true">
+      <visible>false</visible>
+    </container>
+    <image name="rvgm-publisher-icon" extra="true">
+      <visible>true</visible>
+      <pos>0.0338542 0.7477037</pos>
+    </image>
+    <image name="publisher_logo" extra="true">
+      <visible>false</visible>
+    </image>
+    <text name="publisher_text" extra="true">
+      <visible>false</visible>
+    </text>
+    <text name="rvgm_publisher_fallback" extra="true">
+      <visible>false</visible>
+    </text>
+    <text name="md_publisher">
+      <visible>true</visible>
+      <pos>0.1264063 0.7486296</pos>
+    </text>
+    <image name="rvgm-developer-icon" extra="true">
+      <pos>0.0338542 0.7862963</pos>
+    </image>
+    <text name="md_developer">
+      <pos>0.1264063 0.7862963</pos>
+    </text>
+    <text name="md_players">
+      <origin>0 0.5</origin>
+      <pos>0.027 0.914</pos>
+      <pos ifHelpPrompts="false">0.027 0.929</pos>
+      <size>0.165 0.05</size>
+      <alignment>left</alignment>
+      <fontSize>0.0465</fontSize>
+    </text>
+    <rating name="md_rating">
+      <visible>true</visible>
+      <origin>0 0.5</origin>
+      <pos>0.219 0.914</pos>
+      <pos ifHelpPrompts="false">0.219 0.929</pos>
+      <size>0.095 0.02934</size>
+      <horizontalAlignment>left</horizontalAlignment>
+    </rating>
+    <text name="md_description">
+      <origin>0.5 0.5</origin>
+      <pos>0.53 0.8165</pos>
+      <pos ifHelpPrompts="false">0.53 0.8265</pos>
+      <size>0.325 0.214</size>
+      <size ifHelpPrompts="false">0.325 0.234</size>
+      <fontSize>0.02</fontSize>
+      <fontSize ifSubset="descriptionFontSize:auto">0.02</fontSize>
+      <fontSize ifSubset="descriptionFontSize:mini">0.01598</fontSize>
+      <fontSize ifSubset="descriptionFontSize:small">0.02</fontSize>
+      <fontSize ifSubset="descriptionFontSize:medium">0.02307</fontSize>
+      <fontSize ifSubset="descriptionFontSize:large">0.02603</fontSize>
+      <fontSize ifSubset="descriptionFontSize:maxi">0.03101</fontSize>
+    </text>
+    <image name="md_image">
+      <size>0.2916667 0.3256492</size>
+      <size if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.2916667 0.2611538</size>
+      <size if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.2193333 0.3150000</size>
+      <size if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.2524862 0.3538886</size>
+      <size if="${system.theme} == '3ds'">0.2916667 0.2812500</size>
+      <size if="${system.theme} == 'pokemini'">0.2916667 0.3117188</size>
+      <size if="${system.theme} == 'supervision'">0.1969333 0.3150000</size>
+      <size if="${system.theme} == 'nds' ">0.1866667 0.4158000</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.2072000 0.3150000</size>
+      <size if="${system.theme} == 'auto-verticalarcade' ">0.1866667 0.3486000</size>
+      <size if="${system.theme} == 'arduboy' ">0.2916667 0.2339439</size>
+      <size if="${system.theme} == 'wasm4' ">0.2143750 0.3422219</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.2916667 0.3111108</size>
+      <size if="${system.theme} == 'vectrex'">0.1640625 0.3500000</size>
+      <pos>0.53 0.45</pos>
+      <pos if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.53 0.45</pos>
+      <pos if="${system.theme} == '3ds'">0.53 0.45</pos>
+      <pos if="${system.theme} == 'pokemini'">0.53 0.45</pos>
+      <pos if="${system.theme} == 'supervision'">0.53 0.45</pos>
+      <pos if="${system.theme} == 'nds' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'auto-verticalarcade' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'arduboy' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'wasm4' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'vectrex'">0.53 0.45</pos>
+    </image>
+    <video name="md_video">
+      <size>0.2916667 0.3256492</size>
+      <size if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.2916667 0.2611538</size>
+      <size if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.2193333 0.3150000</size>
+      <size if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.2524862 0.3538886</size>
+      <size if="${system.theme} == '3ds'">0.2916667 0.2812500</size>
+      <size if="${system.theme} == 'pokemini'">0.2916667 0.3117188</size>
+      <size if="${system.theme} == 'supervision'">0.1969333 0.3150000</size>
+      <size if="${system.theme} == 'nds' ">0.1866667 0.4158000</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.2072000 0.3150000</size>
+      <size if="${system.theme} == 'auto-verticalarcade' ">0.1866667 0.3486000</size>
+      <size if="${system.theme} == 'arduboy' ">0.2916667 0.2339439</size>
+      <size if="${system.theme} == 'wasm4' ">0.2143750 0.3422219</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.2916667 0.3111108</size>
+      <size if="${system.theme} == 'vectrex'">0.1640625 0.3500000</size>
+      <pos>0.53 0.45</pos>
+      <pos if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == 'xbox360' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'sgb-msu1' || ${system.theme} == 'gb' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc' || ${system.theme} == 'gbc2players' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'atari2600' || ${system.theme} == 'gamegear' ">0.53 0.45</pos>
+      <pos if="${system.theme} == '3ds'">0.53 0.45</pos>
+      <pos if="${system.theme} == 'pokemini'">0.53 0.45</pos>
+      <pos if="${system.theme} == 'supervision'">0.53 0.45</pos>
+      <pos if="${system.theme} == 'nds' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'auto-verticalarcade' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'arduboy' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'wasm4' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' ">0.53 0.45</pos>
+      <pos if="${system.theme} == 'vectrex'">0.53 0.45</pos>
+    </video>
+    <image name="md_image_new" extra="true" if="{system.manufacturer} == 'Collections' || ${system.theme} == 'fbneo' || ${system.theme} == 'mame' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor' ">
+      <maxSize>0.2916667 0.3263761</maxSize>
+      <pos>0.53 0.45</pos>
+    </image>
+    <video name="md_video_new" extra="true" if="{system.manufacturer} == 'Collections' || ${system.theme} == 'fbneo' || ${system.theme} == 'mame' || ${system.theme} == 'wonderswan' || ${system.theme} == 'wonderswancolor' ">
+      <maxSize>0.2916667 0.3263761</maxSize>
+      <pos>0.53 0.45</pos>
+    </video>
+    <text name="md_developer, md_publisher, md_playcount, md_gametime">
+      <fontSize>0.019</fontSize>
+    </text>
+    <datetime name="md_releasedate, md_lastplayed">
+      <fontSize>0.019</fontSize>
+    </datetime>
+    <datetime name="md_lastplayed">
+      <fontSize>0.0175</fontSize>
+      <size>0.096 0.025</size>
+      <origin>0 0.5</origin>
+      <x>0.242</x>
+    </datetime>
+    <text name="md_playcount, md_gametime">
+      <fontSize>0.0175</fontSize>
+      <size>0.096 0.025</size>
+      <origin>0 0.5</origin>
+      <x>0.242</x>
+    </text>
+    <text name="md_gametime">
+      <y>0.8636111</y>
+    </text>
+    <image name="rvgm-developer-icon" extra="true">
+      <size>0.0150463 0.0259259</size>
+    </image>
+    <image name="rvgm-publisher-icon" extra="true">
+      <size>0.0150463 0.0250000</size>
+    </image>
+    <image name="rvgm-genre-icon" extra="true">
+      <size>0.0150463 0.0250000</size>
+    </image>
+    <image name="rvgm-date-icon" extra="true">
+      <size>0.0150463 0.0222222</size>
+    </image>
+    <image name="rvgm-playcount-icon" extra="true">
+      <size>0.0150463 0.0250000</size>
+    </image>
+    <image name="rvgm-lastplayed-icon" extra="true">
+      <size>0.0150463 0.0222222</size>
+    </image>
+    <image name="rvgm-gametime-icon" extra="true">
+      <size>0.0150463 0.0231481</size>
+    </image>
+    <image name="controller2" extra="true">
+      <pos>0.425 .145</pos>
+      <maxSize>0.105 0.13</maxSize>
+      <y>.145</y>
+      <y if="${system.theme} == 'amstradcpc'">.145</y>
+      <y if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == '3ds' || ${system.theme} == 'xbox360'">.145</y>
+      <y if="${system.theme} == 'wii'">.145</y>
+    </image>
+    <image name="md_marquee">
+      <pos>0.60 .145</pos>
+      <maxSize>0.185 0.13</maxSize>
+      <y>.145</y>
+      <y if="${system.theme} == 'amstradcpc'">.145</y>
+      <y if="${system.theme} == 'windows' || ${system.theme} == 'switch' || ${system.theme} == 'wii' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == 'psp' || ${system.theme} == 'psvita' || ${system.theme} == '3ds' || ${system.theme} == 'xbox360'">.145</y>
+      <y if="${system.theme} == 'wii'">.145</y>
+    </image>
+    <textlist name="gamelist" extra="true">
+      <scrollbarColor>00000000</scrollbarColor>
+    </textlist>
+    <text name="md_genre">
+      <fontSize>0.019</fontSize>
+    </text>
+    <image name="cartridge_ID" ifSubset="cartridgeDisplay:Show" extra="true"><pos>0.2300000 -0.1000000</pos></image><image name="cartridge_ID" if="${system.theme} == 'windows' ||            ${system.theme} == 'wiiu' ||            ${system.theme} == 'ps3' ||            ${system.theme} == 'xbox360' " extra="true"><pos>0.1950000 -0.0905590</pos></image><image name="cartridge_ID" if="${system.theme} == '3do' ||             ${system.theme} == 'amigacd32' ||            ${system.theme} == 'amigacdtv' ||             ${system.theme} == 'atarijaguarcd' ||             ${system.theme} == 'cdi' ||            ${system.theme} == 'dreamcast' ||             ${system.theme} == 'fmtowns' ||                        ${system.theme} == 'neogeocd' ||             ${system.theme} == 'pce-cd' ||             ${system.theme} == 'pcfx' ||             ${system.theme} == 'psx' ||             ${system.theme} == 'saturn' ||             ${system.theme} == 'segacd' ||             ${system.theme} == 'megacd' ||             ${system.theme} == 'snes-msu1' ||             ${system.theme} == 'daphne' ||                       ${system.theme} == 'gc' ||                    ${system.theme} == 'naomi' ||            ${system.theme} == 'naomi2' ||            ${system.theme} == 'ps2' ||             ${system.theme} == 'singe' ||             ${system.theme} == 'triforce' ||             ${system.theme} == 'wii' ||              ${system.theme} == 'xbox' " extra="true"><pos>0.2200000 -0.0905590</pos></image><image name="cartridge_ID" if="${system.theme} == 'advision' " extra="true"><pos>0.2441630 -0.0322810</pos></image><image name="cartridge_ID" if="${system.theme} == 'gba' " extra="true"><pos>0.2472500 -0.0366850</pos></image><image name="cartridge_ID" if="${system.theme} == 'c20' " extra="true"><pos>0.2192030 -0.0563060</pos></image><image name="cartridge_ID" if="${system.theme} == 'wonderswan' ||            ${system.theme} == 'wonderswancolor' " extra="true"><pos>0.2441630 -0.0415410</pos></image><image name="cartridge_ID" if="${system.theme} == 'amstradcpc' ||            ${system.theme} == 'electron' ||            ${system.theme} == 'astrocade' ||            ${system.theme} == 'atom' ||            ${system.theme} == 'bbcmicro' ||            ${system.theme} == 'camplynx' ||            ${system.theme} == 'pet' ||            ${system.theme} == 'laser310' ||            ${system.theme} == 'x1' ||            ${system.theme} == 'zx81' ||            ${system.theme} == 'msxturbor' ||             ${system.theme} == 'msx' ||             ${system.theme} == 'msx1' ||             ${system.theme} == 'msx2' ||             ${system.theme} == 'msx2+' ||            ${system.theme} == 'adam' ||             ${system.theme} == 'colecovision' ||            ${system.theme} == 'zxspectrum' ||              ${system.theme} == 'c128' ||            ${system.theme} == 'c64' ||            ${system.theme} == 'cplus4' ||            ${system.theme} == 'pv1000' " extra="true"><pos>0.2310000 -0.0700000</pos></image><image name="cartridge_ID" if="${system.theme} == 'mastersystem' ||             ${system.theme} == 'megadrive' ||           ${system.theme} == 'tutor' ||           ${system.theme} == 'msu-md' ||          ${system.theme} == 'ti99' " extra="true"><pos>0.2281400 -0.0559290</pos></image><image name="cartridge_ID" if="${system.theme} == 'sega32x' " extra="true"><pos>0.2274580 -0.0573540</pos></image><image name="cartridge_ID" if="${system.theme} == 'n64' " extra="true"><pos>0.2256270 -0.0599480</pos></image><image name="cartridge_ID" if="${system.theme} == 'snes' " extra="true"><pos>0.2217690 -0.0630980</pos></image><image name="cartridge_ID" if="${system.theme} == 'satellaview' " extra="true"><pos>0.2234540 -0.1013250</pos></image><image name="cartridge_ID" if="${system.theme} == 'coco' ||             ${system.theme} == 'supracan' ||           ${system.theme} == 'vc4000' " extra="true"><pos>0.2281400 -0.0616020</pos></image><image name="cartridge_ID" if="${system.theme} == 'neogeo' " extra="true"><pos>0.2050000 -0.0900000</pos></image><image name="cartridge_ID" if="${system.theme} == 'ngp' ||           ${system.theme} == 'ngpc' " extra="true"><pos>0.2496330 -0.0502660</pos></image><image name="cartridge_ID" if="${system.theme} == 'atarijaguar' " extra="true"><pos>0.2298870 -0.0702750</pos></image><image name="cartridge_ID" if="${system.theme} == 'pokemini' " extra="true"><pos>0.2631430 -0.0411040</pos></image><image name="cartridge_ID" if="${system.theme} == 'gamecom' " extra="true"><pos>0.2572330 -0.0475160</pos></image><image name="cartridge_ID" if="${system.theme} == 'gmaster' " extra="true"><pos>0.2522060 -0.0507300</pos></image><image name="cartridge_ID" if="${system.theme} == 'gamepock' " extra="true"><pos>0.2465900 -0.0596580</pos></image><image name="cartridge_ID" if="${system.theme} == 'scv' ||            ${system.theme} == 'virtualboy' " extra="true"><pos>0.2426040 -0.0643910</pos></image><image name="cartridge_ID" if="${system.theme} == 'atomiswave' " extra="true"><pos>0.2316500 -0.0771430</pos></image><image name="cartridge_ID" if="${system.theme} == 'atari5200' " extra="true"><pos>0.2271430 -0.0824810</pos></image><image name="cartridge_ID" if="${system.theme} == 'supervision' " extra="true"><pos>0.2453920 -0.0718990</pos></image><image name="cartridge_ID" if="${system.theme} == 'psp' " extra="true"><pos>0.2162750 -0.0762280</pos></image><image name="cartridge_ID" if="${system.theme} == 'gamegear' " extra="true"><pos>0.2412750 -0.0762280</pos></image><image name="cartridge_ID" if="${system.theme} == 'socrates' " extra="true"><pos>0.2388050 -0.0799480</pos></image><image name="cartridge_ID" if="${system.theme} == 'vectrex'  " extra="true"><pos>0.2387220 -0.0831770</pos></image><image name="cartridge_ID" if="${system.theme} == 'gc'  " extra="true"><pos>0.2378080 -0.0814490</pos></image><image name="cartridge_ID" if="${system.theme} == 'vsmile' ||            ${system.theme} == 'gx4000' " extra="true"><pos>0.2357280 -0.0863360</pos></image><image name="cartridge_ID" if="${system.theme} == 'amiga' ||          ${system.theme} == 'amiga1200' ||           ${system.theme} == 'amiga500' ||           ${system.theme} == 'archimedes' ||           ${system.theme} == 'atarist' ||           ${system.theme} == 'macintosh' ||           ${system.theme} == 'samcoupe' " extra="true"><pos>0.2329010 -0.0919990</pos></image><image name="cartridge_ID" if="${system.theme} == 'apfm1000'  " extra="true"><pos>0.2314870 -0.0943380</pos></image><image name="cartridge_ID" if="${system.theme} == 'n64dd'  " extra="true"><pos>0.2274400 -0.0996220</pos></image><image name="cartridge_ID" if="${system.theme} == 'sgb'  " extra="true"><pos>0.2209080 -0.1102950</pos></image><image name="cartridge_ID" if="${system.theme} == 'apple2' ||           ${system.theme} == 'apple2gs' ||           ${system.theme} == 'pc' ||           ${system.theme} == 'fm7' ||           ${system.theme} == 'pc88' ||           ${system.theme} == 'pc98' ||           ${system.theme} == 'x68000' ||           ${system.theme} == 'vis' ||           ${system.theme} == 'thomson' " extra="true"><pos>0.2193420 -0.1092600</pos></image><image name="cartridge_ID" if="${system.theme} == '3ds' ||          ${system.theme} == 'nds' " extra="true"><pos>0.2600710 -0.0508240</pos></image><image name="cartridge_ID" if="${system.theme} == 'atarilynx' " extra="true"><pos>0.2453920 -0.0736500</pos></image><image name="cartridge_ID" if="${system.theme} == 'gb' ||           ${system.theme} == 'gb2players' ||           ${system.theme} == 'gbc' ||           ${system.theme} == 'gbc2players' " extra="true"><pos>0.2650000 -0.0763580</pos></image><image name="cartridge_ID" if="${system.theme} == 'fds' " extra="true"><pos>0.2390220 -0.0915650</pos></image><image name="cartridge_ID" if="${system.theme} == 'nes' " extra="true"><pos>0.2255880 -0.1115030</pos></image><image name="cartridge_ID" if="${system.theme} == 'gp32' " extra="true"><pos>0.2588200 -0.0605730</pos></image><image name="cartridge_ID" if="${system.theme} == 'megaduck' " extra="true"><pos>0.2483800 -0.0774390</pos></image><image name="cartridge_ID" if="${system.theme} == 'atari800' ||           ${system.theme} == 'atari8bit' ||           ${system.theme} == 'spectravideo' ||           ${system.theme} == 'xegs' ||          ${system.theme} == 'crvision' " extra="true"><pos>0.2455540 -0.0842060</pos></image><image name="cartridge_ID" if="${system.theme} == 'atari2600' ||           ${system.theme} == 'atari7800' " extra="true"><pos>0.2390330 -0.0936820</pos></image><image name="cartridge_ID" if="${system.theme} == 'pico' " extra="true"><pos>0.2180270 -0.1370530</pos></image><image name="cartridge_ID" if="${system.theme} == 'sufami' " extra="true"><pos>0.2507760 -0.0810570</pos></image><image name="cartridge_ID" if="${system.theme} == 'intellivision' " extra="true"><pos>0.2150000 -0.0890190</pos></image><image name="cartridge_ID" if="${system.theme} == 'sg-1000' ||          ${system.theme} == 'multivision' " extra="true"><pos>0.2400000 -0.1000000</pos></image><image name="cartridge_ID" if="${system.theme} == 'psvita' " extra="true"><pos>0.2436510 -0.0477240</pos></image><image name="cartridge_ID" if="${system.theme} == 'channelf' " extra="true"><pos>0.2349410 -0.1180440</pos></image><image name="cartridge_ID" if="${system.theme} == 'switch' " extra="true"><pos>0.2497070 -0.0493150</pos></image><image name="cartridge_ID" if="${system.theme} == 'arcadia' " extra="true"><pos>0.2410640 -0.1170010</pos></image><image name="cartridge_ID" if="${system.theme} == 'pcengine' ||            ${system.theme} == 'supergrafx' " extra="true"><pos>0.2552850 -0.0873720</pos></image><image name="cartridge_ID" if="${system.theme} == 'gamate' " extra="true"><pos>0.2551020 -0.0879370</pos></image><image name="cartridge_ID" if="${system.theme} == 'odyssey2' ||            ${system.theme} == 'videopacplus' " extra="true"><pos>0.2463880 -0.1087860</pos></image></customView>
 </theme>

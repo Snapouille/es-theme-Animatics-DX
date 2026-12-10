@@ -252,24 +252,36 @@
 	</text>
 		
 		
-	  <text name="systemInfoEx" ifSubset="InfoCustomView:detailed" extra="static">
+	  <text name="systemInfoEx" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 		 <text>{system:total} ${GamesNumber} • {system:gamesPlayed} ${NumberPlayed} • {system:favorites} ${GamesFavs}</text>
 		 <visible>{system:total} &gt; 0 ? 1 : 0</visible>
 	  </text>
 	  
-      <text name="systemInfoEx2" ifSubset="InfoCustomView:detailed" extra="static">
+      <text name="systemInfoEx2" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
          <text>${theme.mostplayed} {system:mostPlayed}</text>
          <opacity>0</opacity>
 		 <color>f9ffa1</color>
          <visible>{system:total} &gt; 0 ? 1 : 0</visible>
       </text>
 
-      <text name="systemInfoExNull" ifSubset="InfoCustomView:detailed" extra="static">
+      <text name="systemInfoExNull" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
          <text>0 ${GameNumber}</text>
          <visible>{system:total} == 0 ? 1 : 0</visible>
       </text>
 
-      <control name="systemInfoEx">
+
+	  <text name="systemInfoEx" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} == 'library' || ${system.theme} == 'screenshots'">
+		<text>Number of items : {system:total}</text>
+		<text lang="fr">Nombre d’éléments : {system:total}</text>
+		<text lang="de">Anzahl der Elemente : {system:total}</text>
+		<text lang="es">Número de elementos : {system:total}</text>
+		<text lang="it">Numero di elementi : {system:total}</text>
+		<text lang="pt">Número de elementos : {system:total}</text>
+		<visible>true</visible>
+		<opacity>1</opacity>
+	  </text>
+
+      <control name="systemInfoEx" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
          <storyboard repeat="forever">
             <animation property="opacity" from="1" to="0" begin="3000" duration="350" mode="easeOut" />
             <animation property="offsetY" to="-0.02" begin="3000" duration="350" mode="easeOut" />
@@ -278,7 +290,7 @@
          </storyboard>
       </control>
 
-      <control name="systemInfoEx2">
+      <control name="systemInfoEx2" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
          <storyboard repeat="forever">
             <animation property="opacity" from="0" to="1" begin="3000" duration="350" mode="easeIn" />
             <animation property="offsetY" from="0.02" begin="3000" duration="350" mode="easeOut" />
@@ -297,8 +309,8 @@
 	<video name="video-preview" ifSubset="video-preview:Show" extra="true">
 		<path>{random}</path>
 		<origin>0 0</origin>
-		<delay>3.1</delay> 
-		<effect>none</effect>
+		<delay>0.2</delay> 
+		<effect>fade</effect>
 		<zIndex>1800</zIndex>
 				
 		<roundCorners>0</roundCorners>

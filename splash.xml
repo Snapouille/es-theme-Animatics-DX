@@ -1,112 +1,30 @@
-<!--
-Theme: Animatix-DX for Retrobat / Batocera / Emuelec
-author: Snapouille
-license: creative commons CC-BY-NC-SA
-originally based on: "carbon"
--->
-
+<!-- Animatics-DX | Snapouille | CC-BY-NC-SA | based on carbon -->
 <theme>
-
-	<formatVersion>7</formatVersion>
-
-	<view name="splash">
-	
-		<text name="version" extra="true">
-			<text>V 2.62 - 2026 12 04</text>
-			<pos>0.02 0.951</pos>
-			<color>f4ff1a</color>
-			<fontPath>./art/fonts/ubuntu.ttf</fontPath>
-			<fontSize>0.0220</fontSize>
-			<alignment>left</alignment>
-			<zIndex>100</zIndex>
-		</text>
-		
-		<text name="contact" extra="true">
-			<text> | https://github.com/Snapouille/es-theme-Animatics-DX |</text>
-			<pos>0.145 0.951</pos>
-			<color>22e2f3</color>
-			<fontPath>./art/fonts/ubuntu.ttf</fontPath>
-			<fontSize>0.0220</fontSize>
-			<alignment>left</alignment>
-			<zIndex>100</zIndex>
-		</text>
-		
-		<text name="by" extra="true">
-			<origin>0 0</origin>
-			<pos>-0.02 0.945</pos>
-			<size>1 0.05</size>
-			<color>f4ff1a</color>
-			<fontPath>./art/fonts/ubuntu.ttf</fontPath>
-			<fontSize>0.026</fontSize>
-			<alignment>right</alignment>
-			<glowColor>00000035</glowColor>
-			<glowSize>1</glowSize>
-			<glowOffset>3 2</glowOffset>
-			<zIndex>60</zIndex>
-			<backgroundColor>ff000000</backgroundColor>
-			<text>by Snapouille</text>
-		</text>
-	
-		<splash name="splash">
-			<backgroundColor>303030FF</backgroundColor>
-		</splash>
-
-		<image name="background" extra="true">
-			<path>./art/divers/splash.png</path>
-			<zIndex>1</zIndex>
-		</image>
-
-		<image name="progressbar">
-				<origin>0 0</origin>
-				<pos>0.250 0.69</pos>
-				<size>0.5 0.04</size>
-		</image>
-
-		<image name="progressbar:active">
-				<color>009cff</color>
-				<colorEnd>f4ff1a</colorEnd>
-				<gradientType>horizontal</gradientType>
-		</image>
-	
-	
-		<!-- TOUT ENLEVER CAR SINON GROS ES_LOG.TXT !!! -->
-		<!-- je pense qu'on peut plus rien mettre dans le splash -->
-				<!-- <image name="logo-user" extra="static"> -->
-					<!-- <origin>0.5 0</origin> -->
-					<!-- <pos>0.5 0.341</pos> -->
-					<!-- <maxSize>0.222 0.222</maxSize> -->
-					<!-- <backgroundColor>ff000000</backgroundColor> -->
-					<!-- <linearSmooth>true</linearSmooth> -->
-					<!-- <zIndex>10</zIndex> -->
-				
-					 <!-- <path>./art/logo-user/${image.logo}</path> -->
-					 <!-- <path ifSubset="user-logo:none">${themePath}/art/divers/white.png</path> -->
-					 <!-- <path ifSubset="user-logo:custom">./your-logo.png</path> -->
-					 <!-- <path ifSubset="user-logo:custom">./../../../../your-logo.png</path>  -->
-					 <!-- <path ifSubset="user-logo:custom">./../your-logo.png</path> -->
-					 <!-- <path ifSubset="user-logo:custom">./your-logo.gif</path> -->
-					 <!-- <path ifSubset="user-logo:custom">./../../../../your-logo.gif</path>  -->
-					 <!-- <path ifSubset="user-logo:custom">./../your-logo.gif</path> -->
-					 
-					 <!-- <path ifSubset="user-logo:cheevos">./art/logo-user/retroachievements.png</path> -->
-					 
-					 <!-- <visible ifSubset="user-logo:none">false</visible> -->
-				<!-- </image> -->
-		
-		<!-- Recup de l'avatar RA sur le net -->
-		<!-- ATTENTION a l'ES_LOG qui s'affole !!!! -->
-		<!-- FONCTIONNE PAS POUR L'INSTANT, dernier test : Retrobat v6.2 et Batocera v39 -->
-		<!-- <webimage name="logo-user"  extra="static" if="{global.cheevos} == true" ifSubset="user-logo:cheevos"> -->
-         <!-- <path>https://media.retroachievements.org/UserPic/${global.cheevos.username}.png</path> -->
-			<!-- <zIndex>5000</zIndex> -->
-			<!-- <size>0.0239583 0.0425926</size>									 -->
-			<!-- <pos>0.9692708 0.9462963</pos>									 -->
-         <!-- <linearSmooth>true</linearSmooth> -->
-		<!-- </webimage>		 -->
-		
-		
-
-	</view>
-
-
+ <formatVersion>7</formatVersion>
+ <view name="splash">
+  <splash name="splash"><backgroundColor>000000FF</backgroundColor></splash>
+  <image name="background">
+   <path>./art/divers/splash-matrix-clean.png</path><origin>0.5 0.5</origin><pos>0.5 0.5</pos><size>1 1</size><linearSmooth>true</linearSmooth><zIndex>0</zIndex>
+  </image>
+  <image name="animatics-logo" extra="true">
+   <path>./art/divers/splash-logo.svg</path><origin>0.5 0.5</origin><pos>0.5 0.23</pos><maxSize>0.9108 0.21988</maxSize><zIndex>80</zIndex>
+  </image>
+  <image name="splash-figurines" extra="true">
+   <path>./art/divers/splash-figurines-reflect.png</path>
+   <origin>0.5 0.7101449275362319</origin>
+   <pos>0.5 0.62</pos>
+   <maxSize>0.55 0.278817</maxSize>
+   <linearSmooth>true</linearSmooth>
+   <zIndex>80</zIndex>
+  </image>
+  <image name="splash-footer" extra="true"><path>./art/divers/splash-footer.png</path><origin>0 0</origin><pos>0 0.875</pos><size>1 0.125</size><linearSmooth>true</linearSmooth><zIndex>70</zIndex></image>
+  <image name="progressbar"><origin>0 0</origin><pos>0.25 0.750</pos><size>0.5 0.03</size><color>252525FF</color><zIndex>85</zIndex></image>
+  <image name="progressbar:active"><color>009cff</color><colorEnd>f4ff1a</colorEnd><gradientType>horizontal</gradientType><zIndex>86</zIndex></image>
+  <text name="label"><pos>0 0.81</pos><color>f4ff1aFF</color><fontPath>./art/fonts/charge-vector.otf</fontPath><fontSize>0.0299</fontSize><alignment>center</alignment><zIndex>95</zIndex></text>
+  
+  <text name="version" extra="true"><text>V 3.00</text><pos>0.045 0.911</pos><size>0.15 0.044</size><color>f4ff1a</color><fontPath>./art/fonts/charge-vector.otf</fontPath><fontSize>0.034425</fontSize><alignment>left</alignment><zIndex>100</zIndex></text>
+ 
+ <text name="contact" extra="true"><text>https://github.com/Snapouille/es-theme-Animatics-DX</text><pos>0.045 0.955</pos><size>0.91 0.03</size><color>22e2f3</color><fontPath>./art/fonts/ubuntu.ttf</fontPath><fontSize>0.0225</fontSize><alignment>left</alignment><zIndex>100</zIndex></text>
+  <text name="by" extra="true"><text>by Snapouille</text><pos>0.65 0.955</pos><size>0.305 0.03</size><color>f4ff1a</color><fontPath>./art/fonts/charge-vector.otf</fontPath><fontSize>0.02025</fontSize><alignment>right</alignment><zIndex>100</zIndex></text>
+ </view>
 </theme>

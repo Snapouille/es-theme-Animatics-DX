@@ -2,12 +2,18 @@
 <formatVersion>7</formatVersion>
 <!-- German -->
 <variables lang="de">
+	<dx.aspect.recommended>16:9 empfohlen</dx.aspect.recommended>
+	<menu.section.general>Allgemein</menu.section.general>
+	<menu.section.system>Systemansicht</menu.section.system>
+	<menu.section.appearance>Erscheinungsbild</menu.section.appearance>
+	<menu.section.customization>Anpassung</menu.section.customization>
+	<custom.media>Benutzerdefinierte Medien</custom.media>
 
 <subset.region>Region</subset.region>
 <europe>Europa</europe>
 <usa>USA</usa>
 <japan>Japan</japan>
-<systemViewName>Systemansicht</systemViewName>
+<systemViewName>Systemansichtstyp</systemViewName>
 <systemBackgroundName>Hintergrund</systemBackgroundName>
 <systembackground.snap>Avatar-Animation</systembackground.snap>
 <systembackground.carboncontrol>Drahtgriffe</systembackground.carboncontrol>
@@ -73,7 +79,8 @@
 <mediumboxesview>Boxen - mittlere Größe</mediumboxesview>
 <smallboxesview>Boxen - Kleine Größe</smallboxesview>
 <gameNameboxesview>Boxen - Spielname</gameNameboxesview>
-<user.help>Hilfe für eigenes Logo und Spitznamen</user.help>
+<user.help>Anpassungsanleitung</user.help>
+	<help.profile>Logo und Spitzname</help.profile>
 <subset.frameColor>Rahmenfarbe</subset.frameColor>
 <subset.infoColor>Text- und Info-Farbe</subset.infoColor>
 <gamelistFont>Gameliste: Tippfehler</gamelistFont>
@@ -148,6 +155,11 @@
 <menu.spacer.gamelist>Gamelist-Optionen</menu.spacer.gamelist>
 <menu.spacer.info>Infobereich</menu.spacer.info>
 
+	<help.figurines>Figuren-Add-on</help.figurines>
+	<help.arcade>Arcade-Add-on</help.arcade>
+
+	<screenAspectRatio>Bildschirmformat</screenAspectRatio>
+	<screenRatioDetected>Erkannt</screenRatioDetected>
 </variables>
 
 </theme>

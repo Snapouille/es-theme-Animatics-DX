@@ -1,4 +1,4 @@
-﻿<theme>
+<theme>
 
 
 <view name="gamecarousel">
@@ -10,23 +10,48 @@
 	</image>
   
 	<image name="ecran_console" extra="static">
-		<size>0.4369792 0.462963</size>									
+		<size>0.4369792 0.462963</size>
+		<size ifSubset="aspect-ratio:21-9">0.332936533 0.462963</size>									
+		<size ifSubset="aspect-ratio:4-3">0.43697920 0.34722225</size>
+		<size ifSubset="aspect-ratio:16-10">0.43697916 0.4166667</size>
 		<pos>0.4941146 0.6259259</pos>									
 		<pos ifHelpPrompts="false">0.4941146 0.6759259</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.46911460 0.68379628</pos>									
+	<pos ifSubset="aspect-ratio:16-10">0.4841146 0.64907405</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.46911460 0.73379627</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4841146 0.69907405</pos>
 	</image>
   
 	<video name="md_video">
-		<pos>0.5081771 0.6115741</pos>		
+		<pos>0.5081771 0.6115741</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.504828886 0.6115741</pos>		
 		<pos ifHelpPrompts="false">0.5081771 0.6615741</pos>
-		<size>0.2203125 0.2527778</size>									
-	</video>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.504828886 0.6615741</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.48317710 0.67303243</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4981771 0.63615743</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.48317710 0.72303243</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4981771 0.68615743</pos>
+		<size>0.2203125 0.2527778</size>
+		<size ifSubset="aspect-ratio:21-9">0.167857143 0.2527778</size>									
+	<size ifSubset="aspect-ratio:4-3">0.22031250 0.18958335</size>
+	<size ifSubset="aspect-ratio:16-10">0.22031248 0.22750002</size>
+		</video>
   
 	<!-- fond noir de l'écran -->
 	<image name="black_bg" extra="true">
-		<size>0.2203125 0.2527778</size>																
-		<pos>0.5081771 0.6115741</pos>	
+		<size>0.2203125 0.2527778</size>
+		<size ifSubset="aspect-ratio:21-9">0.167857143 0.2527778</size>																
+		<size ifSubset="aspect-ratio:4-3">0.22031250 0.18958335</size>
+		<size ifSubset="aspect-ratio:16-10">0.22031248 0.22750002</size>
+		<pos>0.5081771 0.6115741</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.504828886 0.6115741</pos>	
 		<pos ifHelpPrompts="false">0.5081771 0.6615741</pos>
-	</image>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.504828886 0.6615741</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.48317710 0.67303243</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.4981771 0.63615743</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.48317710 0.72303243</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4981771 0.68615743</pos>
+		</image>
 	
 </view>
 
@@ -39,28 +64,62 @@
 	</image>
   
 	<image name="ecran_console" extra="static">
-		<size>0.4369792 0.462963</size>									
-		<pos>0.4941146 0.6259259</pos>									
+		<size>0.4369792 0.462963</size>
+		<size ifSubset="aspect-ratio:4-3">0.43697920 0.34722225</size>
+		<size ifSubset="aspect-ratio:16-10">0.43697916 0.4166667</size>
+		<size ifSubset="aspect-ratio:21-9">0.332936533 0.462963</size>									
+		<pos>0.4941146 0.6259259</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.46911460 0.68379628</pos>									
+		<pos ifSubset="aspect-ratio:16-10">0.4841146 0.64907405</pos>
 		<pos ifHelpPrompts="false">0.4941146 0.6759259</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.46911460 0.73379627</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4841146 0.69907405</pos>
 	</image>
   
 	<image name="preview_titleshots_collector">
-		<pos>0.5081771 0.6115741</pos>		
+		<pos>0.5081771 0.6115741</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.48317710 0.67303243</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4981771 0.63615743</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.504828886 0.6115741</pos>		
 		<pos ifHelpPrompts="false">0.5081771 0.6615741</pos>
-		<size>0.2203125 0.2527778</size>									
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.48317710 0.72303243</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4981771 0.68615743</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.504828886 0.6615741</pos>
+		<size>0.2203125 0.2527778</size>
+		<size ifSubset="aspect-ratio:4-3">0.22031250 0.18958335</size>
+		<size ifSubset="aspect-ratio:16-10">0.2203125 0.22750002</size>
+		<size ifSubset="aspect-ratio:21-9">0.167857143 0.2527778</size>									
 	</image>
 	
 <video name="preview_video_collector">
-		<pos>0.5081771 0.6115741</pos>		
+		<pos>0.5081771 0.6115741</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.48317710 0.67303243</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4981771 0.63615743</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.504828886 0.6115741</pos>		
 		<pos ifHelpPrompts="false">0.5081771 0.6615741</pos>
-		<size>0.2203125 0.2527778</size>									
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.48317710 0.72303243</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4981771 0.68615743</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.504828886 0.6615741</pos>
+		<size>0.2203125 0.2527778</size>
+		<size ifSubset="aspect-ratio:4-3">0.22031250 0.18958335</size>
+		<size ifSubset="aspect-ratio:16-10">0.22031248 0.22750002</size>
+		<size ifSubset="aspect-ratio:21-9">0.167857143 0.2527778</size>									
 	</video>
   
 	<!-- fond noir de l'écran -->
 	<image name="black_bg" extra="true">
-		<size>0.2203125 0.2527778</size>																
-		<pos>0.5081771 0.6115741</pos>	
+		<size>0.2203125 0.2527778</size>
+		<size ifSubset="aspect-ratio:4-3">0.22031250 0.18958335</size>
+		<size ifSubset="aspect-ratio:16-10">0.22031248 0.22750002</size>
+		<size ifSubset="aspect-ratio:21-9">0.167857143 0.2527778</size>																
+		<pos>0.5081771 0.6115741</pos>
+		<pos ifSubset="aspect-ratio:4-3">0.48317710 0.67303243</pos>
+		<pos ifSubset="aspect-ratio:16-10">0.4981771 0.63615743</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.504828886 0.6115741</pos>	
 		<pos ifHelpPrompts="false">0.5081771 0.6615741</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.48317710 0.72303243</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.4981771 0.68615743</pos>
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.504828886 0.6615741</pos>
 	</image>
 	
 </customView>  
@@ -78,9 +137,18 @@
   
 		<image name="ecran_console" extra="static">
 			<origin>0.5 0.5</origin>									
-			<size>0.4369792 0.462963</size>									
-			<pos>0.6940104 0.4268519</pos>	
+			<size>0.4369792 0.462963</size>
+			<size ifSubset="aspect-ratio:4-3">0.4369792 0.3472223</size>
+			<size ifSubset="aspect-ratio:16-10">0.4369792 0.4166667</size>
+			<size ifSubset="aspect-ratio:21-9">0.3329365 0.462963</size>									
+			<pos>0.6940104 0.4268519</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.6940104 0.4268519</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.6940104 0.4268519</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6940104 0.4268519</pos>	
 		    <pos ifHelpPrompts="false">0.6940104 0.4468519</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.6940104 0.4468519</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.6940104 0.4468519</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.6940104 0.4468519</pos>
 			<scale>1</scale>
 			<opacity>1</opacity>
 			<color>FFFFFF</color>
@@ -88,17 +156,47 @@
 			
 				<storyboard event="open">
 					<animation property="size" to="0.39375 0.4166667" begin="1200" duration="200" mode="linear"/>
-					<animation property="offsetX" to="0.04"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+					<animation property="size" to="0.3329365 0.462963" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="0" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
-				<storyboard event="activate">
+				<storyboard event="open" ifSubset="aspect-ratio:16-10">
+					<animation property="size" to="0.3937500 0.3750000" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:4-3">
+					<animation property="size" to="0.3937500 0.3125000" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate">
 					<animation property="size" to="0.39375 0.4166667" begin="1200" duration="200" mode="linear"/>
-					<animation property="offsetX" to="0.04"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+					<animation property="size" to="0.3329365 0.462963" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="0" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
-				<storyboard event="deactivate">
+				<storyboard event="activate" ifSubset="aspect-ratio:16-10">
+					<animation property="size" to="0.3937500 0.3750000" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:4-3">
+					<animation property="size" to="0.3937500 0.3125000" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="deactivate">
 						<animation property="opacity" to="0" duration="1" mode="linear"/>
 				</storyboard>
 			
@@ -110,27 +208,72 @@
   
 		<video name="md_video">
 			<origin>0.5 0.5</origin>									
-			<size>0.2208333 0.2537037</size>									
-			<pos>0.7078125 0.412037</pos>	
+			<size>0.2208333 0.2537037</size>
+			<size ifSubset="aspect-ratio:4-3">0.2208333 0.1902778</size>
+			<size ifSubset="aspect-ratio:16-10">0.2208333 0.2283333</size>
+			<size ifSubset="aspect-ratio:21-9">0.1682539 0.2537037</size>									
+			<pos>0.7078125 0.412037</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.7078125 0.4157407</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.7078125 0.4135185</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7045263 0.412037</pos>	
 		    <pos ifHelpPrompts="false">0.7078125 0.432037</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.7078125 0.4357407</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.7078125 0.4335185</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.7045263 0.432037</pos>
 
 			<zIndex>32</zIndex>
 		  
 				<storyboard event="open">
 					<animation property="size" to="0.1989583 0.2287037" begin="1200" duration="200" mode="linear"/>
-					<animation property="offsetX" to="0.04"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 					<animation property="scale" to="0.9" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+					<animation property="size" to="0.1682539 0.2537037" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="scale" to="1" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
-				<storyboard event="activate">
+				<storyboard event="open" ifSubset="aspect-ratio:16-10">
+					<animation property="size" to="0.1989583 0.2058333" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+					<animation property="scale" to="0.9" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:4-3">
+					<animation property="size" to="0.1989583 0.1715278" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+					<animation property="scale" to="0.9" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate">
 					<animation property="size" to="0.1989583 0.2287037" begin="1200" duration="200" mode="linear"/>
-					<animation property="offsetX" to="0.04"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 					<animation property="scale" to="0.9" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+					<animation property="size" to="0.1682539 0.2537037" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="scale" to="1" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
-				<storyboard event="deactivate">
+				<storyboard event="activate" ifSubset="aspect-ratio:16-10">
+					<animation property="size" to="0.1989583 0.2058333" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+					<animation property="scale" to="0.9" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:4-3">
+					<animation property="size" to="0.1989583 0.1715278" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+					<animation property="scale" to="0.9" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="deactivate">
 						<animation property="opacity" to="0" duration="1" mode="linear"/>
 				</storyboard>
 		  
@@ -139,33 +282,74 @@
 		<!-- fond noir de l'écran -->
 		<image name="black_bg">
 			<origin>0.5 0.5</origin>									
-			<size>0.2208333 0.2537037</size>									
+			<size>0.2208333 0.2537037</size>
+			<size ifSubset="aspect-ratio:4-3">0.2208333 0.1902778</size>
+			<size ifSubset="aspect-ratio:16-10">0.2208333 0.2283333</size>
+			<size ifSubset="aspect-ratio:21-9">0.1682539 0.2537037</size>									
 			<pos>0.7078125 0.412037</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.7078125 0.4157407</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.7078125 0.4135185</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7045263 0.412037</pos>
 		    <pos ifHelpPrompts="false">0.7078125 0.432037</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.7078125 0.4357407</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.7078125 0.4335185</pos>
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:21-9">0.7045263 0.432037</pos>
 		  
 				<storyboard event="open">
 					<animation property="size" to="0.1989583 0.2287037" begin="1200" duration="200" mode="linear"/>
-					<animation property="offsetX" to="0.04"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+					<animation property="size" to="0.1682539 0.2537037" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="0" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
-				<storyboard event="activate">
+				<storyboard event="open" ifSubset="aspect-ratio:16-10">
+					<animation property="size" to="0.1989583 0.2058333" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:4-3">
+					<animation property="size" to="0.1989583 0.1715278" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate">
 					<animation property="size" to="0.1989583 0.2287037" begin="1200" duration="200" mode="linear"/>
-					<animation property="offsetX" to="0.04"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+					<animation property="size" to="0.1682539 0.2537037" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="0" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
-				<storyboard event="deactivate">
+				<storyboard event="activate" ifSubset="aspect-ratio:16-10">
+					<animation property="size" to="0.1989583 0.2058333" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:4-3">
+					<animation property="size" to="0.1989583 0.1715278" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.04" begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetY" to="-0.005" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="deactivate">
 						<animation property="opacity" to="0" duration="1" mode="linear"/>
 				</storyboard>
 		</image>
   
   
   
-	<image name="md_thumbnail">
+	<image extra="true" name="dx_legendary_boxfront">
 		<origin>0.40 0.50</origin>
 		<pos>0.368 0.33</pos> 
 		<maxSize>0.235 0.54</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.235 0.4050000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.235 0.4860000</maxSize>
 		<scale>0.55</scale>
 		<zIndex>100</zIndex>
 		<roundCorners>0.01</roundCorners>

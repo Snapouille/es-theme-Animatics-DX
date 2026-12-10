@@ -1,0 +1,1250 @@
+<theme>
+  <formatVersion>7</formatVersion>
+  <variables>
+    <figurama.playersLabel>Number of players:</figurama.playersLabel>
+  </variables>
+  <variables lang="fr">
+    <figurama.playersLabel>Nombre de joueurs :</figurama.playersLabel>
+  </variables>
+  <variables lang="de">
+    <figurama.playersLabel>Spieleranzahl:</figurama.playersLabel>
+  </variables>
+  <variables lang="es">
+    <figurama.playersLabel>Número de jugadores:</figurama.playersLabel>
+  </variables>
+  <variables lang="it">
+    <figurama.playersLabel>Numero di giocatori:</figurama.playersLabel>
+  </variables>
+  <variables lang="pt">
+    <figurama.playersLabel>Número de jogadores:</figurama.playersLabel>
+  </variables>
+  <variables lang="ja">
+    <figurama.playersLabel>プレイヤー数：</figurama.playersLabel>
+  </variables>
+  <variables lang="nl">
+    <figurama.playersLabel>Aantal spelers:</figurama.playersLabel>
+  </variables>
+  <variables lang="pl">
+    <figurama.playersLabel>Liczba graczy:</figurama.playersLabel>
+  </variables>
+  <variables lang="ru">
+    <figurama.playersLabel>Количество игроков:</figurama.playersLabel>
+  </variables>
+  <customView name="figurama" inherits="detailed" displayName="Figurama">
+    <image name="overlay_fixe">
+      <visible>false</visible>
+    </image>
+    <image name="overlay_fanart_fixe">
+      <visible>false</visible>
+    </image>
+    <image name="overlay_fanart">
+      <visible>false</visible>
+    </image>
+    <image name="overlay_gamelist">
+      <visible>false</visible>
+    </image>
+    <image name="triangle-rvgm-haut">
+      <visible>false</visible>
+    </image>
+    <image name="triangle-rvgm-bas">
+      <visible>false</visible>
+    </image>
+    <helpsystem name="help">
+      <visible>false</visible>
+    </helpsystem>
+    <text name="md_description">
+      <visible>false</visible>
+    </text>
+    <image name="logo">
+      <visible>false</visible>
+    </image>
+    <image name="md_image">
+      <visible>false</visible>
+    </image>
+    <video name="md_video">
+      <visible>false</visible>
+    </video>
+    <image name="md_image_new">
+      <visible>false</visible>
+    </image>
+    <video name="md_video_new">
+      <visible>false</visible>
+    </video>
+    <image name="thumbnail_ID">
+      <visible>false</visible>
+    </image>
+    <image name="boxback_ID">
+      <visible>false</visible>
+    </image>
+    <image name="rvgm-playcount-icon">
+      <visible>false</visible>
+    </image>
+    <image name="rvgm-date-icon">
+      <visible>false</visible>
+    </image>
+    <image name="rvgm-developer-icon">
+      <visible>false</visible>
+    </image>
+    <image name="rvgm-publisher-icon">
+      <visible>false</visible>
+    </image>
+    <image name="rvgm-genre-icon">
+      <visible>false</visible>
+    </image>
+    <image name="rvgm-lastplayed-icon">
+      <visible>false</visible>
+    </image>
+    <image name="rvgm-gametime-icon">
+      <visible>false</visible>
+    </image>
+    <image name="icon-pads">
+      <visible>false</visible>
+    </image>
+    <text name="md_developer">
+      <visible>false</visible>
+    </text>
+    <text name="md_publisher">
+      <visible>false</visible>
+    </text>
+    <text name="md_genre">
+      <visible>false</visible>
+    </text>
+    <text name="md_playcount">
+      <visible>false</visible>
+    </text>
+    <text name="md_gametime">
+      <visible>false</visible>
+    </text>
+    <datetime name="md_releasedate">
+      <visible>false</visible>
+    </datetime>
+    <datetime name="md_lastplayed">
+      <visible>false</visible>
+    </datetime>
+    <text name="md_players">
+      <visible>false</visible>
+    </text>
+    <rating name="md_rating">
+      <visible>false</visible>
+    </rating>
+    <image name="md_flag">
+      <visible>false</visible>
+    </image>
+    <image name="md_manual">
+      <visible>false</visible>
+    </image>
+    <image name="md_nomanual">
+      <visible>false</visible>
+    </image>
+    <image name="ghost_manual">
+      <visible>false</visible>
+    </image>
+    <image name="md_savestate">
+      <visible>false</visible>
+    </image>
+    <image name="md_nosavestate">
+      <visible>false</visible>
+    </image>
+    <image name="ghost_savestate">
+      <visible>false</visible>
+    </image>
+    <image name="md_kidgame">
+      <visible>false</visible>
+    </image>
+    <image name="md_notkidgame">
+      <visible>false</visible>
+    </image>
+    <image name="ghost_kidgame">
+      <visible>false</visible>
+    </image>
+    <image name="md_map">
+      <visible>false</visible>
+    </image>
+    <image name="md_nomap">
+      <visible>false</visible>
+    </image>
+    <image name="ghost_md_map">
+      <visible>false</visible>
+    </image>
+    <image name="md_cheevos">
+      <visible>false</visible>
+    </image>
+    <image name="md_notcheevos">
+      <visible>false</visible>
+    </image>
+    <image name="ghost_cheevos">
+      <visible>false</visible>
+    </image>
+    <image name="md_hidden">
+      <visible>false</visible>
+    </image>
+    <image name="ghost_hidden">
+      <visible>false</visible>
+    </image>
+    <image name="controller2">
+      <visible>false</visible>
+    </image>
+    <image name="md_marquee">
+      <visible>false</visible>
+    </image>
+    <image name="bg-infos">
+      <visible>false</visible>
+    </image>
+    <image name="border-info-top">
+      <visible>false</visible>
+    </image>
+    <image name="border-info-bottom">
+      <visible>false</visible>
+    </image>
+    <image name="border-info-left">
+      <visible>false</visible>
+    </image>
+    <image name="border-info-right">
+      <visible>false</visible>
+    </image>
+    <screenshader name="bg-infos-blur">
+      <visible>false</visible>
+    </screenshader>
+    <image name="frame_barreAnim">
+      <visible>false</visible>
+    </image>
+    <image name="logo">
+      <visible>false</visible>
+    </image>
+    <text name="folderpath">
+      <visible>false</visible>
+    </text>
+    <image name="fg_dim" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0 0</pos>
+      <size>1 1</size>
+      <zIndex>5</zIndex>
+      <gradientType>vertical</gradientType>
+      <color>000000</color>
+      <colorEnd>000000</colorEnd>
+      <opacity>0.84</opacity>
+      <opacity ifSubset="fanartOpacity:100 %">1</opacity>
+      <opacity ifSubset="fanartOpacity:90 %">0.9</opacity>
+      <opacity ifSubset="fanartOpacity:80 %">0.8</opacity>
+      <opacity ifSubset="fanartOpacity:70 %">0.7</opacity>
+      <opacity ifSubset="fanartOpacity:60 %">0.6</opacity>
+      <opacity ifSubset="fanartOpacity:50 %">0.5</opacity>
+      <opacity ifSubset="fanartOpacity:40 %">0.4</opacity>
+      <opacity ifSubset="fanartOpacity:30 %">0.3</opacity>
+      <opacity ifSubset="fanartOpacity:20 %">0.2</opacity>
+      <opacity ifSubset="fanartOpacity:10 %">0.1</opacity>
+      <opacity ifSubset="fanartOpacity:0 %">0</opacity>
+      <opacity ifSubset="fanartOpacity:auto">0.84</opacity>
+    </image>
+    <image name="fg_list_panel" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.735000 0.03388889</pos>
+      <size>0.250000 0.572000</size>
+      <size ifHelpPrompts="false">0.250000 0.60459259</size>
+      <zIndex>10</zIndex>
+      <gradientType>vertical</gradientType>
+      <color>313131</color>
+      <colorEnd>1C1C1C</colorEnd>
+      <opacity ifSubset="gamelistOpacity:100 %">1</opacity>
+      <opacity ifSubset="gamelistOpacity:90 %">0.9</opacity>
+      <opacity ifSubset="gamelistOpacity:80 %">0.8</opacity>
+      <opacity ifSubset="gamelistOpacity:70 %">0.7</opacity>
+      <opacity ifSubset="gamelistOpacity:60 %">0.6</opacity>
+      <opacity ifSubset="gamelistOpacity:50 %">0.5</opacity>
+      <opacity ifSubset="gamelistOpacity:40 %">0.4</opacity>
+      <opacity ifSubset="gamelistOpacity:30 %">0.3</opacity>
+      <opacity ifSubset="gamelistOpacity:20 %">0.2</opacity>
+      <opacity ifSubset="gamelistOpacity:10 %">0.1</opacity>
+      <opacity ifSubset="gamelistOpacity:auto">0.8</opacity>
+      <color ifSubset="gamelistColor:Black">121212</color>
+      <colorEnd ifSubset="gamelistColor:Black">000000</colorEnd>
+      <color ifSubset="gamelistColor:Anthracite">313131</color>
+      <colorEnd ifSubset="gamelistColor:Anthracite">1C1C1C</colorEnd>
+      <color ifSubset="gamelistColor:Slate Grey">3C444C</color>
+      <colorEnd ifSubset="gamelistColor:Slate Grey">272F37</colorEnd>
+      <color ifSubset="gamelistColor:Midnight Blue">222E3A</color>
+      <colorEnd ifSubset="gamelistColor:Midnight Blue">0F1B27</colorEnd>
+      <color ifSubset="gamelistColor:Petrol Blue">223F43</color>
+      <colorEnd ifSubset="gamelistColor:Petrol Blue">0F2B2F</colorEnd>
+      <color ifSubset="gamelistColor:Graphite Brown">3C3531</color>
+      <colorEnd ifSubset="gamelistColor:Graphite Brown">27201C</colorEnd>
+      <color ifSubset="gamelistColor:Forest Green">2E3E35</color>
+      <colorEnd ifSubset="gamelistColor:Forest Green">1A2A21</colorEnd>
+      <color ifSubset="gamelistColor:Dark Burgundy">443138</color>
+      <colorEnd ifSubset="gamelistColor:Dark Burgundy">2F1C23</colorEnd>
+      <color ifSubset="gamelistColor:auto">313131</color>
+      <colorEnd ifSubset="gamelistColor:auto">1C1C1C</colorEnd>
+    </image>
+    <image name="fg_list_line" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.735000 0.03388889</pos>
+      <size>0.001500 0.572000</size>
+      <size ifHelpPrompts="false">0.001500 0.60459259</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+    <image name="fg_video_border" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.02196925 0.18964789</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.07478175 0.18964789</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.05634425 0.18964789</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.04251612 0.18964789</pos>
+      <pos if="${system.theme} == 'gamegear'">0.07963372 0.18964789</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.02473711 0.18964789</pos>
+      <size>0.29243750 0.29822222</size>
+      <size if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.18681250 0.29822222</size>
+      <size if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.22368750 0.29822222</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.25134375 0.29822222</size>
+      <size if="${system.theme} == 'gamegear'">0.17710855 0.29822222</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.28690179 0.29822222</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+      <pos ifSubset="aspect-ratio:21-9">0.05852369 0.18964789</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.09813306 0.18964789</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.08430494 0.18964789</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.07393384 0.18964789</pos>
+      <pos if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.10177204 0.18964789</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.06059958 0.18964789</pos>
+      <size ifSubset="aspect-ratio:21-9">0.21932813 0.29822222</size>
+      <size if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.14010937 0.29822222</size>
+      <size if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.16776563 0.29822222</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.18850781 0.29822222</size>
+      <size if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.13283141 0.29822222</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.21517634 0.29822222</size>
+    </image>
+    <image name="fg_video_bg" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.023187 0.191259</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.07599950 0.19125900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.05756200 0.19125900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.04373387 0.19125900</pos>
+      <pos if="${system.theme} == 'gamegear'">0.08085147 0.19125900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.02595486 0.19125900</pos>
+      <size>0.29 0.295</size>
+      <size if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.18437500 0.29500000</size>
+      <size if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.22125000 0.29500000</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.24890625 0.29500000</size>
+      <size if="${system.theme} == 'gamegear'">0.17467105 0.29500000</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.28446429 0.29500000</size>
+      <color>000000</color>
+      <zIndex>13</zIndex>
+      <pos ifSubset="aspect-ratio:21-9">0.05943700 0.19125900</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.09904637 0.19125900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.08521825 0.19125900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.07484715 0.19125900</pos>
+      <pos if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.10268535 0.19125900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.06151289 0.19125900</pos>
+      <size ifSubset="aspect-ratio:21-9">0.21750000 0.29500000</size>
+      <size if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.13828125 0.29500000</size>
+      <size if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.16593750 0.29500000</size>
+      <size if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.18667969 0.29500000</size>
+      <size if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.13100329 0.29500000</size>
+      <size if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.21334822 0.29500000</size>
+    </image>
+    <textlist name="gamelist" extra="true">
+      <lines>11</lines>
+      <lines ifSubset="gamelistLines:9">9</lines>
+      <origin>0.5 0.5</origin>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <selectorColor>${centerFadeColor}</selectorColor>
+      <selectedColor>FFFFFF</selectedColor>
+      <primaryColor>CCCCCC</primaryColor>
+      <secondaryColor>FFFFFF</secondaryColor>
+      <zIndex>1501</zIndex>
+      <pos>0.860000 0.31988889</pos>
+      <pos ifHelpPrompts="false">0.860000 0.33618518</pos>
+      <size>0.230000 0.532000</size>
+      <size ifHelpPrompts="false">0.230000 0.56459259</size>
+      <fontSize>0.024</fontSize>
+      <fontPath ifSubset="gamelistFont:ubuntu">${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontPath ifSubset="gamelistFont:ubuntu-bold">${themePath}/art/fonts/ubuntu-bold.ttf</fontPath>
+      <fontPath ifSubset="gamelistFont:charge-vector">${themePath}/art/fonts/charge-vector.otf</fontPath>
+      <fontPath ifSubset="gamelistFont:barlow">${themePath}/art/fonts/BarlowCondensed-Regular.ttf</fontPath>
+      <fontPath ifSubset="gamelistFont:flatwheat">${themePath}/art/fonts/flatwheat.ttf</fontPath>
+      <fontPath ifSubset="gamelistFont:auto">${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize ifSubset="gamelistFontSize:0.017">0.017</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.018">0.018</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.019">0.019</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.020">0.020</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.021">0.021</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.022">0.022</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.023">0.023</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.024">0.024</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.025">0.025</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.026">0.026</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.027">0.027</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.028">0.028</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.029">0.029</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.030">0.030</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.031">0.031</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.032">0.032</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.033">0.033</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.034">0.034</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.035">0.035</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.036">0.036</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.037">0.037</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.038">0.038</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.039">0.039</fontSize>
+      <fontSize ifSubset="gamelistFontSize:0.040">0.040</fontSize>
+      <fontSize ifSubset="gamelistFontSize:auto">0.024</fontSize>
+      <lines ifSubset="gamelistLines:11">11</lines>
+      <lines ifSubset="gamelistLines:13">13</lines>
+      <lines ifSubset="gamelistLines:15">15</lines>
+      <lines ifSubset="gamelistLines:17">17</lines>
+      <lines ifSubset="gamelistLines:19">19</lines>
+      <lines ifSubset="gamelistLines:21">21</lines>
+      <lines ifSubset="gamelistLines:23">23</lines>
+      <lines ifSubset="gamelistLines:25">25</lines>
+      <lines ifSubset="gamelistLines:27">27</lines>
+      <lines ifSubset="gamelistLines:auto">11</lines>
+    </textlist>
+    <text name="fg_system" extra="true">
+      <text>{game:system:theme}</text>
+      <origin>0 0</origin>
+      <pos>0.03 0.045</pos>
+      <size>0.29 0.035</size>
+      <fontPath>${themePath}/art/fonts/flatwheat.ttf</fontPath>
+      <fontSize>0.023</fontSize>
+      <color>${frameColor}</color>
+      <alignment>left</alignment>
+      <singleLineScroll>true</singleLineScroll>
+      <zIndex>60</zIndex>
+      <visible>false</visible>
+    </text>
+    <text name="fg_title" extra="true">
+      <text>{game:name}</text>
+      <origin>0.5 0.5</origin>
+      <fontPath>${themePath}/art/fonts/flatwheat.ttf</fontPath>
+      <color>${infoColor}</color>
+      <alignment>center</alignment>
+      <singleLineScroll>true</singleLineScroll>
+      <zIndex>60</zIndex>
+      <pos>0.53 0.075</pos>
+      <size>0.355 0.10</size>
+      <fontSize>0.025</fontSize>
+      <visible>!exists({game:marquee})</visible>
+    </text>
+    <image name="fg_snapshot" extra="true">
+      <path>{game:image}</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.168187 0.338759</pos>
+      <maxSize>0.29 0.295</maxSize>
+      <maxSize if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.18437500 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.22125000 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.24890625 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'gamegear'">0.17467105 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.28446429 0.29500000</maxSize>
+      <zIndex>14</zIndex>
+      <linearSmooth>true</linearSmooth>
+    </image>
+    <video name="fg_video" extra="true">
+      <path>{game:video}</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.168187 0.338759</pos>
+      <maxSize>0.29 0.295</maxSize>
+      <maxSize if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.18437500 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.22125000 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.24890625 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'gamegear'">0.17467105 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.28446429 0.29500000</maxSize>
+      <delay>1.4</delay>
+      <effect>none</effect>
+      <zIndex>15</zIndex>
+      <maxSize ifSubset="aspect-ratio:21-9">0.21750000 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.13828125 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.16593750 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.18667969 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.13100329 0.29500000</maxSize>
+      <maxSize if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.21334822 0.29500000</maxSize>
+    </video>
+    <image name="fg_box" extra="true">
+      <path>firstfile({game:boxart},{game:thumbnail})</path>
+      <origin>0.5 0.5</origin>
+      <linearSmooth>true</linearSmooth>
+      <zIndex>30</zIndex>
+      <path ifSubset="boxfrontDisplay:2d">{game:thumbnail}</path>
+      <pos>0.077188 0.74142593</pos>
+      <maxSize>0.105 0.29</maxSize>
+      <maxSize ifSubset="aspect-ratio:21-9">0.12390000 0.34220000</maxSize>
+    </image>
+    <datetime name="md_releasedate">
+      <origin>0 0</origin>
+      <pos>0.19 0.59</pos>
+      <size>0.135 0.045</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.021</fontSize>
+      <alignment>left</alignment>
+      <zIndex>60</zIndex>
+      <visible>false</visible>
+    </datetime>
+    <text name="md_genre">
+      <origin>0 0</origin>
+      <pos>0.19 0.65</pos>
+      <size>0.135 0.045</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.021</fontSize>
+      <alignment>left</alignment>
+      <zIndex>60</zIndex>
+      <visible>false</visible>
+    </text>
+    <text name="md_publisher">
+      <origin>0 0</origin>
+      <pos>0.19 0.71</pos>
+      <size>0.135 0.045</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.021</fontSize>
+      <alignment>left</alignment>
+      <zIndex>60</zIndex>
+      <visible>false</visible>
+    </text>
+    <text name="md_gametime">
+      <origin>0 0</origin>
+      <pos>0.19 0.83</pos>
+      <size>0.135 0.045</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.021</fontSize>
+      <alignment>left</alignment>
+      <zIndex>60</zIndex>
+      <visible>false</visible>
+    </text>
+    <text name="fg_time_label" extra="true">
+      <text>${theme.gameTimeLabel}</text>
+      <origin>0 0</origin>
+      <pos>0.19 0.79</pos>
+      <size>0.135 0.035</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.018</fontSize>
+      <color>${infoColor}</color>
+      <alignment>left</alignment>
+      <singleLineScroll>true</singleLineScroll>
+      <zIndex>60</zIndex>
+      <visible>false</visible>
+    </text>
+    <image name="fg_figurine" extra="true">
+      <linearSmooth>true</linearSmooth>
+      <zIndex>40</zIndex>
+      <path>firstfile(
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/gameName/" + lower(${fig_name}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/family/" + lower(${fig_family}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/manual-override/" + lower(${fig_family}) + ".png")
+	</path>
+      <path ifSubset="customMedia:yes">firstfile(
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/gameName/" + lower(${fig_name}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/family/" + lower(${fig_family}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/manual-override/" + lower(${fig_family}) + ".png")
+	</path>
+      <origin>0.5 1</origin>
+      <pos>0.53 0.94</pos>
+      <maxSize>0.355 0.765</maxSize>
+      <pos ifHelpPrompts="false">0.53 0.97</pos>
+      <maxSize ifHelpPrompts="false">0.355 0.80</maxSize>
+      <x>0.53</x>
+      <y>0.94</y>
+      <y ifHelpPrompts="false">0.97</y>
+    </image>
+    <image name="logo" extra="true">
+      <visible>true</visible>
+      <origin>0 0.5</origin>
+      <pos>0.03 0.065</pos>
+      <maxSize>0.22 0.095</maxSize>
+      <scale>1</scale>
+      <offsetX>0</offsetX>
+      <zIndex>65</zIndex>
+      <storyboard/>
+    </image>
+    <image name="fg_stats_panel" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.147000 0.526889</pos>
+      <size>0.176 0.405</size>
+      <color>101010ed</color>
+      <zIndex>20</zIndex>
+    </image>
+    <image name="fg_stats_top" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.147000 0.526889</pos>
+      <size>0.176 0.0015</size>
+      <color>${frameColor}</color>
+      <zIndex>21</zIndex>
+    </image>
+    <image name="fg_stats_bottom" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.147000 0.929889</pos>
+      <size>0.176 0.0015</size>
+      <color>${frameColor}</color>
+      <zIndex>21</zIndex>
+    </image>
+    <image name="publisher_logo" extra="true">
+      <origin>0.5 0.5</origin>
+      <pos>0.23500000 0.55874086</pos>
+      <x>0.235</x>
+      <y>0.55874086</y>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <maxSize>0.12 0.045</maxSize>
+      <storyboard event="open"/>
+      <storyboard event="activate"/>
+      <storyboard event="deactivate"/>
+      <storyboard event="activateNext"/>
+      <storyboard event="activatePrev"/>
+    </image>
+    <text name="publisher_text" extra="true">
+      <origin>0.5 0.5</origin>
+      <pos>0.23500000 0.55874086</pos>
+      <x>0.235</x>
+      <y>0.55874086</y>
+      <offsetX>0</offsetX>
+      <offsetY>0</offsetY>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <size>0.16 0.035</size>
+      <alignment>center</alignment>
+      <fontSize>0.018</fontSize>
+      <color>${dataColor}</color>
+      <storyboard event="open"/>
+      <storyboard event="activate"/>
+      <storyboard event="deactivate"/>
+      <storyboard event="activateNext"/>
+      <storyboard event="activatePrev"/>
+    </text>
+    <datetime name="md_releasedate">
+      <visible>true</visible>
+      <origin>0 0</origin>
+      <pos>0.154000 0.591889</pos>
+      <x>0.154</x>
+      <y>0.591889</y>
+      <size>0.075 0.032</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.018</fontSize>
+      <color>${dataColor}</color>
+      <alignment>left</alignment>
+      <forceUppercase>0</forceUppercase>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <format>%Y</format>
+    </datetime>
+    <text name="md_genre">
+      <visible>true</visible>
+      <origin>0 0</origin>
+      <pos>0.154000 0.638889</pos>
+      <x>0.154</x>
+      <y>0.638889</y>
+      <size>0.162 0.032</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.018</fontSize>
+      <color>${dataColor}</color>
+      <alignment>left</alignment>
+      <forceUppercase>0</forceUppercase>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <singleLineScroll>true</singleLineScroll>
+    </text>
+    <text name="md_developer">
+      <visible>true</visible>
+      <origin>0 0</origin>
+      <pos>0.154000 0.675889</pos>
+      <x>0.154</x>
+      <y>0.675889</y>
+      <size>0.162 0.032</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.018</fontSize>
+      <color>${dataColor}</color>
+      <alignment>left</alignment>
+      <forceUppercase>0</forceUppercase>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <singleLineScroll>true</singleLineScroll>
+    </text>
+    <text name="md_players">
+      <visible>true</visible>
+      <origin>0 0</origin>
+      <pos>0.254000 0.706389</pos>
+      <x>0.254000</x>
+      <y>0.706389</y>
+      <size>0.062000 0.036000</size>
+      <fontPath>${themePath}/art/fonts/players_snap.ttf</fontPath>
+      <fontSize>0.027</fontSize>
+      <color>${dataColor}</color>
+      <alignment>right</alignment>
+      <forceUppercase>0</forceUppercase>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <singleLineScroll>false</singleLineScroll>
+    </text>
+    <text name="md_playcount">
+      <visible>true</visible>
+      <origin>0 0</origin>
+      <x>0.154</x>
+      <size>0.162 0.021</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <color>${dataColor}</color>
+      <alignment>left</alignment>
+      <forceUppercase>0</forceUppercase>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <singleLineScroll>true</singleLineScroll>
+      <pos>0.154000 0.778889</pos>
+      <y>0.778889</y>
+      <fontSize>0.018</fontSize>
+    </text>
+    <text name="fg_label_md_playcount" extra="true">
+      <text>${theme.timesPlayedLabel}</text>
+      <origin>0 0</origin>
+      <pos>0.154000 0.759889</pos>
+      <size>0.162 0.021</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.016</fontSize>
+      <color>C0C0C0</color>
+      <zIndex>65</zIndex>
+    </text>
+    <image name="fg_sep_md_playcount" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.154000 0.750889</pos>
+      <size>0.162 0.001</size>
+      <color>666666</color>
+      <zIndex>22</zIndex>
+    </image>
+    <datetime name="md_lastplayed">
+      <visible>true</visible>
+      <origin>0 0</origin>
+      <x>0.154</x>
+      <size>0.162 0.021</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <color>${dataColor}</color>
+      <alignment>left</alignment>
+      <forceUppercase>0</forceUppercase>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <pos>0.154000 0.831778</pos>
+      <y>0.831778</y>
+      <fontSize>0.018</fontSize>
+    </datetime>
+    <text name="fg_label_md_lastplayed" extra="true">
+      <text>${theme.lastplayedLabel}</text>
+      <origin>0 0</origin>
+      <pos>0.154000 0.811333</pos>
+      <size>0.162 0.021</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.016</fontSize>
+      <color>C0C0C0</color>
+      <zIndex>65</zIndex>
+    </text>
+    <text name="md_gametime">
+      <visible>true</visible>
+      <origin>0 0</origin>
+      <x>0.154</x>
+      <size>0.162 0.021</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <color>${dataColor}</color>
+      <alignment>left</alignment>
+      <forceUppercase>0</forceUppercase>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+      <singleLineScroll>true</singleLineScroll>
+      <pos>0.154000 0.884667</pos>
+      <y>0.884667</y>
+      <fontSize>0.018</fontSize>
+    </text>
+    <text name="fg_label_md_gametime" extra="true">
+      <text>${theme.gameTimeLabel}</text>
+      <origin>0 0</origin>
+      <pos>0.154000 0.862778</pos>
+      <size>0.162 0.021</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.016</fontSize>
+      <color>C0C0C0</color>
+      <zIndex>65</zIndex>
+    </text>
+    <rating name="md_rating">
+      <visible>true</visible>
+      <origin>0.5 0.5</origin>
+      <pos>0.274000 0.607889</pos>
+      <size>0.075 0.021</size>
+      <zIndex>65</zIndex>
+      <opacity>1</opacity>
+    </rating>
+    <image name="fg_game_logo" extra="true">
+      <path>{game:marquee}</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.53 0.075</pos>
+      <maxSize>0.32 0.12</maxSize>
+      <linearSmooth>true</linearSmooth>
+      <zIndex>65</zIndex>
+    </image>
+    <image name="fg_sep_meta_0" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.154000 0.629889</pos>
+      <size>0.162 0.0007</size>
+      <color>555555</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_list_right" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.983500 0.03388889</pos>
+      <size>0.001500 0.572000</size>
+      <size ifHelpPrompts="false">0.001500 0.60459259</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+    <image name="fg_list_top" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.735000 0.03388889</pos>
+      <size>0.250000 0.001500</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+    <image name="fg_list_bottom" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.735000 0.60491389</pos>
+      <pos ifHelpPrompts="false">0.735000 0.63750648</pos>
+      <size>0.250000 0.001500</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+    <image name="fg_frame_tl_v" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.730000 0.02803889</pos>
+      <size>0.002000 0.159250</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+    <image name="fg_frame_tl_h" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.730000 0.02803889</pos>
+      <size>0.100000 0.002000</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+
+    <image name="fg_frame_br_v" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.990000 0.45416389</pos>
+      <pos ifHelpPrompts="false">0.990000 0.48675648</pos>
+      <size>0.002000 0.159250</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+    <image name="fg_frame_br_h" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.890000 0.61141389</pos>
+      <pos ifHelpPrompts="false">0.890000 0.64400648</pos>
+      <size>0.102000 0.002000</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+    </image>
+
+    <image name="fg_frame_tl_accent" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.737000 0.03648889</pos>
+      <size>0.018000 0.003000</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+      <visible>false</visible>
+    </image>
+    <image name="fg_frame_br_accent" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.965000 0.60133889</pos>
+      <pos ifHelpPrompts="false">0.965000 0.63393148</pos>
+      <size>0.018000 0.003000</size>
+      <color>${frameColor}</color>
+      <zIndex>12</zIndex>
+      <visible>false</visible>
+    </image>
+    <text name="fg_label_md_players" extra="true">
+      <text>${figurama.playersLabel}</text>
+      <origin>0 0</origin>
+      <pos>0.154000 0.713889</pos>
+      <size>0.162 0.019</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.016</fontSize>
+      <color>C0C0C0</color>
+      <zIndex>65</zIndex>
+    </text>
+    <image name="fg_video_accent_tlh" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.018187 0.182259</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.07099950 0.18225900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.05256200 0.18225900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.03873387 0.18225900</pos>
+      <pos if="${system.theme} == 'gamegear'">0.07585147 0.18225900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.02095486 0.18225900</pos>
+      <size>0.035 0.002</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+      <pos ifSubset="aspect-ratio:21-9">0.05568700 0.18225900</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.09529637 0.18225900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.08146825 0.18225900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.07109715 0.18225900</pos>
+      <pos if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.09893535 0.18225900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.05776289 0.18225900</pos>
+      <size ifSubset="aspect-ratio:21-9">0.02625000 0.00200000</size>
+    </image>
+    <image name="fg_video_accent_tlv" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.018187 0.182259</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.07099950 0.18225900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.05256200 0.18225900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.03873387 0.18225900</pos>
+      <pos if="${system.theme} == 'gamegear'">0.07585147 0.18225900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.02095486 0.18225900</pos>
+      <size>0.0015 0.038</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+      <pos ifSubset="aspect-ratio:21-9">0.05568700 0.18225900</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.09529637 0.18225900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.08146825 0.18225900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.07109715 0.18225900</pos>
+      <pos if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.09893535 0.18225900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.05776289 0.18225900</pos>
+      <size ifSubset="aspect-ratio:21-9">0.00112500 0.03800000</size>
+    </image>
+    <image name="fg_video_accent_brh" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.283187 0.495259</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.23037450 0.49525900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.24881200 0.49525900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.26264013 0.49525900</pos>
+      <pos if="${system.theme} == 'gamegear'">0.22552253 0.49525900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.28041914 0.49525900</pos>
+      <size>0.035 0.002</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+      <pos ifSubset="aspect-ratio:21-9">0.25443700 0.49525900</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.21482763 0.49525900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.22865575 0.49525900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.23902685 0.49525900</pos>
+      <pos if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.21118865 0.49525900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.25236110 0.49525900</pos>
+      <size ifSubset="aspect-ratio:21-9">0.02625000 0.00200000</size>
+    </image>
+    <image name="fg_video_accent_brv" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.316688 0.457259</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'">0.26387550 0.45725900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'">0.28231300 0.45725900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'">0.29614113 0.45725900</pos>
+      <pos if="${system.theme} == 'gamegear'">0.25902353 0.45725900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'">0.31392014 0.45725900</pos>
+      <size>0.0015 0.04</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+      <pos ifSubset="aspect-ratio:21-9">0.27956275 0.45725900</pos>
+      <pos if="${system.theme} == 'gb' || ${system.theme} == 'gbc' || ${system.theme} == 'gb2players' || ${system.theme} == 'gbc2players' || ${system.theme} == 'gb-msu'" ifSubset="aspect-ratio:21-9">0.23995337 0.45725900</pos>
+      <pos if="${system.theme} == 'megadrive' || ${system.theme} == 'megadrive-msu' || ${system.theme} == 'nes' || ${system.theme} == 'snes' || ${system.theme} == 'snes-msu1' || ${system.theme} == 'mastersystem' || ${system.theme} == 'psx' || ${system.theme} == 'n64' || ${system.theme} == 'dreamcast' || ${system.theme} == 'saturn' || ${system.theme} == 'amiga' || ${system.theme} == 'atarist' || ${system.theme} == '3do' || ${system.theme} == 'amiga1200' || ${system.theme} == 'amiga4000' || ${system.theme} == 'amiga500' || ${system.theme} == 'amiga600' || ${system.theme} == 'amigacd32' || ${system.theme} == 'amigacdtv' || ${system.theme} == 'amstradcpc' || ${system.theme} == 'atari2600' || ${system.theme} == 'atari5200' || ${system.theme} == 'atari7800' || ${system.theme} == 'atari800' || ${system.theme} == 'atari8bit' || ${system.theme} == 'atarijaguar' || ${system.theme} == 'atarijaguarcd' || ${system.theme} == 'jaguar' || ${system.theme} == 'c64' || ${system.theme} == 'c128' || ${system.theme} == 'c16' || ${system.theme} == 'c20' || ${system.theme} == 'cplus4' || ${system.theme} == 'vic20' || ${system.theme} == 'colecovision' || ${system.theme} == 'coleco' || ${system.theme} == 'channelf' || ${system.theme} == 'intellivision' || ${system.theme} == 'fds' || ${system.theme} == 'gx4000' || ${system.theme} == 'megacd' || ${system.theme} == 'segacd' || ${system.theme} == 'sega32x' || ${system.theme} == 'megadrivemsu1' || ${system.theme} == 'msu-md' || ${system.theme} == 'snes-msu' || ${system.theme} == 'snesmini' || ${system.theme} == 'nesmini' || ${system.theme} == 'psxmini' || ${system.theme} == 'n64dd' || ${system.theme} == 'neogeocd' || ${system.theme} == 'pcengine' || ${system.theme} == 'pcenginecd' || ${system.theme} == 'pce-cd' || ${system.theme} == 'tg16' || ${system.theme} == 'tg-cd' || ${system.theme} == 'supergrafx' || ${system.theme} == 'pcfx' || ${system.theme} == 'sg-1000' || ${system.theme} == 'sc-3000' || ${system.theme} == 'videopac' || ${system.theme} == 'videopacplus' || ${system.theme} == 'odyssey2' || ${system.theme} == 'sv8000' || ${system.theme} == 'supracan' || ${system.theme} == 'xegs' || ${system.theme} == 'zx81' || ${system.theme} == 'zxspectrum' || ${system.theme} == 'msx' || ${system.theme} == 'msx1' || ${system.theme} == 'msx2' || ${system.theme} == 'msx2+' || ${system.theme} == 'msxturbor'" ifSubset="aspect-ratio:21-9">0.25378150 0.45725900</pos>
+      <pos if="${system.theme} == 'gba' || ${system.theme} == 'gba2players' || ${system.theme} == 'atarilynx' || ${system.theme} == 'lynx'" ifSubset="aspect-ratio:21-9">0.26415260 0.45725900</pos>
+      <pos if="${system.theme} == 'gamegear'" ifSubset="aspect-ratio:21-9">0.23631440 0.45725900</pos>
+      <pos if="${system.theme} == 'ngp' || ${system.theme} == 'ngpc'" ifSubset="aspect-ratio:21-9">0.27748686 0.45725900</pos>
+      <size ifSubset="aspect-ratio:21-9">0.00112500 0.04000000</size>
+    </image>
+    <image name="fg_stats_accent_tlh" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.144000 0.520889</pos>
+      <size>0.035 0.002</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+    </image>
+    <image name="fg_stats_accent_tlv" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.144000 0.520889</pos>
+      <size>0.0015 0.038</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+    </image>
+    <image name="fg_stats_accent_brh" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.291000 0.935889</pos>
+      <size>0.035 0.002</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+    </image>
+    <image name="fg_stats_accent_brv" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.324500 0.897889</pos>
+      <size>0.0015 0.04</size>
+      <color>${frameColor}</color>
+      <zIndex>23</zIndex>
+    </image>
+    <image name="fg_header_left_main" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.17406275 0.13981481</pos>
+      <size>0.30218701 0.00185185</size>
+      <rotation>0.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_header_diagonal_main" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.32890625 0.14675926</pos>
+      <size>0.01136104 0.00185185</size>
+      <rotation>45.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_header_right_main" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.52135417 0.15370370</pos>
+      <size>0.37739583 0.00185185</size>
+      <rotation>0.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_header_left_lower" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.17406275 0.14537037</pos>
+      <size>0.30218701 0.00092593</size>
+      <rotation>0.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_header_diagonal_lower" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.32890625 0.15231481</pos>
+      <size>0.01136104 0.00092593</size>
+      <rotation>45.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_header_right_lower" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.52135417 0.15925926</pos>
+      <size>0.37739583 0.00092593</size>
+      <rotation>0.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_header_accent_left" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.05489634 0.13981481</pos>
+      <size>0.06385417 0.00277778</size>
+      <rotation>0.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_header_accent_right" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0.5 0.5</origin>
+      <pos>0.67812500 0.15370370</pos>
+      <size>0.06385417 0.00277778</size>
+      <rotation>0.000000</rotation>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_desc_panel" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.73500000 0.63437011</pos>
+      <pos ifHelpPrompts="false">0.73500000 0.66696270</pos>
+      <size>0.25000000 0.30914841</size>
+      <zIndex>10</zIndex>
+      <opacity>0.8</opacity>
+      <gradientType>vertical</gradientType>
+      <color>121212</color>
+      <colorEnd>000000</colorEnd>
+      <opacity ifSubset="infoPanelOpacity:100 %">1</opacity>
+      <opacity ifSubset="infoPanelOpacity:90 %">0.9</opacity>
+      <opacity ifSubset="infoPanelOpacity:80 %">0.8</opacity>
+      <opacity ifSubset="infoPanelOpacity:70 %">0.7</opacity>
+      <opacity ifSubset="infoPanelOpacity:60 %">0.6</opacity>
+      <opacity ifSubset="infoPanelOpacity:50 %">0.5</opacity>
+      <opacity ifSubset="infoPanelOpacity:40 %">0.4</opacity>
+      <opacity ifSubset="infoPanelOpacity:30 %">0.3</opacity>
+      <opacity ifSubset="infoPanelOpacity:20 %">0.2</opacity>
+      <opacity ifSubset="infoPanelOpacity:10 %">0.1</opacity>
+      <opacity ifSubset="infoPanelOpacity:auto">0.8</opacity>
+      <color ifSubset="infoPanelColor:Black">121212</color>
+      <colorEnd ifSubset="infoPanelColor:Black">000000</colorEnd>
+      <color ifSubset="infoPanelColor:Anthracite">313131</color>
+      <colorEnd ifSubset="infoPanelColor:Anthracite">1C1C1C</colorEnd>
+      <color ifSubset="infoPanelColor:Slate Grey">3C444C</color>
+      <colorEnd ifSubset="infoPanelColor:Slate Grey">272F37</colorEnd>
+      <color ifSubset="infoPanelColor:Midnight Blue">222E3A</color>
+      <colorEnd ifSubset="infoPanelColor:Midnight Blue">0F1B27</colorEnd>
+      <color ifSubset="infoPanelColor:Petrol Blue">223F43</color>
+      <colorEnd ifSubset="infoPanelColor:Petrol Blue">0F2B2F</colorEnd>
+      <color ifSubset="infoPanelColor:Graphite Brown">3C3531</color>
+      <colorEnd ifSubset="infoPanelColor:Graphite Brown">27201C</colorEnd>
+      <color ifSubset="infoPanelColor:Forest Green">2E3E35</color>
+      <colorEnd ifSubset="infoPanelColor:Forest Green">1A2A21</colorEnd>
+      <color ifSubset="infoPanelColor:Dark Burgundy">443138</color>
+      <colorEnd ifSubset="infoPanelColor:Dark Burgundy">2F1C23</colorEnd>
+      <color ifSubset="infoPanelColor:auto">121212</color>
+      <colorEnd ifSubset="infoPanelColor:auto">000000</colorEnd>
+      <opacity ifSubset="infoPanelOpacity:0 %">0</opacity>
+
+    </image>
+    <image name="fg_desc_top" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.73500000 0.63437011</pos>
+      <pos ifHelpPrompts="false">0.73500000 0.66696270</pos>
+      <size>0.25 0.0015</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_desc_bottom" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.735 0.94201852</pos>
+      <pos ifHelpPrompts="false">0.735 0.97461111</pos>
+      <size>0.25 0.0015</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+
+    </image>
+    <image name="fg_desc_left" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.73500000 0.63437011</pos>
+      <pos ifHelpPrompts="false">0.73500000 0.66696270</pos>
+      <size>0.00100000 0.30914841</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+
+    </image>
+    <image name="fg_desc_right" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.98350000 0.63437011</pos>
+      <pos ifHelpPrompts="false">0.98350000 0.66696270</pos>
+      <size>0.00100000 0.30914841</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+
+    </image>
+    <image name="fg_desc_tlh" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.73000000 0.62737011</pos>
+      <pos ifHelpPrompts="false">0.73000000 0.65996270</pos>
+      <size>0.055 0.002</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_desc_tlv" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.73000000 0.62737011</pos>
+      <pos ifHelpPrompts="false">0.73000000 0.65996270</pos>
+      <size>0.0015 0.055</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+    </image>
+    <image name="fg_desc_brh" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.935 0.94851852</pos>
+      <pos ifHelpPrompts="false">0.935 0.98111111</pos>
+      <size>0.055 0.002</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+
+    </image>
+    <image name="fg_desc_brv" extra="true">
+      <path>${themePath}/art/divers/white.png</path>
+      <origin>0 0</origin>
+      <pos>0.989 0.89551852</pos>
+      <pos ifHelpPrompts="false">0.989 0.92811111</pos>
+      <size>0.0015 0.055</size>
+      <color>${frameColor}</color>
+      <zIndex>22</zIndex>
+
+    </image>
+    <text name="fg_description" extra="true">
+      <text>{game:desc}</text>
+      <origin>0 0</origin>
+      <pos>0.746 0.652463</pos>
+      <pos ifHelpPrompts="false">0.746 0.68505559</pos>
+      <size>0.228 0.268333</size>
+      <fontPath>${themePath}/art/fonts/ubuntu.ttf</fontPath>
+      <fontSize>0.021</fontSize>
+      <color>${infoColor}</color>
+      <alignment>left</alignment>
+      <verticalAlignment>top</verticalAlignment>
+      <autoScroll>vertical</autoScroll>
+      <zIndex>65</zIndex>
+      <fontSize ifSubset="descriptionFontSize:mini">.016</fontSize>
+      <fontSize ifSubset="descriptionFontSize:small">.020</fontSize>
+      <fontSize ifSubset="descriptionFontSize:medium">.023</fontSize>
+      <fontSize ifSubset="descriptionFontSize:large">.026</fontSize>
+      <fontSize ifSubset="descriptionFontSize:maxi">.032</fontSize>
+      <fontSize ifSubset="descriptionFontSize:auto">.021</fontSize>
+      <!-- Description height and vertical centering by ratio; identical height with or without help. -->
+      <size ifSubset="aspect-ratio:16-9, descriptionFontSize:auto">0.228 0.260333000</size>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:auto">0.746 0.656463000</pos>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:auto" ifHelpPrompts="false">0.746 0.689055590</pos>
+      <size ifSubset="aspect-ratio:16-9, descriptionFontSize:mini">0.228 0.271851519</size>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:mini">0.746 0.650703741</pos>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:mini" ifHelpPrompts="false">0.746 0.683296331</pos>
+      <size ifSubset="aspect-ratio:16-9, descriptionFontSize:small">0.228 0.280110778</size>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:small">0.746 0.646574111</pos>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:small" ifHelpPrompts="false">0.746 0.679166701</pos>
+      <size ifSubset="aspect-ratio:16-9, descriptionFontSize:large">0.228 0.263333000</size>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:large">0.746 0.654963000</pos>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:large" ifHelpPrompts="false">0.746 0.687555590</pos>
+      <size ifSubset="aspect-ratio:16-9, descriptionFontSize:medium">0.228 0.263703370</size>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:medium">0.746 0.654777815</pos>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:medium" ifHelpPrompts="false">0.746 0.687370405</pos>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:maxi">0.746 0.649685222</pos>
+      <pos ifSubset="aspect-ratio:16-9, descriptionFontSize:maxi" ifHelpPrompts="false">0.746 0.682277812</pos>
+      <size ifSubset="aspect-ratio:21-9, descriptionFontSize:medium">0.228 0.262333000</size>
+      <pos ifSubset="aspect-ratio:21-9, descriptionFontSize:medium">0.746 0.655463000</pos>
+      <pos ifSubset="aspect-ratio:21-9, descriptionFontSize:medium" ifHelpPrompts="false">0.746 0.688055590</pos>
+      <size ifSubset="aspect-ratio:21-9, descriptionFontSize:maxi">0.228 0.271333000</size>
+      <pos ifSubset="aspect-ratio:21-9, descriptionFontSize:maxi">0.746 0.650963000</pos>
+      <pos ifSubset="aspect-ratio:21-9, descriptionFontSize:maxi" ifHelpPrompts="false">0.746 0.683555590</pos>
+      <size ifSubset="aspect-ratio:16-10, descriptionFontSize:medium">0.228 0.263333000</size>
+      <pos ifSubset="aspect-ratio:16-10, descriptionFontSize:medium">0.746 0.654963000</pos>
+      <pos ifSubset="aspect-ratio:16-10, descriptionFontSize:medium" ifHelpPrompts="false">0.746 0.687555590</pos>
+      <size ifSubset="aspect-ratio:16-10, descriptionFontSize:maxi">0.228 0.277333000</size>
+      <pos ifSubset="aspect-ratio:16-10, descriptionFontSize:maxi">0.746 0.647963000</pos>
+      <pos ifSubset="aspect-ratio:16-10, descriptionFontSize:maxi" ifHelpPrompts="false">0.746 0.680555590</pos>
+      <size ifSubset="aspect-ratio:4-3, descriptionFontSize:auto">0.228 0.259555222</size>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:auto">0.746 0.656851889</pos>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:auto" ifHelpPrompts="false">0.746 0.689444479</pos>
+      <size ifSubset="aspect-ratio:4-3, descriptionFontSize:mini">0.228 0.277333000</size>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:mini">0.746 0.647963000</pos>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:mini" ifHelpPrompts="false">0.746 0.680555590</pos>
+      <size ifSubset="aspect-ratio:4-3, descriptionFontSize:small">0.228 0.276333000</size>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:small">0.746 0.648463000</pos>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:small" ifHelpPrompts="false">0.746 0.681055590</pos>
+      <size ifSubset="aspect-ratio:4-3, descriptionFontSize:large">0.228 0.264333000</size>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:large">0.746 0.654463000</pos>
+      <pos ifSubset="aspect-ratio:4-3, descriptionFontSize:large" ifHelpPrompts="false">0.746 0.687055590</pos>
+    </text>
+  </customView>
+</theme>

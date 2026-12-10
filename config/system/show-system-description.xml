@@ -1,13 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
 <theme>
      <formatVersion>7</formatVersion>
      <view name="system">
           <text name="system_description" ifSubset="SystemView:vertical || SystemView:wheel || SystemView:wheel-animatics">
                <alignment>right</alignment>
+               <alignment ifSubset="SystemView:wheel-animatics">left</alignment>
                <verticalAlignment>top</verticalAlignment>
                <fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
 			   <fontSize>0.0258</fontSize>
                <lineSpacing>1.3</lineSpacing>
                <zIndex>80</zIndex>
+               <zIndex ifSubset="SystemView:wheel-animatics">19</zIndex>
                <glowColor>00000069</glowColor>
                <glowSize>1</glowSize>
                <glowOffset>3 2</glowOffset>
@@ -29,7 +32,6 @@
 				</storyboard>
 				
 			</image>
-		  
      </view>
-</theme>
 
+</theme>

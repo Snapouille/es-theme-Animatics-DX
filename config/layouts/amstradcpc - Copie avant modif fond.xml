@@ -1,4 +1,4 @@
-﻿<theme>
+<theme>
 
 <view name="gamecarousel">
 
@@ -117,20 +117,26 @@
 	<image name="ecran_console" extra="static">
 		<origin>0.5 0.5</origin>									
 		<size>0.3703125 0.462963</size>									
+		<size ifSubset="aspect-ratio:4-3">0.3703125 0.3472223</size>									
+		<size ifSubset="aspect-ratio:16-10">0.3703125 0.4166667</size>
 		<pos>0.6960938 0.4283333</pos>	
+		<pos ifSubset="aspect-ratio:4-3">0.6960938 0.4283333</pos>	
+		<pos ifSubset="aspect-ratio:16-10">0.6960938 0.4283333</pos>
 		<pos ifHelpPrompts="false">0.6960938 0.4583333</pos>									
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.6960938 0.4583333</pos>									
+		<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.6960938 0.4583333</pos>
 		<scale>1</scale>
 		<color>FFFFFF</color>
 		<opacity>1</opacity>
 		<zIndex>31</zIndex>
 		
 			<storyboard event="open">
-				<animation property="offsetX" to="0.051"  begin="1200" duration="200" mode="linear"/>
+				<animation property="offsetX" to="0.051" begin="1200" duration="200" mode="linear"/>
 				<animation property="offsetY" to="-0.027" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 				
 			<storyboard event="activate">
-					<animation property="offsetX" to="0.051"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.051" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.027" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 				
@@ -143,16 +149,23 @@
 	<video name="md_video">
 		<origin>0.5 0.5</origin>
 		<size>0.165625 0.2240741</size>									
+		<size ifSubset="aspect-ratio:4-3">0.1656250 0.1680556</size>									
+		<size ifSubset="aspect-ratio:16-10">0.1656250 0.2016667</size>
 		<pos>0.7192708 0.3422222</pos>	
+		<pos ifSubset="aspect-ratio:4-3">0.7192708 0.3637500</pos>	
+		<pos ifSubset="aspect-ratio:16-10">0.7192708 0.3508333</pos>
 		<pos ifHelpPrompts="false">0.7192708 0.3722222</pos>									
 	  
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.7192708 0.3937500</pos>									
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.7192708 0.3808333</pos>
+	  
 			<storyboard event="open">
-					<animation property="offsetX" to="0.051"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.051" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.027" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 				
 			<storyboard event="activate">
-					<animation property="offsetX" to="0.051"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.051" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.027" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 				
@@ -165,16 +178,23 @@
 		<image name="black_bg">
 			<origin>0.5 0.5</origin>
 			<size>0.165625 0.2240741</size>									
+			<size ifSubset="aspect-ratio:4-3">0.1656250 0.1680556</size>									
+			<size ifSubset="aspect-ratio:16-10">0.1656250 0.2016667</size>
 			<pos>0.7192708 0.3422222</pos>	
+			<pos ifSubset="aspect-ratio:4-3">0.7192708 0.3637500</pos>	
+			<pos ifSubset="aspect-ratio:16-10">0.7192708 0.3508333</pos>
 			<pos ifHelpPrompts="false">0.7192708 0.3722222</pos>									
 	  
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.7192708 0.3937500</pos>									
+			<pos ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.7192708 0.3808333</pos>
+	  
 			<storyboard event="open">
-					<animation property="offsetX" to="0.051"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.051" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.027" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 				
 			<storyboard event="activate">
-					<animation property="offsetX" to="0.051"  begin="1200" duration="200" mode="linear"/>
+					<animation property="offsetX" to="0.051" begin="1200" duration="200" mode="linear"/>
 					<animation property="offsetY" to="-0.027" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 				
@@ -184,7 +204,7 @@
 		</image>
   
   
-	<image name="md_thumbnail">
+	<image extra="true" name="dx_legendary_boxfront">
 		<origin>0.40 0.50</origin>
 		<pos>0.368 0.33</pos> 
 		<maxSize>0.23 0.54</maxSize>

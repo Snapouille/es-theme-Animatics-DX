@@ -32,7 +32,8 @@
 		<pos>0.52 0.63</pos>
 		<pos ifHelpPrompts="false">0.52 0.67</pos>
 		<h>0.53</h>	
-		<maxSize>0.33 0.53</maxSize>	
+		<maxSize>0.33 0.53</maxSize>
+		<maxSize ifSubset="aspect-ratio:21-9">0.251428571 0.53</maxSize>	
 		<linearSmooth>true</linearSmooth>
 		<zIndex>15</zIndex> 
 	</video>
@@ -75,7 +76,8 @@
 		<pos>0.52 0.63</pos>
 		<pos ifHelpPrompts="false">0.52 0.67</pos>
 		<h>0.53</h>	
-		<maxSize>0.33 0.53</maxSize>	
+		<maxSize>0.33 0.53</maxSize>
+		<maxSize ifSubset="aspect-ratio:21-9">0.251428571 0.53</maxSize>	
 		<linearSmooth>true</linearSmooth>
 		<zIndex>15</zIndex> 
 	</video>
@@ -107,10 +109,14 @@
 			<path>{game:video}</path>
 			<origin>0.5 0.5</origin>
 			
-			<pos>0.7726563 0.415</pos>									
+			<pos>0.7726563 0.415</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7726563 0.415</pos>									
 			
 			<h>0.45</h>	
-			<maxSize>0.3 0.45</maxSize>	
+			<maxSize>0.3 0.45</maxSize>
+			<maxSize ifSubset="aspect-ratio:4-3">0.3 0.3375000</maxSize>
+			<maxSize ifSubset="aspect-ratio:16-10">0.3 0.4050000</maxSize>
+			<maxSize ifSubset="aspect-ratio:21-9">0.2285714 0.45</maxSize>	
 			<linearSmooth>true</linearSmooth>
 			<zIndex>15</zIndex> 
 		</video>
@@ -119,12 +125,14 @@
 	
 	
 	
-	<image name="md_thumbnail">
+	<image extra="true" name="dx_legendary_boxfront">
 		<origin>0.50 0.50</origin>
 		<zIndex>100</zIndex>
 		<roundCorners>0.01</roundCorners>
 		<pos>0.3808 0.275</pos>	
 		<maxSize>0.27 0.43</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.27 0.3225000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.27 0.3870000</maxSize>
 		<scale>0.45</scale>
 		
 		<storyboard event="open">
@@ -276,18 +284,22 @@
 	
 	<image name="console-collection-top" extra="true">
 		<pos>0.7108854 0.0060185</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7108854 0.0060185</pos>
     </image>
 	<image name="console-collection-left" extra="true">
-		<pos>0.6314583 0.0791667</pos>	
+		<pos>0.6314583 0.0791667</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6314583 0.0791667</pos>	
     </image>
 	<image name="console-collection-right" extra="true">
-		<pos>0.7923958 0.0791667</pos>		
+		<pos>0.7923958 0.0791667</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7923958 0.0791667</pos>		
     </image>
 
 	
 	<!-- Affichage du controller2 -->
 	<image name="controller2" extra="true">
 		<pos>0.7119271 0.0819444</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.7119271 0.0791667</pos>
     </image>
 	
 	

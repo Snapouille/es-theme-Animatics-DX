@@ -1,0 +1,29 @@
+<!-- Windows Party -->
+<theme>
+    <formatVersion>7</formatVersion>
+    <view name="system">
+        <image name="BG_snapLegacy" extra="true" ifSubset="systembackground:snap legacy">
+            <path>./background.jpg</path>
+            <size>1 1</size>
+            <pos>0.5 0.44</pos>
+            <pos ifHelpPrompts="false">0.5 0.5</pos>
+            <zIndex ifSubset="SystemView:wheel-animatics">14</zIndex>
+        </image>
+        <image name="avatar" extra="true" ifSubset="systembackground:snap legacy">
+            <path>./avatar.jpg</path>
+            <origin>0.5 0.5</origin>
+            <size>0 0.53</size>
+            <pos>0.85 0.56</pos>
+            <pos ifHelpPrompts="false">0.85 0.66</pos>
+            <color>FFFFFFFF</color>
+            <opacity>1</opacity>
+            <zIndex>1900</zIndex>
+            <shader>
+                <path>./claptrap-wave.glsl</path>
+            </shader>
+        </image>
+        <image name="avatar2" ifSubset="systembackground:snap legacy">
+            <visible>false</visible>
+        </image>
+    </view>
+</theme>

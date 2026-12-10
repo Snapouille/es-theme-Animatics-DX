@@ -835,4 +835,21 @@
   
   
   
+<customView name="legendary" ifSubset="aspect-ratio:21-9">
+    <datetime name="md_releasedate">
+        <storyboard event="open">
+            <animation property="pos" to="0.925 0.765" begin="1200" duration="200" mode="linear"/>
+            <animation property="color" to="dddddd" begin="1200" duration="200" mode="linear"/>
+            <animation property="rotation" to="-90" begin="1200" duration="200" mode="linear"/>
+        </storyboard>
+        <storyboard event="activate">
+            <animation property="pos" to="0.925 0.765" begin="1200" duration="200" mode="linear"/>
+            <animation property="color" to="dddddd" begin="1200" duration="200" mode="linear"/>
+            <animation property="rotation" to="-90" begin="1200" duration="200" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivate">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+    </datetime>
+</customView>
 </theme>

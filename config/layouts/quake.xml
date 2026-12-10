@@ -1,4 +1,4 @@
-﻿<theme>
+<theme>
 
 
 <view name="gamecarousel">
@@ -215,6 +215,11 @@
 	<image name="ecran_console" extra="static">
 			<path>./../../system/pc/ecran_console.png</path>
 			<pos>0.515 0.17</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.5150000 0.1700000</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.5150000 0.1700000</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.562433 0.17</pos>
+			<size ifSubset="aspect-ratio:4-3">0.4427083 0.3937500</size>
+			<size ifSubset="aspect-ratio:16-10">0.4427083 0.4725000</size>
 			<scale>0.9</scale>
 			<opacity>1</opacity>
 			<color>FFFFFF</color>
@@ -223,9 +228,15 @@
 				<storyboard event="open">
 					<animation property="x" to="0.545" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+					<animation property="x" to="0.5852902" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
 				<storyboard event="activate">
 						<animation property="x" to="0.545" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+						<animation property="x" to="0.5852902" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
 				<storyboard event="deactivate">
@@ -237,15 +248,27 @@
   
 		<video name="md_video">
 		  <pos>0.684 0.305</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.6840000 0.2712500</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.6840000 0.2915000</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6911949 0.305</pos>
 		  <size>0.164 0.2</size>
+			<size ifSubset="aspect-ratio:4-3">0.1640000 0.1500000</size>
+			<size ifSubset="aspect-ratio:16-10">0.1640000 0.1800000</size>
+			<size ifSubset="aspect-ratio:21-9">0.1249524 0.2</size>
 		  
 		  
 				<storyboard event="open">
 					<animation property="x" to="0.714" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+					<animation property="x" to="0.7140521" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
 				<storyboard event="activate">
 						<animation property="x" to="0.714" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+						<animation property="x" to="0.7140521" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
 				<storyboard event="deactivate">
@@ -257,15 +280,27 @@
 		<!-- fond noir de l'écran -->
 		<image name="black_bg">
 		  <pos>0.684 0.305</pos>
+			<pos ifSubset="aspect-ratio:4-3">0.6840000 0.2712500</pos>
+			<pos ifSubset="aspect-ratio:16-10">0.6840000 0.2915000</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6911949 0.305</pos>
 		  <size>0.164 0.2</size>
+			<size ifSubset="aspect-ratio:4-3">0.1640000 0.1500000</size>
+			<size ifSubset="aspect-ratio:16-10">0.1640000 0.1800000</size>
+			<size ifSubset="aspect-ratio:21-9">0.1249524 0.2</size>
 		  
 		  
 				<storyboard event="open">
 					<animation property="x" to="0.714" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+					<animation property="x" to="0.7140521" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
 					
 				<storyboard event="activate">
 						<animation property="x" to="0.714" begin="1200" duration="200" mode="linear"/>
+				</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+						<animation property="x" to="0.7140521" begin="1200" duration="200" mode="linear"/>
 				</storyboard>
 					
 				<storyboard event="deactivate">
@@ -275,10 +310,12 @@
   
   
   
-	<image name="md_thumbnail">
+	<image extra="true" name="dx_legendary_boxfront">
 		<origin>0.40 0.50</origin>
 		<pos>0.368 0.33</pos> 
 		<maxSize>0.23 0.54</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.23 0.4050000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.23 0.4860000</maxSize>
 		<scale>0.55</scale>
 		<zIndex>100</zIndex>
 		<roundCorners>0.01</roundCorners>
@@ -310,7 +347,7 @@
 	
 	
 		
-   </view>
+   </customView>
   
   
   

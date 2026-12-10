@@ -1,4 +1,5 @@
-﻿<theme>
+<?xml version='1.0' encoding='UTF-8'?>
+<theme>
 	<formatVersion>7</formatVersion>
 	
 	<feature supported="manufacturer">
@@ -50,6 +51,11 @@
 				<animation property="scale" to="2" begin="6100" duration="900" mode="EaseIn"/>
 				<animation property="opacity" to="0" begin="6100" duration="900" mode="EaseIn"/>
 		</storyboard>
+	<storyboard ifSubset="systembackground:studio">
+				<animation property="offsetX" from="0.005" to="0" begin="" duration="275" mode="Linear" autoReverse="true" repeat="5"/>
+				<animation property="scale" to="2" begin="3050" duration="450" mode="EaseIn"/>
+				<animation property="opacity" to="0" begin="3050" duration="450" mode="EaseIn"/>
+		</storyboard>
 	</image>
 		
 <!-- /////////////////////////////////////////////////// -->		
@@ -97,6 +103,15 @@
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
 	  
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="offsetX" from="0" to="0.021" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.021" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="-0.021" begin="3250" duration="1000" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	  
 	</image>
 	
 	<!-- petite barre haut coin supérieur droit -->
@@ -108,6 +123,11 @@
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="pos" to="0.8885417 0.0023148" begin="3850" duration="300" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
 	</image>
 	
 	<!-- petite barre haut 2 coin supérieur droit -->
@@ -116,6 +136,11 @@
 		<pos>1.1 0.0023148</pos>									
 		<storyboard>
 			<animation property="pos" to="0.8442708 0.0023148" begin="8000" duration="600" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="pos" to="0.8442708 0.0023148" begin="4000" duration="300" mode="EaseOutCubic"/>
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
@@ -132,6 +157,13 @@
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="offsetX" from="0" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="0" begin="3250" duration="750" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
 	</image>
 	
 	<!-- barre droite coin inférieur droit -->
@@ -142,6 +174,13 @@
 			<animation property="offsetX" from="0" to="0.26" begin="5100" duration="900" mode="EaseIn"/>
 			<animation property="offsetX" to="0" begin="6500" duration="1500" mode="EaseOutCubic"/>
 			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="offsetX" from="0" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="0" begin="3250" duration="750" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
@@ -164,11 +203,24 @@
 				<animation property="offsetX" from="0.035" to="0.257" begin="5100" duration="900" mode="EaseIn"/>
 			</storyboard>
 
+			<storyboard ifSubset="system-description:Hide, systembackground:studio">
+				<animation property="offsetX" from="0" to="0.035" begin="550" duration="325" mode="linear"/>
+				<animation property="offsetX" from="0.035" to="0.257" begin="2550" duration="450" mode="EaseIn"/>
+			</storyboard>
+
 			<storyboard ifSubset="system-description:Show">
 				<animation property="offsetX" from="0" to="0.035" begin="1100" duration="650" mode="linear"/>
 				<animation property="offsetX" from="0.035" to="0.26" begin="5100" duration="900" mode="EaseIn"/>
 				<animation property="offsetX" to="-0.095" begin="6500" duration="1500" mode="EaseOutCubic"/>
 				<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+			</storyboard>
+		<storyboard ifSubset="system-description:Show, systembackground:studio">
+				<animation property="offsetX" from="0" to="0.035" begin="550" duration="325" mode="linear"/>
+				<animation property="offsetX" from="0.035" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+				<animation property="offsetX" to="-0.095" begin="3250" duration="750" mode="EaseOutCubic"/>
+				<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
 				<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 				<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 			</storyboard>
@@ -182,6 +234,13 @@
 			<animation property="offsetX" from="0" to="0.26" begin="5100" duration="900" mode="EaseIn"/>
 			<animation property="offsetX" to="0" begin="6500" duration="1500" mode="EaseOutCubic"/>
 			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>						  
+	<storyboard ifSubset="systembackground:studio">
+			<animation property="offsetX" from="0" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="0" begin="3250" duration="750" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>						  
@@ -201,11 +260,24 @@
 			<animation property="offsetX" from="0.035" to="0.29" begin="5100" duration="900" mode="EaseIn"/>
 		</storyboard>
 	
+		<storyboard ifSubset="system-description:Hide, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.035" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.035" to="0.29" begin="2550" duration="450" mode="EaseIn"/>
+		</storyboard>
+	
 		<storyboard ifSubset="system-description:Show">
 			<animation property="offsetX" from="0" to="0.035" begin="1100" duration="650" mode="linear"/>
 			<animation property="offsetX" from="0.035" to="0.26" begin="5100" duration="900" mode="EaseIn"/>
 			<animation property="offsetX" to="-0.095" begin="6500" duration="1500" mode="EaseOutCubic"/>
 			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	<storyboard ifSubset="system-description:Show, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.035" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.035" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="-0.095" begin="3250" duration="750" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
@@ -224,10 +296,20 @@
 			<animation property="offsetX" from="0.035" to="0.29" begin="5100" duration="900" mode="EaseIn"/>
 		</storyboard>
 		
+		<storyboard ifSubset="system-description:Hide, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.035" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.035" to="0.29" begin="2550" duration="450" mode="EaseIn"/>
+		</storyboard>
+		
 		<storyboard ifSubset="system-description:Show">
 			<animation property="offsetX" from="0" to="0.035" begin="1100" duration="650" mode="linear"/>
 			<animation property="offsetX" from="0.035" to="0.26" begin="5100" duration="900" mode="EaseIn"/>
 			<animation property="offsetX" to="-0.095" begin="6500" duration="1500" mode="EaseOutCubic"/>
+		</storyboard>
+	<storyboard ifSubset="system-description:Show, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.035" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.035" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="-0.095" begin="3250" duration="750" mode="EaseOutCubic"/>
 		</storyboard>
 	</image>
 	
@@ -253,12 +335,24 @@
 			<animation property="offsetX" from="0.03" to="0.29" begin="5100" duration="900" mode="EaseIn"/>
 		</storyboard>
 			
+		<storyboard ifSubset="system-controllers:Hide, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.03" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.03" to="0.29" begin="2550" duration="450" mode="EaseIn"/>
+		</storyboard>
+			
 		<storyboard ifSubset="system-controllers:Show">
 			<animation property="offsetX" from="0" to="0.03" begin="1100" duration="650" mode="linear"/>
 			<animation property="offsetX" from="0.03" to="0.26" begin="5100" duration="900" mode="EaseIn"/>
 			<animation property="offsetX" to="-0.0956" begin="6500" duration="1500" mode="EaseOutCubic"/>
 			<animation property="color" to="FFFF00" begin="5800" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="opacity" to="0" begin="6500" duration="10" mode="linear"/>
+		</storyboard>
+	<storyboard ifSubset="system-controllers:Show, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.03" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.03" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="-0.0956" begin="3250" duration="750" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
+			<animation property="opacity" to="0" begin="3250" duration="5" mode="linear"/>
 		</storyboard>
 	</image>
 	
@@ -276,6 +370,15 @@
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
+	<storyboard ifSubset="system-controllers:Show, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.03" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.03" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="opacity" to="1" begin="3250" duration="5" mode="linear"/>
+			<animation property="offsetX" to="-0.0956" begin="3250" duration="750" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="2900" duration="150" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
 	</image>
 	
 	<image name="vertical_up_bg_black" extra="true">
@@ -288,10 +391,19 @@
 			<animation property="offsetX" from="0" to="0.03" begin="1100" duration="650" mode="linear"/>
 			<animation property="offsetX" from="0.03" to="0.29" begin="5100" duration="900" mode="EaseIn"/>
 		</storyboard>	
+		<storyboard ifSubset="system-controllers:Hide, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.03" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.03" to="0.29" begin="2550" duration="450" mode="EaseIn"/>
+		</storyboard>	
 		<storyboard ifSubset="system-controllers:Show">
 			<animation property="offsetX" from="0" to="0.03" begin="1100" duration="650" mode="linear"/>
 			<animation property="offsetX" from="0.03" to="0.26" begin="5100" duration="900" mode="EaseIn"/>
 			<animation property="offsetX" to="-0.0956" begin="6500" duration="1500" mode="EaseOutCubic"/>
+		</storyboard>
+	<storyboard ifSubset="system-controllers:Show, systembackground:studio">
+			<animation property="offsetX" from="0" to="0.03" begin="550" duration="325" mode="linear"/>
+			<animation property="offsetX" from="0.03" to="0.26" begin="2550" duration="450" mode="EaseIn"/>
+			<animation property="offsetX" to="-0.0956" begin="3250" duration="750" mode="EaseOutCubic"/>
 		</storyboard>
 	</image>
 		
@@ -307,8 +419,16 @@
 		<storyboard ifSubset="system-controllers:Hide">
 			<animation property="offsetX" to="0.31" begin="5500" duration="1000" autoreverse="true" mode="EaseInOut"/>
 		</storyboard>
+		<storyboard ifSubset="system-controllers:Hide, systembackground:studio">
+			<animation property="offsetX" to="0.31" begin="2750" duration="500" autoreverse="true" mode="EaseInOut"/>
+		</storyboard>
 		<storyboard ifSubset="system-controllers:Show">
 			<animation property="offsetX" to="-0.035" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>		
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	<storyboard ifSubset="system-controllers:Show, systembackground:studio">
+			<animation property="offsetX" to="-0.035" begin="3250" duration="750" mode="EaseOutCubic"/>
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>		
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
@@ -320,8 +440,16 @@
 		<storyboard ifSubset="system-description:Hide">
 			<animation property="offsetX" to="0.31" begin="5500" duration="1000" autoreverse="true" mode="EaseInOut"/>
 		</storyboard>
+		<storyboard ifSubset="system-description:Hide, systembackground:studio">
+			<animation property="offsetX" to="0.31" begin="2750" duration="500" autoreverse="true" mode="EaseInOut"/>
+		</storyboard>
 		<storyboard ifSubset="system-description:Show">
 			<animation property="offsetX" to="-0.035" begin="6500" duration="1500" mode="EaseOutCubic"/>
+			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
+			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
+		</storyboard>
+	<storyboard ifSubset="system-description:Show, systembackground:studio">
+			<animation property="offsetX" to="-0.035" begin="3250" duration="750" mode="EaseOutCubic"/>
 			<animation property="color" to="FFFF00" begin="13500" duration="300" autoreverse="true" mode="linear"/>
 			<animation property="color" to="FFFF00" begin="19500" duration="300" autoreverse="true" mode="linear"/>
 		</storyboard>
@@ -523,74 +651,219 @@
 			<color>${systemInfoColor}</color>
 			<glowColor>${baseColor}</glowColor>
 			<glowSize>1</glowSize>
-			<backgroundColor>${backgroundColor}</backgroundColor>
+			<backgroundColor>00000000</backgroundColor>
 			<zIndex>1900</zIndex>
 			<opacity>0</opacity>
 			<visible>true</visible>
 			<linearSmooth>true</linearSmooth>
 			<storyboard repeat="forever">
-				<animation property="opacity" from="0" to="1" begin="600" duration="600" mode="linear" />
+				<animation property="opacity" from="0" to="1" begin="600" duration="600" mode="linear"/>
 				<animation property="w" to="0.1" begin="400" duration="1200" mode="linear"/>
 				<animation property="offsetX" to="-0.003" begin="800" duration="300" autoreverse="true" mode="linear"/>
-				<animation property="offsetX" to="0.003"  begin="1400" duration="300" autoreverse="true" mode="linear"/>
-				<animation property="opacity" from="1" to="0" begin="15000" duration="1000" mode="linear" />
-				<animation property="opacity" to="0" begin="16000" duration="1000" mode="linear" />
+				<animation property="offsetX" to="0.003" begin="1400" duration="300" autoreverse="true" mode="linear"/>
+				<animation property="opacity" from="1" to="0" begin="15000" duration="1000" mode="linear"/>
+				<animation property="opacity" to="0" begin="16000" duration="1000" mode="linear"/>
 			</storyboard>
 		</text>
 		<!-- Masque derrière l'affiches du nombre de jeux -->
 		<image name="masque_behind" ifSubset="InfoCustomView:total|detailed" extra="true">
-			<path>./../../../art/divers/white.png</path>
-			<color>${backgroundColor}</color>
+			<path>./../../../art/wheelstats/vertical-counter.svg</path>
+			<color>${frameColor}</color>
 			<zIndex>1899</zIndex>
 			<origin>0.5 0.5</origin>									
-			<size>0.001 0.0194444</size>						
+			<size>0.001 0.032</size>						
 			<pos>0.5143229 0.0263889</pos>									
 			<opacity>0</opacity>			
 			
 			<storyboard repeat="forever">
-				<animation property="opacity" from="0" to="1" begin="" duration="100" mode="linear" />
+				<animation property="opacity" from="0" to="1" begin="" duration="100" mode="linear"/>
 				<animation property="w" to="0.1" begin="100" duration="900" mode="Linear"/>
 				<animation property="w" to="0.001" begin="16000" duration="700" mode="Linear"/>
-				<animation property="opacity" to="0" begin="16700" duration="300" mode="linear" />
+				<animation property="opacity" to="0" begin="16700" duration="300" mode="linear"/>
 			</storyboard>
 		</image>
 		
 		
 
-	<!-- Position des infos sur les statistiques du système si ils sont affichés -->
-	  <text name="systemInfoEx" extra="true">
-        <alignment>left</alignment>
-		<pos>0.07 0.68</pos>
-		<pos ifHelpPrompts="false">0.07 0.725</pos>
-		<zIndex>10</zIndex>
-		<storyboard>
-				<animation property="zIndex" from="10" to="30" begin="900" mode="linear"/>
-				<!-- <animation property="offsetY" to="0.25" begin="300" duration="700" mode="easeInOut"/> -->
-				<animation property="offsetX" to="0.1" begin="1000" duration="500" mode="easeOutCubic"/>
+	<!-- Bandeau compact : statistiques tournantes, Wheel-Animatics uniquement -->
+	<image name="wheelStats_bg" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/wheelstats/background.svg</path><origin>0 0</origin><pos>0.15800 0.80980</pos><pos ifHelpPrompts="false">0.15800 0.84980</pos><size>0.270 0.0962</size><color>FFFFFF</color><zIndex>29</zIndex><opacity>0</opacity><storyboard><animation property="opacity" from="0" to="0.9" begin="450" duration="250" mode="linear"/></storyboard></image>
+	<image name="wheelStats_frame" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/wheelstats/frame.svg</path><linearSmooth>true</linearSmooth><origin>0 0</origin><pos>0.15540 0.80518</pos><pos ifHelpPrompts="false">0.15540 0.84518</pos><size>0.27520 0.10545</size><color>${frameColor}</color><color ifSubset="frame_color:Dimgrey">696969</color><color ifSubset="frame_color:Silver">C0C0C0</color><color ifSubset="frame_color:Ivory">FFFFF0</color><color ifSubset="frame_color:Lavenderblush">FFF0F5</color><color ifSubset="frame_color:Mistyrose">FFE4E1</color><color ifSubset="frame_color:Lightpink">FFB6C1</color><color ifSubset="frame_color:Deeppink">FF1493</color><color ifSubset="frame_color:Palevioletred">DB7093</color><color ifSubset="frame_color:Plum">DDA0DD</color><color ifSubset="frame_color:Orchid">DA70D6</color><color ifSubset="frame_color:Darkorchid">9932CC</color><color ifSubset="frame_color:Slateblue">6A5ACD</color><color ifSubset="frame_color:Mediumpurple">9370DB</color><color ifSubset="frame_color:Rosybrown">BC8F8F</color><color ifSubset="frame_color:Lightcoral">F08080</color><color ifSubset="frame_color:Tomato">FF6347</color><color ifSubset="frame_color:Orangered">FF4500</color><color ifSubset="frame_color:Crimson">DC143C</color><color ifSubset="frame_color:Lightsalmon">FFA07A</color><color ifSubset="frame_color:Darksalmon">E9967A</color><color ifSubset="frame_color:Indianred">CD5C5C</color><color ifSubset="frame_color:Firebrick">B22222</color><color ifSubset="frame_color:Maroon">800000</color><color ifSubset="frame_color:Papayawhip">FFEFD5</color><color ifSubset="frame_color:Peachpuff">FFDAB9</color><color ifSubset="frame_color:Tan">D2B48C</color><color ifSubset="frame_color:Sandybrown">F4A460</color><color ifSubset="frame_color:Darkorange">FF8C00</color><color ifSubset="frame_color:Chocolate">D2691E</color><color ifSubset="frame_color:Peru">CD853F</color><color ifSubset="frame_color:Sunny">fdde0b</color><color ifSubset="frame_color:Yellowgreen">9ACD32</color><color ifSubset="frame_color:Chartreuse">7FFF00</color><color ifSubset="frame_color:Lime">00FF00</color><color ifSubset="frame_color:Springgreen">00FF7F</color><color ifSubset="frame_color:Darkseagreen">8FBC8F</color><color ifSubset="frame_color:Lightcyan">E0FFFF</color><color ifSubset="frame_color:Paleturquoise">AFEEEE</color><color ifSubset="frame_color:Aquamarine">7FFFD4</color><color ifSubset="frame_color:Aqua">00FFFF</color><color ifSubset="frame_color:Turquoise">40E0D0</color><color ifSubset="frame_color:Teal">008080</color><color ifSubset="frame_color:Cadetblue">5F9EA0</color><color ifSubset="frame_color:Lightskyblue">87CEFA</color><color ifSubset="frame_color:Skyblue">87CEEB</color><color ifSubset="frame_color:Deepskyblue">00BFFF</color><color ifSubset="frame_color:Cornflowerblue">6495ED</color><color ifSubset="frame_color:Steelblue">4682B4</color><color ifSubset="frame_color:Royalblue">4169E1</color><color ifSubset="frame_color:Midnightblue">191970</color><zIndex>30</zIndex><opacity>0</opacity><storyboard><animation property="opacity" from="0" to="1" begin="450" duration="250" mode="linear"/></storyboard></image>
+	<image name="wheelStatsIcon0" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/wheelstats/icon0.svg</path><origin>0 0</origin><pos>0.17240 0.83362</pos><pos ifHelpPrompts="false">0.17240 0.87362</pos><size>0.023 0.041</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="5200" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="9450" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsTrack0" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.21240 0.89008</pos><pos ifHelpPrompts="false">0.21240 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard><animation property="opacity" from="0" to="0.25" begin="700" duration="250" mode="linear"/></storyboard></image>
+	<image name="wheelStatsActive0" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.21240 0.89008</pos><pos ifHelpPrompts="false">0.21240 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="700" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="4950" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsIcon1" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/wheelstats/icon1.svg</path><origin>0 0</origin><pos>0.17240 0.83362</pos><pos ifHelpPrompts="false">0.17240 0.87362</pos><size>0.023 0.041</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="700" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="4950" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsTrack1" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.25136 0.89008</pos><pos ifHelpPrompts="false">0.25136 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard><animation property="opacity" from="0" to="0.25" begin="700" duration="250" mode="linear"/></storyboard></image>
+	<image name="wheelStatsActive1" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.25136 0.89008</pos><pos ifHelpPrompts="false">0.25136 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="5200" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="9450" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsIcon2" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/wheelstats/icon2.svg</path><origin>0 0</origin><pos>0.17240 0.83362</pos><pos ifHelpPrompts="false">0.17240 0.87362</pos><size>0.023 0.041</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="9700" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="13950" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsTrack2" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.29032 0.89008</pos><pos ifHelpPrompts="false">0.29032 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard><animation property="opacity" from="0" to="0.25" begin="700" duration="250" mode="linear"/></storyboard></image>
+	<image name="wheelStatsActive2" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.29032 0.89008</pos><pos ifHelpPrompts="false">0.29032 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="9700" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="13950" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsIcon3" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/wheelstats/icon3.svg</path><origin>0 0</origin><pos>0.17240 0.83362</pos><pos ifHelpPrompts="false">0.17240 0.87362</pos><size>0.023 0.041</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="14200" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="18450" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsIcon4" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/wheelstats/icon4.svg</path><origin>0 0</origin><pos>0.17240 0.83362</pos><pos ifHelpPrompts="false">0.17240 0.87362</pos><size>0.023 0.041</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="18700" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="22950" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsTrack3" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.32928 0.89008</pos><pos ifHelpPrompts="false">0.32928 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard><animation property="opacity" from="0" to="0.25" begin="700" duration="250" mode="linear"/></storyboard></image>
+	<image name="wheelStatsTrack4" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.36824 0.89008</pos><pos ifHelpPrompts="false">0.36824 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard><animation property="opacity" from="0" to="0.25" begin="700" duration="250" mode="linear"/></storyboard></image>
+	<image name="wheelStatsActive3" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.32928 0.89008</pos><pos ifHelpPrompts="false">0.32928 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="14200" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="18450" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<image name="wheelStatsActive4" ifSubset="InfoCustomView:detailed" extra="true"><path>./../../../art/divers/white.png</path><origin>0 0</origin><pos>0.36824 0.89008</pos><pos ifHelpPrompts="false">0.36824 0.93008</pos><size>0.03416 0.0025</size><color>${infoColor}</color><zIndex>30</zIndex><opacity>0</opacity><storyboard repeatAt="700"><animation property="opacity" from="0" to="1" begin="18700" duration="250" mode="linear"/><animation property="opacity" from="1" to="0" begin="22950" duration="250" mode="linear"/><animation property="opacity" from="0" to="0" begin="23199" duration="1"/></storyboard></image>
+	<text name="wheelStatsLabel0" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>NUMBER OF FAVORITE GAMES</text><text lang="fr">NOMBRE DE JEUX FAVORIS</text><text lang="es">NÚMERO DE JUEGOS FAVORITOS</text><text lang="de">ANZAHL DER LIEBLINGSSPIELE</text><text lang="it">NUMERO DI GIOCHI PREFERITI</text><text lang="pt">NÚMERO DE JOGOS FAVORITOS</text>
+		<fontPath>./../../../art/fonts/ubuntu.ttf</fontPath><fontSize>0.016</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.81622</pos><pos ifHelpPrompts="false">0.21240 0.85622</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>${infoColor}</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="wheelStatsLabel0" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="5200" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="5200" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="9450" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="9450" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
 		</storyboard>
-      </text>
+	</control>
+	<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>{binding:favorites}</text><text lang="fr">{binding:favorites}</text><text lang="es">{binding:favorites}</text>
+		<fontPath>./../../../art/fonts/flatwheat.ttf</fontPath><fontSize>0.029</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.84741</pos><pos ifHelpPrompts="false">0.21240 0.88741</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>EBC66DFF</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="systemInfoEx" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="5200" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="5200" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="9450" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="9450" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="wheelStatsLabel1" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>NUMBER OF GAMES PLAYED</text><text lang="fr">NOMBRE DE JEUX JOUÉS</text><text lang="es">NÚMERO DE JUEGOS JUGADOS</text><text lang="de">ANZAHL GESPIELTER SPIELE</text><text lang="it">NUMERO DI GIOCHI GIOCATI</text><text lang="pt">NÚMERO DE JOGOS JOGADOS</text>
+		<fontPath>./../../../art/fonts/ubuntu.ttf</fontPath><fontSize>0.016</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.81622</pos><pos ifHelpPrompts="false">0.21240 0.85622</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>${infoColor}</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="wheelStatsLabel1" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="700" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="700" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="4950" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="4950" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="systemInfoEx2" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>{binding:gamesPlayed} / {binding:total} games</text><text lang="fr">{binding:gamesPlayed} / {binding:total} jeux</text><text lang="es">{binding:gamesPlayed} / {binding:total} juegos</text><text lang="de">{binding:gamesPlayed} / {binding:total} Spiele</text><text lang="it">{binding:gamesPlayed} / {binding:total} giochi</text><text lang="pt">{binding:gamesPlayed} / {binding:total} jogos</text>
+		<fontPath>./../../../art/fonts/flatwheat.ttf</fontPath><fontSize>0.029</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.84741</pos><pos ifHelpPrompts="false">0.21240 0.88741</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>E0E0E0FF</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="systemInfoEx2" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="700" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="700" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="4950" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="4950" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="wheelStatsLabel2" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>MOST PLAYED GAME</text><text lang="fr">JEU LE PLUS JOUÉ</text><text lang="es">JUEGO MÁS JUGADO</text><text lang="de">MEISTGESPIELTES SPIEL</text><text lang="it">GIOCO PIÙ GIOCATO</text><text lang="pt">JOGO MAIS JOGADO</text>
+		<fontPath>./../../../art/fonts/ubuntu.ttf</fontPath><fontSize>0.016</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.81622</pos><pos ifHelpPrompts="false">0.21240 0.85622</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>${infoColor}</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="wheelStatsLabel2" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="9700" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="9700" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="13950" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="13950" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="systemInfoEx3" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>{binding:mostPlayed}</text><text lang="fr">{binding:mostPlayed}</text><text lang="es">{binding:mostPlayed}</text>
+		<fontPath>./../../../art/fonts/ubuntu.ttf</fontPath><fontSize>0.023</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.83778</pos><pos ifHelpPrompts="false">0.21240 0.87778</pos>
+		<size>0.2028 0.050</size><alignment>left</alignment><multiLine>true</multiLine><lineSpacing>1.0</lineSpacing>
+		<color>E0E0E0FF</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="systemInfoEx3" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="9700" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="9700" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="13950" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="13950" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="wheelStatsLabel3" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>LAST PLAYED</text><text lang="fr">DERNIÈRE PARTIE JOUÉE</text><text lang="es">ÚLTIMA PARTIDA</text><text lang="de">ZULETZT GESPIELT</text><text lang="it">ULTIMA PARTITA</text><text lang="pt">ÚLTIMA PARTIDA</text>
+		<fontPath>./../../../art/fonts/ubuntu.ttf</fontPath><fontSize>0.016</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.81622</pos><pos ifHelpPrompts="false">0.21240 0.85622</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>${infoColor}</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="wheelStatsLabel3" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="14200" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="14200" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="18450" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="18450" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="wheelStatsLabel4" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>TOTAL PLAY TIME (D:H:M:S)</text><text lang="fr">TEMPS DE JEU TOTAL (J:H:M:S)</text><text lang="es">TIEMPO DE JUEGO TOTAL (D:H:M:S)</text><text lang="de">GESAMTSPIELZEIT (T:H:M:S)</text><text lang="it">TEMPO DI GIOCO TOTALE (G:H:M:S)</text><text lang="pt">TEMPO TOTAL DE JOGO (D:H:M:S)</text>
+		<fontPath>./../../../art/fonts/ubuntu.ttf</fontPath><fontSize>0.0145</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.81622</pos><pos ifHelpPrompts="false">0.21240 0.85622</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>${infoColor}</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="wheelStatsLabel4" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="18700" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="18700" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="22950" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="22950" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="wheelStatsLast" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>{binding:lastPlayedDate}</text><text lang="fr">{binding:lastPlayedDate}</text><text lang="es">{binding:lastPlayedDate}</text>
+		<fontPath>./../../../art/fonts/flatwheat.ttf</fontPath><fontSize>0.029</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.84741</pos><pos ifHelpPrompts="false">0.21240 0.88741</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>E0E0E0FF</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="wheelStatsLast" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="14200" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="14200" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="18450" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="18450" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
+	<text name="wheelStatsTime" ifSubset="InfoCustomView:detailed" extra="static">
+		<text>{system:gameTime}</text><text lang="fr">{system:gameTime}</text><text lang="es">{system:gameTime}</text>
+		<fontPath>./../../../art/fonts/flatwheat.ttf</fontPath><fontSize>0.029</fontSize>
+		<origin>0 0</origin><pos>0.21240 0.84741</pos><pos ifHelpPrompts="false">0.21240 0.88741</pos>
+		<size>0.2028 0.032</size><alignment>left</alignment><multiLine>false</multiLine>
+		<color>E0E0E0FF</color><glowColor>00000080</glowColor><glowSize>1</glowSize><zIndex>31</zIndex><visible>true</visible><opacity>0</opacity>
+	</text>
+	<control name="wheelStatsTime" ifSubset="InfoCustomView:detailed">
+		<storyboard repeatAt="700">
+			<animation property="offsetX" from="-0.006" to="0" begin="18700" duration="250" mode="easeOut"/>
+			<animation property="opacity" from="0" to="1" begin="18700" duration="250" mode="linear"/>
+			<animation property="offsetX" from="0" to="0.006" begin="22950" duration="250" mode="easeIn"/>
+			<animation property="opacity" from="1" to="0" begin="22950" duration="250" mode="linear"/>
+			<animation property="opacity" from="0" to="0" begin="23199" duration="1"/>
+		</storyboard>
+	</control>
 
-
-		<!-- Animation barre des stats -->
-		<image name="BarAndRound" ifSubset="InfoCustomView:detailed" extra="static">
-			<origin>0.5 0.5</origin>									
-			<size>0.0510417 0.312963</size>									
-			<pos>0.0838542 0.7722222</pos>	
-			<pos ifHelpPrompts="false">0.0838542 0.8122222</pos>	
-			<path>./../../../art/divers/BarAndRound.png</path>
-			<path ifHelpPrompts="false">./../../../art/divers/BarAndRound-alt.png</path>
-			<color>${frameColor}</color>
-			<zIndex>17</zIndex>
-			<opacity>0</opacity>
-			
-			<storyboard>
-				<animation property="opacity" to="1" begin="500" duration="200" mode="linear"/>
-				<animation property="offsetX" to="0.1" begin="1000" duration="500" mode="easeOutCubic"/>
-			</storyboard>
-			
-		</image>
-		
-		
 		<!-- //////////////////////////////////////////////////////////////// -->
 		<!-- Animation barre diagonales  cartouche du bas avec la description -->
 		<!-- //////////////////////////////////////////////////////////////// -->
@@ -759,6 +1032,18 @@
 	
 	
 	
+
+	
+	
+	
+
+	
+	
+	
+
+	
+	
+	
 <view name="system" ifSubset="video-preview:Show">
 
 		<!-- position des vidéos preview quand elles sont affichées -->
@@ -789,6 +1074,15 @@
 		</video>
 		
 </view>
+  
+		
+
+  
+		
+
+  
+		
+
   
 		
 </theme>

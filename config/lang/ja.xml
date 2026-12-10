@@ -2,12 +2,18 @@
 <formatVersion>7</formatVersion>
 <!-- Japan -->
 <variables lang="ja">
+	<dx.aspect.recommended>16:9 推奨</dx.aspect.recommended>
+	<menu.section.general>一般設定</menu.section.general>
+	<menu.section.system>システム表示</menu.section.system>
+	<menu.section.appearance>外観</menu.section.appearance>
+	<menu.section.customization>カスタマイズ</menu.section.customization>
+	<custom.media>カスタムメディア</custom.media>
 
 <subset.region>地域</subset.region>
 <europe>ヨーロッパ</europe>
 <usa>米</usa>
 <japan>日本</japan>
-<systemViewName>システムビュー</systemViewName>
+<systemViewName>システムビューの種類</systemViewName>
 <systemBackgroundName>背景</systemBackgroundName>
 <systembackground.snap>アバターアニメーション</systembackground.snap>
 <systembackground.carboncontrol>ワイヤーレバー</systembackground.carboncontrol>
@@ -69,7 +75,8 @@
 <mediumboxesview>箱 - Mサイズ</mediumboxesview>
 <smallboxesview>箱 - 小サイズ</smallboxesview>
 <gameNameboxesview>ボックス - ゲーム名</gameNameboxesview>
-<user.help>カスタムロゴとニックネームのヘルプ</user.help>
+<user.help>カスタマイズガイド</user.help>
+	<help.profile>ロゴとニックネーム</help.profile>
 
 <arcade.bar.type>アーケードシステムのバースタイル</arcade.bar.type>
 <classic>クラシック</classic>
@@ -97,6 +104,11 @@
 <menu.spacer.gamelist>Gamelist&#160;の設定</menu.spacer.gamelist>
 <menu.spacer.info>情報パネル</menu.spacer.info>
 
+	<help.figurines>フィギュアアドオン</help.figurines>
+	<help.arcade>アーケードアドオン</help.arcade>
+
+	<screenAspectRatio>画面のアスペクト比</screenAspectRatio>
+	<screenRatioDetected>検出済み</screenRatioDetected>
 </variables>
 
 </theme>

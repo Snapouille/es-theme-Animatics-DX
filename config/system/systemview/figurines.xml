@@ -85,6 +85,8 @@
 					<origin>0.5 0.5</origin>
 					<maxSize>0.55 0.55</maxSize>
 					<path>"${themePath}/art/figurines/" + {system:theme} + ".png"</path>
+	<path ifSubset="customMedia:yes">firstfile("${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({system:theme}) + ".png",
+		"${themePath}/art/figurines/" + {system:theme} + ".png")</path>
 					<saturation>1</saturation>
 					<zIndex>5</zIndex>
 					<padding>3 3 -3 -3</padding>
@@ -103,6 +105,8 @@
 					<origin>0.5 0.5</origin>
 					<maxSize>0.55 0.55</maxSize>
 					<path>"${themePath}/art/figurines/" + {system:theme} + ".png"</path>
+	<path ifSubset="customMedia:yes">firstfile("${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({system:theme}) + ".png",
+		"${themePath}/art/figurines/" + {system:theme} + ".png")</path>
 					<saturation>0.9</saturation>
 					<zIndex>6</zIndex>
 					<storyboard event="activate" repeatAt="1000">
@@ -195,6 +199,7 @@
 	
 	<image name="figurine_desc_border, figurine_desc_bg, figurine_title, figurine_title_mask, figurine_desc" ifSubset="figurine-description:Show" extra="true">
 		<visible>true</visible>
+		<visible ifSubset="customMedia:yes">!exists("${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({system:theme}) + ".png")</visible>
 		<visible if="${system.theme} == 'amiga600' 
 				|| 	 ${system.theme} == 'amigademos'
 				|| 	 ${system.theme} == 'auto-allgames'
@@ -273,6 +278,8 @@
 	<text name="figurine_desc" extra="true">
 		<fontPath>${themePath}/art/fonts/BarlowCondensed-Regular.ttf</fontPath>
 		<fontSize>0.024</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3|5-4">0.0204</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0216</fontSize>
 		<size>0.44 0.189</size>									
 		<pos>0.435 0.525</pos>	
 		<pos ifHelpPrompts="true">0.435 0.515</pos>
@@ -287,25 +294,31 @@
 	<text name="figurine_title" extra="true">
 		<size>0.35 0.02</size>									
 		<pos>0.45 0.4175</pos>
+		<pos ifSubset="aspect-ratio:4-3|5-4">0.45 0.4215</pos>
 		<pos ifHelpPrompts="true">0.45 0.4075</pos>
+		<pos ifSubset="aspect-ratio:4-3|5-4" ifHelpPrompts="true">0.45 0.4115</pos>
         <verticalAlignment>top</verticalAlignment>
 		<forceUppercase>1</forceUppercase>
 		<color>${dataColor}</color>
 		<fontPath>${themePath}/art/fonts/gobold-regular.otf</fontPath>
 		<fontSize>0.018</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3|5-4">0.01602</fontSize>
 		<zIndex>5</zIndex>
 	</text>
 	
 	<text name="figurine_title_mask" extra="true">
 		<size>0.35 0.02</size>									
 		<pos>0.451 0.417</pos>
+		<pos ifSubset="aspect-ratio:4-3|5-4">0.451 0.4210</pos>
 		<pos ifHelpPrompts="true">0.45 0.407</pos>
+		<pos ifSubset="aspect-ratio:4-3|5-4" ifHelpPrompts="true">0.45 0.4110</pos>
         <alignment>left</alignment>
         <verticalAlignment>top</verticalAlignment>
 		<forceUppercase>1</forceUppercase>
 		<color>000000</color>
 		<fontPath>${themePath}/art/fonts/gobold-regular_blockmask.ttf</fontPath>
 		<fontSize>0.024</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3|5-4">0.02136</fontSize>
 		<zIndex>4</zIndex>
 	</text>
 
@@ -554,32 +567,43 @@
 		<multiLine>false</multiLine>
 	</text>
 
-	<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" extra="static">
+	<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 		<text>{system:total} ${GamesNumber} • {system:gamesPlayed} ${NumberPlayed} • {system:favorites} ${GamesFavs}</text>
 		<visible>{system:total} &gt; 0 ? 1 : 0</visible>
 	</text>
 
-	<text name="systemInfoEx2" ifSubset="InfoCustomView:detailed" extra="static">
+	<text name="systemInfoEx2" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 		<text>${theme.mostplayed} {system:mostPlayed}</text>
 		<opacity>0</opacity>
 		<color>f9ffa1</color>
 		<visible>{system:total} &gt; 0 ? 1 : 0</visible>
 	</text>
 
-	<text name="systemInfoEx3" ifSubset="InfoCustomView:detailed" extra="static">
+	<text name="systemInfoEx3" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 		<text>${theme.lastplayedLabel} {binding:lastPlayedDate}</text>
 		<opacity>0</opacity>
 		<color>8deaff</color>
 		<visible>{system:total} &gt; 0 ? 1 : 0</visible>
 	</text>
 
-	<text name="systemInfoExNull" ifSubset="InfoCustomView:detailed" extra="static">
+	<text name="systemInfoExNull" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 		<text>0 ${GameNumber}</text>
 		<visible>{system:total} == 0 ? 1 : 0</visible>
 	</text>
 
 
-	<control name="systemInfoEx">
+	<text name="systemInfoEx" ifSubset="InfoCustomView:detailed" extra="static" if="${system.theme} == 'library' || ${system.theme} == 'screenshots'">
+		<text>Number of items : {system:total}</text>
+		<text lang="fr">Nombre d’éléments : {system:total}</text>
+		<text lang="de">Anzahl der Elemente : {system:total}</text>
+		<text lang="es">Número de elementos : {system:total}</text>
+		<text lang="it">Numero di elementi : {system:total}</text>
+		<text lang="pt">Número de elementos : {system:total}</text>
+		<visible>true</visible>
+		<opacity>1</opacity>
+	  </text>
+
+	<control name="systemInfoEx" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 
 		<!-- Animation horizontale sans description système -->
 		<storyboard repeat="forever">
@@ -593,7 +617,7 @@
 		</storyboard>
 	</control>
 
-	<control name="systemInfoEx2">
+	<control name="systemInfoEx2" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 
 		<!-- Animation horizontale sans description système -->
 		<storyboard repeat="forever">
@@ -607,7 +631,7 @@
 		</storyboard>
 	</control>
 
-	<control name="systemInfoEx3">
+	<control name="systemInfoEx3" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots' &amp;&amp; ${system.theme} != 'retrobat'">
 
 		<!-- Animation horizontale sans description système -->
 		<storyboard repeat="forever">

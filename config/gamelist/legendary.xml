@@ -364,7 +364,11 @@ originally based on: "carbon"
   
 	<image name="ecran_console" extra="static">
 		<pos>0.53 0.149</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.5747979 0.149</pos>
 		<size>0.4427083 0.525</size>
+		<size ifSubset="aspect-ratio:4-3">0.4427083 0.3937500</size>
+		<size ifSubset="aspect-ratio:16-10">0.4427083 0.4725000</size>
+			<size ifSubset="aspect-ratio:21-9">0.3373016 0.525</size>
 		<scale>0.85</scale>
 		<path>./../../system/ecran_console-default.png</path>
 		<path>./../../system/${system.theme}/ecran_console.png</path>
@@ -374,8 +378,14 @@ originally based on: "carbon"
 			<storyboard event="open">
 				<animation property="x" to="0.575" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+				<animation property="x" to="0.6090836" begin="1200" duration="200" mode="linear"/>
+			</storyboard>
 			<storyboard event="activate">
 					<animation property="x" to="0.575" begin="1200" duration="200" mode="linear"/>
+			</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+					<animation property="x" to="0.6090836" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 			<storyboard event="deactivate">
 					<animation property="opacity" to="0" duration="1" mode="linear"/>
@@ -387,15 +397,25 @@ originally based on: "carbon"
 		<path>./../../art/divers/white.png</path>
 		<color>000000</color>
 		<origin>0.5 0.5</origin>
-		<size>0.3223958 0.325</size>									
-		<pos>0.7177604 0.3884259</pos>			
+		<size>0.3223958 0.325</size>
+		<size ifSubset="aspect-ratio:4-3">0.3223958 0.2437500</size>
+		<size ifSubset="aspect-ratio:16-10">0.3223958 0.2925000</size>
+			<size ifSubset="aspect-ratio:21-9">0.2456349 0.325</size>									
+		<pos>0.7177604 0.3884259</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7178534 0.3884259</pos>			
 		<zIndex>14</zIndex>
 		<zIndex>14</zIndex>
 			<storyboard event="open">
 				<animation property="x" to="0.7627604" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+				<animation property="x" to="0.7521391" begin="1200" duration="200" mode="linear"/>
+			</storyboard>
 			<storyboard event="activate">
 					<animation property="x" to="0.7627604" begin="1200" duration="200" mode="linear"/>
+			</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+					<animation property="x" to="0.7521391" begin="1200" duration="200" mode="linear"/>
 			</storyboard>
 			<storyboard event="deactivate">
 					<animation property="opacity" to="0" duration="1" mode="linear"/>
@@ -458,8 +478,12 @@ originally based on: "carbon"
 		<visible>true</visible>
 
 		<pos>0.718 0.3897</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.718036 0.3897</pos>
 		<!-- <maxSize>0.32 0.32</maxSize> -->
 		<size>0.32 0.32</size>
+		<size ifSubset="aspect-ratio:4-3">0.32 0.2400000</size>
+		<size ifSubset="aspect-ratio:16-10">0.32 0.2880000</size>
+			<size ifSubset="aspect-ratio:21-9">0.2438095 0.32</size>
 		<delay>1.4</delay>
 		<loops>1</loops>
 		<roundCorners>0</roundCorners>
@@ -469,9 +493,15 @@ originally based on: "carbon"
 		<storyboard event="open">
 			<animation property="x" to="0.763" begin="1200" duration="200" mode="linear"/>
 		</storyboard>
+			<storyboard event="open" ifSubset="aspect-ratio:21-9">
+			<animation property="x" to="0.7523217" begin="1200" duration="200" mode="linear"/>
+		</storyboard>
 			
 		<storyboard event="activate">
 				<animation property="x" to="0.763" begin="1200" duration="200" mode="linear"/>
+		</storyboard>
+			<storyboard event="activate" ifSubset="aspect-ratio:21-9">
+				<animation property="x" to="0.7523217" begin="1200" duration="200" mode="linear"/>
 		</storyboard>
 			
 		<storyboard event="deactivate">
@@ -484,10 +514,15 @@ originally based on: "carbon"
   
 	 
 	<!-- Position de la jaquette <maxSize>x y</maxSize> x=largeur y=hauteur  -->
-	<image name="md_thumbnail">
+	<image name="md_thumbnail"><visible>false</visible></image>
+	<image extra="true" name="dx_legendary_boxfront">
+		<path>{game:thumbnail}</path>
+		<path ifSubset="boxfrontDisplay:3d">firstfile({game:boxart},{game:thumbnail})</path>
 		<origin>0.40 0.50</origin>
 		<pos>0.368 0.34</pos> 
 		<maxSize>0.233 0.55</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.233 0.4125000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.233 0.4950000</maxSize>
 		<scale>0.55</scale>
 		<zIndex>100</zIndex>
 		<roundCorners>0.01</roundCorners>
@@ -630,22 +665,31 @@ originally based on: "carbon"
 	</image>
 	
 	<image name="console-collection-top" extra="true">
-		<size>0.0001 0.0046296</size>									
+		<size>0.0001 0.0046296</size>
+			<size ifSubset="aspect-ratio:21-9">0.0000762 0.0046296</size>									
 		<pos>0.6908854 0.0060185</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6981709 0.0060185</pos>
 			<storyboard>
 				<animation property="w" to="0.1619792" begin="" duration="600" mode="Linear"/>
+			</storyboard>
+			<storyboard ifSubset="aspect-ratio:21-9">
+				<animation property="w" to="0.1250001" begin="" duration="600" mode="Linear"/>
 			</storyboard>	
     </image>
 	<image name="console-collection-left" extra="true">
-		<size>0.003125 0.0001</size>									
-		<pos>0.6114583 0.0791667</pos>	
+		<size>0.003125 0.0001</size>
+			<size ifSubset="aspect-ratio:21-9">0.002381 0.0001</size>									
+		<pos>0.6114583 0.0791667</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.6368613 0.0791667</pos>	
 			<storyboard>
 				<animation property="h" to="0.1509259" begin="" duration="600" mode="Linear"/>
 			</storyboard>	
     </image>
 	<image name="console-collection-right" extra="true">
-		<size>0.003125 0.0001</size>									
-		<pos>0.7723958 0.0791667</pos>		
+		<size>0.003125 0.0001</size>
+			<size ifSubset="aspect-ratio:21-9">0.002381 0.0001</size>									
+		<pos>0.7723958 0.0791667</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.7594804 0.0791667</pos>		
 			<storyboard>
 				<animation property="h" to="0.1509259" begin="" duration="600" mode="Linear"/>
 			</storyboard>	
@@ -657,9 +701,12 @@ originally based on: "carbon"
 	<image name="controller2" extra="true">
 		<tile>false</tile>
 		<origin>0.5 0.5</origin>									
-		<pos>0.6919271 0.0819444</pos>	
+		<pos>0.6919271 0.0819444</pos>
+		<pos ifSubset="aspect-ratio:21-9">0.6981709 0.0791667</pos>	
 		<y if="${system.theme} == 'windows' ||${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == '3ds' || ${system.theme} == 'xbox360' ">0.0819444</y>									
-		<maxSize>0.13 0.12</maxSize>									
+		<maxSize>0.13 0.12</maxSize>
+		<maxSize ifSubset="aspect-ratio:21-9">0.108 0.11</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.13 0.108</maxSize>									
 		<zIndex>99</zIndex>
 		<linearSmooth>true</linearSmooth>
 		<horizontalAlignment>center</horizontalAlignment>
@@ -872,8 +919,10 @@ originally based on: "carbon"
 	<!-- Position et animation du logo du jeu  -->
 	<image name="md_marquee">
 		<pos>0.145 0.08</pos>
+			<pos ifSubset="aspect-ratio:21-9">0.1555 0.08</pos>
 		<y if="${system.theme} == 'windows' ||${system.theme} == 'switch' || ${system.theme} == 'wiiu' || ${system.theme} == 'ps3' || ${system.theme} == '3ds' || ${system.theme} == 'xbox360' ">0.08</y>									
 		<maxSize>0.25 0.09</maxSize>
+			<maxSize ifSubset="aspect-ratio:21-9">0.1904762 0.09</maxSize>
 		<scale>0</scale>
 		<!-- <default>./../../art/divers/nologo.png</default> -->
 		
@@ -1479,4 +1528,21 @@ originally based on: "carbon"
     
  </customView>
 
+<customView name="legendary" ifSubset="aspect-ratio:21-9">
+    <datetime name="md_releasedate">
+        <storyboard event="open">
+            <animation property="pos" to="0.925 0.715" begin="1200" duration="200" mode="linear"/>
+            <animation property="color" to="dddddd" begin="1200" duration="200" mode="linear"/>
+            <animation property="rotation" to="-90" begin="1200" duration="200" mode="linear"/>
+        </storyboard>
+        <storyboard event="activate">
+            <animation property="pos" to="0.925 0.715" begin="1200" duration="200" mode="linear"/>
+            <animation property="color" to="dddddd" begin="1200" duration="200" mode="linear"/>
+            <animation property="rotation" to="-90" begin="1200" duration="200" mode="linear"/>
+        </storyboard>
+        <storyboard event="deactivate">
+            <animation property="opacity" to="0" duration="1" mode="linear"/>
+        </storyboard>
+    </datetime>
+</customView>
 </theme>
