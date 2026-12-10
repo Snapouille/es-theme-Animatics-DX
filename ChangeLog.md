@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="./README.md"><img src="https://github.com/user-attachments/assets/e402c352-9558-4da6-b74e-4e5c529bbd44" width="85%" alt="Animatics-DX"></a>
+  <a href="./README.md"><img src="https://github.com/user-attachments/assets/d6785eb5-3268-43f9-96fd-2ab07d3f57d1" width="85%" alt="Animatics-DX"></a>
 </p>
 
 <h1 align="center">Historique des versions</h1>

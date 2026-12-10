@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e402c352-9558-4da6-b74e-4e5c529bbd44" width="85%" alt="Animatics-DX">
+  <img src="https://github.com/user-attachments/assets/d6785eb5-3268-43f9-96fd-2ab07d3f57d1" width="85%" alt="Animatics-DX">
 </p>
 
 <h3 align="center">Bring your retro gaming collection to life.</h3>
 
-<img align="left" src="https://github.com/user-attachments/assets/83814e9f-4b2d-4730-8eeb-f5961afaef0c" width="210" alt="Beneath a Steel Sky">
+<img align="left" src="https://github.com/user-attachments/assets/34485862-b1e0-4101-98e2-5f733491ebab" width="210" alt="Beneath a Steel Sky">
 
-<img align="right" src="https://github.com/user-attachments/assets/1b1b9566-a1e2-47fa-afa8-9576f14341c7" width="210" alt="Alex Kidd in Shinobi World">
+<img align="right" src="https://github.com/user-attachments/assets/aa320701-d84d-4730-aea2-312523734345" width="210" alt="Alex Kidd in Shinobi World">
 
 <p align="center">
  <a href="./ChangeLog_EN.md" title="View Changelog">
@@ -95,31 +95,31 @@ Six animated system views, each offering a unique way to explore your gaming col
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Figurines</strong> <img src="https://img.shields.io/badge/DEFAULT%20VIEW-FFFF00?style=flat-square" alt="DEFAULT VIEW" height="18"></p>
-      <img src="https://github.com/user-attachments/assets/2bd316d3-9d35-4778-bf07-1e8b593a79a4" alt="System Views: Figurines" width="100%">
+      <img src="https://github.com/user-attachments/assets/ebf1ca4a-bc34-47a4-920c-dc51aa9fce7e" alt="System Views: Figurines" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Wheel Animatics</strong></p>
-      <img src="https://github.com/user-attachments/assets/1d005b70-f16f-4211-bb17-98eef46f7cee" alt="System Views: Wheel Animatics" width="100%">
+      <img src="https://github.com/user-attachments/assets/c9c853bb-ab78-4a5d-8c13-bff3969660d8" alt="System Views: Wheel Animatics" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Wheel</strong></p>
-      <img src="https://github.com/user-attachments/assets/5441ac83-cc18-4267-a7fe-3d3a90d12f2f" alt="System Views: Wheel" width="100%">
+      <img src="https://github.com/user-attachments/assets/817287db-307b-4a02-8a0c-6b3a78e16e67" alt="System Views: Wheel" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Vertical</strong></p>
-      <img src="https://github.com/user-attachments/assets/367bf4ab-69d1-4f44-9ed1-766c92a68b40" alt="System Views: Vertical" width="100%">
+      <img src="https://github.com/user-attachments/assets/ce8a2df8-c0cf-41fa-9644-9a5fbe7ed6d8" alt="System Views: Vertical" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Horizontal</strong></p>
-      <img src="https://github.com/user-attachments/assets/7f11be38-d0aa-4ab5-a0f9-d998684e3807" alt="System Views: Horizontal" width="100%">
+      <img src="https://github.com/user-attachments/assets/abc648cf-2489-411b-b0b7-b0028823c916" alt="System Views: Horizontal" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Grid</strong></p>
-      <img src="https://github.com/user-attachments/assets/f259860e-5f1b-45ec-b0ff-9ee0a20d69ab" alt="System Views: Grid" width="100%">
+      <img src="https://github.com/user-attachments/assets/80f4be71-1f06-476d-a153-672a17fc745f" alt="System Views: Grid" width="100%">
     </td>
   </tr>
 </table>
@@ -137,61 +137,61 @@ Explore different layouts designed to showcase your games, artwork, videos and f
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Dark</strong></p>
-      <img src="https://github.com/user-attachments/assets/fc5b830c-c6ca-42c6-a86f-afe31bd181ff" alt="GameList Views: Detailed — Dark" width="100%">
+      <img src="https://github.com/user-attachments/assets/01cdbd42-7995-4749-9a5f-aaff717a5c9c" alt="GameList Views: Detailed — Dark" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Light</strong></p>
-      <img src="https://github.com/user-attachments/assets/ee3dec97-ad39-4b0e-8405-105af91e6500" alt="GameList Views: Detailed — Light" width="100%">
+      <img src="https://github.com/user-attachments/assets/6c55e756-42f5-466c-a75f-08b410c8bd8d" alt="GameList Views: Detailed — Light" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Figurama</strong> <img src="https://img.shields.io/badge/NEW-238636?style=flat-square" alt="NEW" height="18"></p>
-      <img src="https://github.com/user-attachments/assets/ce5c0d52-d2f0-43ec-b7c5-dc39c1e98a5a" alt="GameList Views: Figurama" width="100%">
+      <img src="https://github.com/user-attachments/assets/d5cc128c-7162-4b8b-8f6f-10dec953f924" alt="GameList Views: Figurama" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Collector</strong></p>
-      <img src="https://github.com/user-attachments/assets/39804225-43c1-4aa2-ad5d-4f9247c98239" alt="GameList Views: Collector" width="100%">
+      <img src="https://github.com/user-attachments/assets/ce3bd519-7c3b-40db-91d7-d157d99f8625" alt="GameList Views: Collector" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Game Carousel</strong></p>
-      <img src="https://github.com/user-attachments/assets/58439dd7-aed5-4889-a14e-22d8b0974eb2" alt="GameList Views: Game Carousel" width="100%">
+      <img src="https://github.com/user-attachments/assets/62821382-3437-4859-81b1-baf26d52e1fc" alt="GameList Views: Game Carousel" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Legendary</strong></p>
-      <img src="https://github.com/user-attachments/assets/75e91758-5f4b-40db-95c6-7244125a63d0" alt="GameList Views: Legendary" width="100%">
+      <img src="https://github.com/user-attachments/assets/169d0bba-2d14-45d8-8deb-c5bb66f1e74e" alt="GameList Views: Legendary" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Primacy</strong></p>
-      <img src="https://github.com/user-attachments/assets/17f13ac8-2881-43c2-88f9-73931883634c" alt="GameList Views: Primacy" width="100%">
+      <img src="https://github.com/user-attachments/assets/c006d29f-a7f8-4058-847e-65ea435a4c3a" alt="GameList Views: Primacy" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Boxes</strong></p>
-      <img src="https://github.com/user-attachments/assets/52eff029-3c8a-4094-b1cf-580bb8823945" alt="GameList Views: Boxes" width="100%">
+      <img src="https://github.com/user-attachments/assets/e009e437-38cd-45ce-8eb8-742eef08f4f5" alt="GameList Views: Boxes" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>VideoFull</strong></p>
-      <img src="https://github.com/user-attachments/assets/a980b3f1-29c1-4df0-b5f3-e6f8c6cba764" alt="GameList Views: VideoFull" width="100%">
+      <img src="https://github.com/user-attachments/assets/384aa8f7-0a18-479a-a84a-d5508783f2d5" alt="GameList Views: VideoFull" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>Grid</strong></p>
-      <img src="https://github.com/user-attachments/assets/a5bc8dd3-6714-4ca2-b41e-261adc7a731c" alt="GameList Views: Grid" width="100%">
+      <img src="https://github.com/user-attachments/assets/27c3d22f-8a9d-485a-b3ed-e0f90cf7cc3e" alt="GameList Views: Grid" width="100%">
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <p align="center"><strong>Fanart</strong></p>
-      <img src="https://github.com/user-attachments/assets/6319e8ee-5546-4d0a-8d17-49ef310a3a1b" alt="GameList Views: Fanart" width="100%">
+      <img src="https://github.com/user-attachments/assets/61b48be6-5df9-48e5-9576-5654bd6d0de7" alt="GameList Views: Fanart" width="100%">
     </td>
     <td width="50%" align="center">
       <p align="center"><strong>RVGM</strong></p>
-      <img src="https://github.com/user-attachments/assets/886a9b5e-73dd-49b2-92a4-8e570e21e2f4" alt="GameList Views: RVGM" width="100%">
+      <img src="https://github.com/user-attachments/assets/cdb80063-cc2f-42f9-a12a-de628b33296d" alt="GameList Views: RVGM" width="100%">
     </td>
   </tr>
 </table>
@@ -228,7 +228,7 @@ Customization guides are available directly from the theme configuration menu.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/5f4ba02d-b505-40ac-ae94-ecb3a6d2aabb" alt="Logo and Nickname Guide" width="100%">
+<img src="https://github.com/user-attachments/assets/c3838c07-08c0-4818-b823-2a3e70c794c6" alt="Logo and Nickname Guide" width="100%">
 
 </details>
 
@@ -237,7 +237,7 @@ Customization guides are available directly from the theme configuration menu.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/3b1b891b-70bc-4010-8b77-0bb800a8c48d" alt="Custom Media Guide" width="100%">
+<img src="https://github.com/user-attachments/assets/542bddc6-ebd3-4eed-b304-49585df090f5" alt="Custom Media Guide" width="100%">
 
 </details>
 
@@ -252,7 +252,7 @@ Enhance your Animatics-DX experience with optional content packs.
 Expand your collection with additional system and game figurines.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ed70702c-7ceb-4453-aa5f-042d234b020f" alt="Figurines Add-on" width="100%">
+  <img src="https://github.com/user-attachments/assets/b4c9ba25-1b49-49e0-a3e9-5a57268611cc" alt="Figurines Add-on" width="100%">
 </p>
 
 <p align="center">
@@ -266,7 +266,7 @@ Expand your collection with additional system and game figurines.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/2235c924-03c0-42d0-8559-0422aae25505" alt="Figurines Add-on Guide" width="100%">
+<img src="https://github.com/user-attachments/assets/cb910a50-c7b4-4083-8712-a98c2742074b" alt="Figurines Add-on Guide" width="100%">
 
 </details>
 
@@ -277,7 +277,7 @@ Expand your collection with additional system and game figurines.
 Enhance your arcade experience with dedicated cabinets and artwork.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e1f8467d-55e0-4145-8912-65ca2ac9b072" alt="Arcade Add-on" width="100%">
+  <img src="https://github.com/user-attachments/assets/565b54db-7cf3-41ef-aa36-9f8cc3a8357e" alt="Arcade Add-on" width="100%">
 </p>
 
 <p align="center">
@@ -291,7 +291,7 @@ Enhance your arcade experience with dedicated cabinets and artwork.
 
 <br>
 
-<img src="https://github.com/user-attachments/assets/f3090495-706d-425f-a907-48349778e9b1" alt="Arcade Add-on Guide" width="100%">
+<img src="https://github.com/user-attachments/assets/7b3df795-7c98-4633-bf13-36bb42a7a213" alt="Arcade Add-on Guide" width="100%">
 
 </details>
 
