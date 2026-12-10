@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='UTF-8'?>
 <theme>
 <formatVersion>7</formatVersion>
 
@@ -17,10 +18,7 @@
 		<visible>false</visible>
 	</text>
 	
-	<image name="md_image,thumbnail_ID, controller2
-				rvgm-playcount-icon, rvgm-date-icon, rvgm-developer-icon, rvgm-publisher-icon, rvgm-genre-icon, rvgm-lastplayed-icon, rvgm-gametime-icon, icon-pads
-				bg-infos, border-info-top, border-info-bottom, border-info-left, border-info-right
-				overlay_fixe, overlay_fanart_fixe, overlay_fanart, frame_barreAnim"> 
+	<image name="md_image,thumbnail_ID, controller2     rvgm-playcount-icon, rvgm-date-icon, rvgm-developer-icon, rvgm-publisher-icon, rvgm-genre-icon, rvgm-lastplayed-icon, rvgm-gametime-icon, icon-pads     bg-infos, border-info-top, border-info-bottom, border-info-left, border-info-right     overlay_fixe, overlay_fanart_fixe, overlay_fanart, frame_barreAnim"> 
 		<visible>false</visible>
 	</image>
 	
@@ -41,6 +39,7 @@
 	<!-- deplacement léger sur la droite de tout le bloc de la textlist -->
 	<!-- + déplacement vers le haut quand la barre d'aide et afficher -->
 	<textlist extra="true" name="gamelist">
+		<fontSize ifSubset="aspect-ratio:4-3, gamelistFontSize:auto">0.019</fontSize>
 		<pos>0.862 0.526</pos>									
 		<pos ifHelpPrompts="true">0.862 0.506</pos>									
 	</textlist>
@@ -59,13 +58,33 @@
 		<offsetX>0.008</offsetX>									
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>									
 	</image>
+
+	<image name="overlay_gamelist" extra="true">
+			<gradientType>vertical</gradientType>
+			<color>313131</color>
+			<colorEnd>1C1C1C</colorEnd>
+			<color ifSubset="gamelistColor:Black">121212</color>
+			<colorEnd ifSubset="gamelistColor:Black">000000</colorEnd>
+			<color ifSubset="gamelistColor:Anthracite">313131</color>
+			<colorEnd ifSubset="gamelistColor:Anthracite">1C1C1C</colorEnd>
+			<color ifSubset="gamelistColor:Slate Grey">3C444C</color>
+			<colorEnd ifSubset="gamelistColor:Slate Grey">272F37</colorEnd>
+			<color ifSubset="gamelistColor:Midnight Blue">222E3A</color>
+			<colorEnd ifSubset="gamelistColor:Midnight Blue">0F1B27</colorEnd>
+			<color ifSubset="gamelistColor:Petrol Blue">223F43</color>
+			<colorEnd ifSubset="gamelistColor:Petrol Blue">0F2B2F</colorEnd>
+			<color ifSubset="gamelistColor:Graphite Brown">3C3531</color>
+			<colorEnd ifSubset="gamelistColor:Graphite Brown">27201C</colorEnd>
+			<color ifSubset="gamelistColor:Forest Green">2E3E35</color>
+			<colorEnd ifSubset="gamelistColor:Forest Green">1A2A21</colorEnd>
+			<color ifSubset="gamelistColor:Dark Burgundy">443138</color>
+			<colorEnd ifSubset="gamelistColor:Dark Burgundy">2F1C23</colorEnd>
+			<color ifSubset="gamelistColor:auto">313131</color>
+			<colorEnd ifSubset="gamelistColor:auto">1C1C1C</colorEnd>
+			<path>./../../art/divers/white.png</path>
+	</image>
 	
-	<image name="md_manual,md_nomanual, ghost_manual, 
-	             md_savestate,md_nosavestate,ghost_savestate
-				 md_kidgame, md_notkidgame, ghost_kidgame
-				 md_map, md_nomap, ghost_md_map
-				 md_cheevos,md_notcheevos, ghost_cheevos
-				 md_hidden, ghost_hidden">
+	<image name="md_manual,md_nomanual, ghost_manual,                md_savestate,md_nosavestate,ghost_savestate      md_kidgame, md_notkidgame, ghost_kidgame      md_map, md_nomap, ghost_md_map      md_cheevos,md_notcheevos, ghost_cheevos      md_hidden, ghost_hidden">
 		<offsetX>-0.022</offsetX>									
 		<offsetY ifHelpPrompts="true">-0.02</offsetY>									
 	</image>
@@ -92,25 +111,25 @@
 		<path ifSubset="artworkregion:jp">./../../art/logos/jp/${system.theme}.png</path>
 		
 		  <storyboard event="open" repeat="forever">
-			<animation enabled="exists({game:marquee})" property="scale" 	to="0.1" 	begin="500" duration="200" mode="easeIn"/>
-			<animation enabled="exists({game:marquee})" property="opacity" 	to="0" 		begin="650" duration="50" mode="linear"/>
-			<animation enabled="exists({game:marquee})" property="opacity" 	to="1" 		begin="9150" duration="50" mode="linear"/>
-			<animation enabled="exists({game:marquee})" property="scale" 	to="1" 		begin="9100" duration="200" mode="easeIn"/>
-			<animation enabled="exists({game:marquee})" property="scale" 	to="1" 		begin="13999" duration="1" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="0.1" begin="500" duration="200" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="opacity" to="0" begin="650" duration="50" mode="linear"/>
+			<animation enabled="exists({game:marquee})" property="opacity" to="1" begin="9150" duration="50" mode="linear"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="1" begin="9100" duration="200" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="1" begin="13999" duration="1" mode="easeIn"/>
 		  </storyboard>
 		  <storyboard event="activateNext" repeat="forever">
-			<animation enabled="exists({game:marquee})" property="scale" 	to="0.1" 	begin="500" duration="200" mode="easeIn"/>
-			<animation enabled="exists({game:marquee})" property="opacity" 	to="0" 		begin="650" duration="50" mode="linear"/>
-			<animation enabled="exists({game:marquee})" property="opacity" 	to="1" 		begin="9150" duration="50" mode="linear"/>
-			<animation enabled="exists({game:marquee})" property="scale" 	to="1" 		begin="9100" duration="200" mode="easeIn"/>
-			<animation enabled="exists({game:marquee})" property="scale" 	to="1" 		begin="13999" duration="1" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="0.1" begin="500" duration="200" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="opacity" to="0" begin="650" duration="50" mode="linear"/>
+			<animation enabled="exists({game:marquee})" property="opacity" to="1" begin="9150" duration="50" mode="linear"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="1" begin="9100" duration="200" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="1" begin="13999" duration="1" mode="easeIn"/>
 		  </storyboard>
 		  <storyboard event="activatePrev" repeat="forever">
-			<animation enabled="exists({game:marquee})" property="scale" 	to="0.1" 	begin="500" duration="200" mode="easeIn"/>
-			<animation enabled="exists({game:marquee})" property="opacity" 	to="0" 		begin="650" duration="50" mode="linear"/>
-			<animation enabled="exists({game:marquee})" property="opacity" 	to="1" 		begin="9150" duration="50" mode="linear"/>
-			<animation enabled="exists({game:marquee})" property="scale" 	to="1" 		begin="9100" duration="200" mode="easeIn"/>
-			<animation enabled="exists({game:marquee})" property="scale" 	to="1" 		begin="13999" duration="1" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="0.1" begin="500" duration="200" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="opacity" to="0" begin="650" duration="50" mode="linear"/>
+			<animation enabled="exists({game:marquee})" property="opacity" to="1" begin="9150" duration="50" mode="linear"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="1" begin="9100" duration="200" mode="easeIn"/>
+			<animation enabled="exists({game:marquee})" property="scale" to="1" begin="13999" duration="1" mode="easeIn"/>
 		  </storyboard>
 		<storyboard event="deactivateNext">
 			<animation property="opacity" to="0" duration="1" mode="linear"/>
@@ -130,25 +149,25 @@
 		<opacity>0</opacity>
 		
 		  <storyboard event="open" repeat="forever">
-			<animation property="opacity" 	to="1" 	begin="650" duration="50" 	mode="linear"/>
-			<animation property="scale" 	to="1" 	begin="600" duration="200" mode="easeIn"/>
-			<animation property="scale" 	to="0" 	begin="9000" duration="200" mode="easeIn"/>
-			<animation property="opacity" 	to="1"	begin="9150" duration="50" 	mode="linear"/>
-			<animation property="opacity" 	to="1"	begin="13999" duration="1" 	mode="linear"/>
+			<animation property="opacity" to="1" begin="650" duration="50" mode="linear"/>
+			<animation property="scale" to="1" begin="600" duration="200" mode="easeIn"/>
+			<animation property="scale" to="0" begin="9000" duration="200" mode="easeIn"/>
+			<animation property="opacity" to="1" begin="9150" duration="50" mode="linear"/>
+			<animation property="opacity" to="1" begin="13999" duration="1" mode="linear"/>
 		  </storyboard>
 		  <storyboard event="activateNext" repeat="forever">
-			<animation property="opacity" 	to="1" 	begin="650" duration="50" 	mode="linear"/>
-			<animation property="scale" 	to="1" 	begin="600" duration="200" mode="easeIn"/>
-			<animation property="scale" 	to="0" 	begin="9000" duration="200" mode="easeIn"/>
-			<animation property="opacity" 	to="1"	begin="9150" duration="50" 	mode="linear"/>
-			<animation property="opacity" 	to="1"	begin="13999" duration="1" 	mode="linear"/>
+			<animation property="opacity" to="1" begin="650" duration="50" mode="linear"/>
+			<animation property="scale" to="1" begin="600" duration="200" mode="easeIn"/>
+			<animation property="scale" to="0" begin="9000" duration="200" mode="easeIn"/>
+			<animation property="opacity" to="1" begin="9150" duration="50" mode="linear"/>
+			<animation property="opacity" to="1" begin="13999" duration="1" mode="linear"/>
 		  </storyboard>
-		  <storyboard  event="activatePrev" repeat="forever">
-			<animation property="opacity" 	to="1" 	begin="650" duration="50" 	mode="linear"/>
-			<animation property="scale" 	to="1" 	begin="600" duration="200" mode="easeIn"/>
-			<animation property="scale" 	to="0" 	begin="9000" duration="200" mode="easeIn"/>
-			<animation property="opacity" 	to="1"	begin="9150" duration="50" 	mode="linear"/>
-			<animation property="opacity" 	to="1"	begin="13999" duration="1" 	mode="linear"/>
+		  <storyboard event="activatePrev" repeat="forever">
+			<animation property="opacity" to="1" begin="650" duration="50" mode="linear"/>
+			<animation property="scale" to="1" begin="600" duration="200" mode="easeIn"/>
+			<animation property="scale" to="0" begin="9000" duration="200" mode="easeIn"/>
+			<animation property="opacity" to="1" begin="9150" duration="50" mode="linear"/>
+			<animation property="opacity" to="1" begin="13999" duration="1" mode="linear"/>
 		  </storyboard>
 		<storyboard event="deactivateNext">
 			<animation property="opacity" to="0" duration="1" mode="linear"/>
@@ -182,27 +201,1243 @@
 	</image>
 
 	<image name="textlist_droit" extra="true">
-		<size>0.0020833 0.9342593</size>									
-		<pos>0.9817708 0.500463</pos>									
+		<size>0.003125000 0.892592593</size>									
+		<pos>0.981250000 0.521296296</pos>									
 	</image>
 
 	<image name="textlist_haut" extra="true">
-		<size>0.2416667 0.0037037</size>									
-		<pos>0.8619792 0.0333333</pos>									
+		<size>0.1338334 0.0055556</size>									
+		<pos>0.8080625 0.0333333</pos>									
 	</image>
+	<image name="textlist_haut_fragment" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>57</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<size>0.041145833 0.005555556</size>									
+		<pos>0.937239583 0.033333333</pos>									
+	</image>
+	<image name="textlist_haut_segment1" extra="true">
+		<path>${themePath}/art/divers/collector_tech_join.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>57</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<size>0.0208333 0.0111111</size>									
+		<pos>0.8947188 0.0333333</pos>									
+	</image>
+	
+	
 
 	<image name="textlist_bas" extra="true">
 		<size>0.2416667 0.0037037</size>									
 		<pos>0.8619792 0.9657407</pos>									
 	</image>
 	
+
+	<image name="collector_tech_corner_list" extra="true">
+    <path>${themePath}/art/divers/collector_list_corner_hd.png</path>
+    <color>${baseColor}</color>
+    <origin>0 0</origin>
+    <pos>0.957812500 0.030555556</pos>
+    <size>0.025000000 0.044444444</size>
+    <zIndex>58</zIndex>
+    <offsetY ifHelpPrompts="true">-0.02</offsetY>
+    <linearSmooth>true</linearSmooth>
+</image>
+
+
+	<image name="collector_list_corner_info" extra="true">
+		<path>${themePath}/art/divers/collector_list_corner_info_hd.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<pos>0.957812500 0.030555556</pos>
+		<size>0.025 0.044444444</size>
+		<opacity>0.6</opacity>
+		<linearSmooth>true</linearSmooth>
+		<zIndex>58</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
+	</image>
+<!-- Renfort droit textlist -->
+	<image name="renfort_textlist_corps" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${baseColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>59</zIndex>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<pos>0.9802083 0.7601852</pos>
+		<size>0.0072917 0.2111111</size>
+	</image>
+
+	<image name="renfort_textlist_segment_01" extra="true">
+		<pos>0.9802083 0.6668210</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_01_light" extra="true">
+		<pos>0.9802083 0.6668210</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="600" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="730" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16580" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19325" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19395" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22000" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22130" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="600" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="730" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16580" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19325" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19395" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22000" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22130" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="600" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="730" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16580" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19325" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19395" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22000" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22130" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_02" extra="true">
+		<pos>0.9802083 0.6837963</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_02_light" extra="true">
+		<pos>0.9802083 0.6837963</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="720" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="850" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16680" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16760" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19250" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19320" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22110" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22240" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="720" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="850" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16680" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16760" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19250" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19320" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22110" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22240" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="720" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="850" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16680" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16760" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19250" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19320" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22110" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22240" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_03" extra="true">
+		<pos>0.9802083 0.7007716</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_03_light" extra="true">
+		<pos>0.9802083 0.7007716</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="840" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="970" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16848" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16928" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19175" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19245" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22220" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22350" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="840" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="970" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16848" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16928" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19175" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19245" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22220" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22350" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="840" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="970" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="16848" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="16928" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19175" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19245" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22220" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22350" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_04" extra="true">
+		<pos>0.9802083 0.7177469</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_04_light" extra="true">
+		<pos>0.9802083 0.7177469</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="960" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1090" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17004" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17084" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19100" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19170" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22330" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22460" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="960" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1090" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17004" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17084" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19100" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19170" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22330" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22460" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="960" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1090" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17004" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17084" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19100" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19170" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22330" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22460" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_05" extra="true">
+		<pos>0.9802083 0.7347222</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_05_light" extra="true">
+		<pos>0.9802083 0.7347222</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1080" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1210" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17148" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17228" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19025" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19095" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22570" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1080" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1210" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17148" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17228" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19025" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19095" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22570" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1080" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1210" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17148" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17228" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="19025" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19095" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22570" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_06" extra="true">
+		<pos>0.9802083 0.7516975</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_06_light" extra="true">
+		<pos>0.9802083 0.7516975</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1200" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1330" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17280" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17360" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18950" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19020" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22550" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22680" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1200" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1330" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17280" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17360" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18950" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19020" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22550" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22680" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1200" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1330" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17280" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17360" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18950" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="19020" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22550" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22680" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_07" extra="true">
+		<pos>0.9802083 0.7686729</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_07_light" extra="true">
+		<pos>0.9802083 0.7686729</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1450" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17400" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17480" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18875" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18945" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23450" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1450" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17400" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17480" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18875" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18945" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23450" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1450" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="4900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="4975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7375" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8625" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17400" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17480" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18875" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18945" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22660" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22790" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23320" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23450" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_08" extra="true">
+		<pos>0.9802083 0.7856482</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_08_light" extra="true">
+		<pos>0.9802083 0.7856482</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1570" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17508" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17588" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18800" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18870" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23430" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23560" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1570" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17508" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17588" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18800" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18870" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23430" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23560" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1440" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1570" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7500" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8425" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8500" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17508" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17588" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18800" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18870" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22770" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="22900" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23430" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23560" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_09" extra="true">
+		<pos>0.9802083 0.8026235</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_09_light" extra="true">
+		<pos>0.9802083 0.8026235</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1560" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1690" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17604" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17684" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18725" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18795" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23540" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23670" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1560" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1690" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17604" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17684" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18725" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18795" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23540" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23670" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1560" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1690" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7550" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7625" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8375" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17604" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17684" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18725" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18795" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22880" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23010" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23540" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23670" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_10" extra="true">
+		<pos>0.9802083 0.8195988</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_10_light" extra="true">
+		<pos>0.9802083 0.8195988</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1680" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1810" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17688" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17768" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18650" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18720" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23650" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23780" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1680" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1810" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17688" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17768" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18650" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18720" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23650" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23780" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1680" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1810" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5500" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5575" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6300" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6375" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7675" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7750" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8175" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8250" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17688" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17768" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18650" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18720" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="22990" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23120" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23650" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23780" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_11" extra="true">
+		<pos>0.9802083 0.8365741</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_11_light" extra="true">
+		<pos>0.9802083 0.8365741</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1800" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1930" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17760" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18575" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18645" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23760" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23890" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1800" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1930" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17760" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18575" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18645" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23760" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23890" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1800" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="1930" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5700" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5775" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="6100" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="6175" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7800" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="7875" duration="155" mode="linear"/>
+			<animation property="opacity" to="1" begin="8050" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8125" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17760" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17840" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18575" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18645" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23100" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23230" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23760" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23890" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+	<image name="renfort_textlist_segment_12" extra="true">
+		<pos>0.9802083 0.8535494</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>000000</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>60</zIndex>
+		<opacity>0.32</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+	</image>
+
+	<image name="renfort_textlist_segment_12_light" extra="true">
+		<pos>0.9802083 0.8535494</pos>
+		<size>0.0041667 0.0132716</size>
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0.5 0.5</origin>
+		<zIndex>61</zIndex>
+		<opacity>0</opacity>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<storyboard event="activate" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1920" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="2050" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17820" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17900" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18500" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18570" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23870" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="24000" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activateNext" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1920" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="2050" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17820" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17900" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18500" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18570" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23870" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="24000" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+		<storyboard event="activatePrev" repeatAt="600">
+			<animation property="opacity" to="0" begin="0" duration="1" mode="linear"/>
+			<animation property="opacity" to="1" begin="1920" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="2050" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="5900" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="5975" duration="230" mode="linear"/>
+			<animation property="opacity" to="1" begin="7925" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="8000" duration="155" mode="linear"/>
+			<animation property="opacity" to="0.85" begin="11900" duration="850" mode="linear"/>
+			<animation property="opacity" to="0" begin="12900" duration="1100" mode="linear"/>
+			<animation property="opacity" to="1" begin="17820" duration="45" mode="linear"/>
+			<animation property="opacity" to="0" begin="17900" duration="180" mode="linear"/>
+			<animation property="opacity" to="1" begin="18500" duration="35" mode="linear"/>
+			<animation property="opacity" to="0" begin="18570" duration="160" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23210" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="23340" duration="250" mode="linear"/>
+			<animation property="opacity" to="0.9" begin="23870" duration="65" mode="linear"/>
+			<animation property="opacity" to="0" begin="24000" duration="250" mode="linear"/>
+			<animation property="opacity" to="0" begin="29000" duration="1" mode="linear"/>
+		</storyboard>
+	</image>
+
+
+
+
+
+	<!-- Double bordure intérieure : textlist -->
+	<image name="textlist_interieur_gauche" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.7453125 0.039814815</pos>
+		<size>0.0010417 0.920370370</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
+	</image>
+	
+	<image name="textlist_interieur_droit" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.977083333 0.075000000</pos>
+		<size>0.001041667 0.885185185</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
+	</image>
+	<image name="textlist_interieur_haut" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.746354167 0.039814815</pos>
+		<size>0.211458333 0.000925926</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
+	</image>
+	<image name="textlist_interieur_bas" extra="true">
+		<path>./../../art/divers/white.png</path>
+		<color>${infoColor}</color>
+		<origin>0 0</origin>
+		<zIndex>57</zIndex>
+		<opacity>0.6</opacity>
+		<pos>0.7463542 0.9583333</pos>
+		<size>0.2312500 0.0018519</size>
+		<offsetY ifHelpPrompts="true">-0.02</offsetY>
+		<offsetY ifHelpPrompts="false">0.000370370370</offsetY>
+	</image>
+	
+	
+	
+	
+
 	<rating name="md_rating">
 		<size>0.1 0.03</size>									
-		<pos>0.015 0.3</pos>
+		<pos>0.605 0.115</pos>
+		<origin>0 0.5</origin>
 		<color>FFFF00</color>
 		<color ifSubset="backgroundAmbience:Light">fffc00</color>
 		<horizontalAlignment>right</horizontalAlignment>
-		<rotation>90</rotation>
+		<rotation>0</rotation>
 		<unfilledColor>606060</unfilledColor>
 		<unfilledPath>:/star_filled.svg</unfilledPath>
 		<zIndex>99</zIndex>
@@ -226,7 +1461,7 @@
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
 
 <!-- Encadrement des stats sur les jeux -->
-<image name="cadre_gauche, cadre_droit, cadre_haut, cadre_bas, AngleCadre">
+<image name="cadre_gauche, cadre_droit, cadre_haut, cadre_bas">
 	<path>./../../art/divers/white.png</path>
 	<color>${baseColor}</color>
 	<origin>0 0</origin>
@@ -234,44 +1469,94 @@
 </image>
  
 <image name="cadre_gauche" extra="true">
-    <pos>0.0268 0.09</pos>
-    <size>0.0031 0.315</size>
+ <path>${themePath}/art/divers/collector_stats_left_b.png</path>
+ <pos>0.026800000 0.032592600</pos>
+ <size>0.033333333 0.374074074</size>
+ <linearSmooth>true</linearSmooth>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_stats_left_opening_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0.5 0.5</origin>
+ <pos>0.030966667 0.219629637</pos>
+ <size>0.00937500 0.06290370</size>
+ <rotation>180</rotation>
+ <zIndex>58</zIndex>
 </image>
 
 <image name="cadre_droit" extra="true">
-    <pos>0.163 0.09</pos>
-    <size>0.0031 0.315</size>
+    <pos>0.1630208 0.3185185</pos>
+    <size>0.003125 0.0884815</size>
 </image>
 
 <image name="cadre_haut" extra="true">
-    <pos>0.0268 0.09</pos>
-    <size>0.1394 0.006</size>
+ <pos>0.060133333 0.032592600</pos>
+ <size>0.106066667 0.005555556</size>
 </image>
+	
+	
+
+
+
+
+	
+	
 
 <image name="cadre_bas" extra="true">
-    <pos>0.0268 0.401</pos>
-    <size>0.1394 0.006</size>
+ <pos>0.060133333 0.401111119</pos>
+ <size>0.106066667 0.005555556</size>
 </image>
 
+	<!-- Double bordure intérieure : stats -->
+	
+	
+	
+	
+	
+
+
+
 <!-- Angle du Cadre -->
-<image name="AngleCadre" extra="static">
-    <origin>0.5 0.5</origin>
-    <size>0.0302083 0.0546296</size>
-    <pos>0.0418667 0.3791667</pos>
-    <path>./../../art/divers/AngleCadre.png</path>
-</image> 
+ 
 
 	
 <!-- Quadrillage au niveau des metadata (Nombre de parties, Dernier jeu, ...)  -->
+<image name="stats_fond_black" extra="true">
+ <path>${themePath}/art/divers/collector_stats_background_white.png</path>
+ <origin>0 0</origin>
+ <pos>0.026800000 0.032592600</pos>
+ <size>0.139345800 0.374074074</size>
+ <linearSmooth>true</linearSmooth>
+ <zIndex>5</zIndex>
+</image>
+
 <image name="info_background" extra="true">
-	 <origin>0 0</origin>
-	 <pos>0.03 0.09</pos>
-	 <size>0.135 0.311</size>
-	 <tile>true</tile>
-	 <path>./../../art/divers/bg_square.png</path>
-	 <zIndex>10</zIndex>
+	<visible>false</visible>
 </image>
   
+
+<!-- Séparateurs discrets des statistiques -->
+<image name="stats_separateur_1" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <opacity>0.25</opacity>
+    <origin>0 0</origin>
+    <pos>0.053 ${statsSeparator1Y}</pos>
+    <size>0.099895833 0.0009259</size>
+    <zIndex>57</zIndex>
+</image>
+<image name="stats_separateur_2" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <opacity>0.25</opacity>
+    <origin>0 0</origin>
+    <pos>0.053 ${statsSeparator2Y}</pos>
+    <size>0.099895833 0.0009259</size>
+    <zIndex>57</zIndex>
+</image>
+
 <!-- LABEL des metadata (Nombre de parties, dernier jeu, ...) -->
 <text name="md_lbl_playcount, md_lbl_lastplayed, md_lbl_gametime">
 	<size>0.115 0.03</size>
@@ -279,18 +1564,20 @@
 	<alignment>right</alignment>
 	<fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
 	<fontSize>0.022</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3">0.0165</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0198</fontSize>
 </text>
 
 <text name="md_lbl_playcount">
-	<pos>0.04 0.105</pos>
+	<pos>0.04 ${statsLabel1Y}</pos>
 </text>
 
 <text name="md_lbl_lastplayed">
-	<pos>0.04 0.178</pos>
+	<pos>0.04 ${statsLabel2Y}</pos>
 </text>
 
 <text name="md_lbl_gametime">
-	<pos>0.04 0.255</pos>
+	<pos>0.04 ${statsLabel3Y}</pos>
 </text>
 
 <text name="md_lbl_players">
@@ -303,6 +1590,8 @@
 <text name="md_playcount, md_lastplayed, md_gametime">
    <fontPath>./../../art/fonts/ubuntu-bold.ttf</fontPath>
    <fontSize>0.023</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3">0.0195</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0216</fontSize>
    <color>${dataColor}</color>
    <alignment>right</alignment>
    <size>0.115 0.03</size>
@@ -310,22 +1599,22 @@
 </text>
 
 <text name="md_playcount">
-	<y>0.148</y>
+	<y>${statsValue1Y}</y>
 </text>
 
 <datetime name="md_lastplayed">
-	<y>0.221</y>
+	<y>${statsValue2Y}</y>
 </datetime>
 
 <text name="md_gametime">
-	<y>0.298</y>	
+	<y>${statsValue3Y}</y>	
 </text>
 
 <text name="md_players">
 	<origin>0.5 0.5</origin>
 	<fontPath>./../../art/fonts/players_snap.ttf</fontPath>
 	<size>0.123 0.103</size>
-	<pos>0.093 0.36</pos>
+	<pos>${statsPlayersPos}</pos>
 	<alignment>right</alignment>
 	<fontSize>0.043</fontSize>
 	<color>dddddd</color>
@@ -343,162 +1632,32 @@
 
 
 <!-- Barre and Round en dessous cadre stats -->
-<image name="BarAndRound" extra="static">
-	<origin>0.5 0.5</origin>									
-	<size>0.0510417 0.312963</size>									
-	<path>./../../art/divers/BarAndRound.png</path>
-	<color>${baseColor}</color>
-	<zIndex>7</zIndex>
-	<opacity>0</opacity>
-	<pos>0.0765625 0.289</pos>	
-	<storyboard event="open">
-		<animation property="y" to="0.2481481" duration="1" mode="linear"/>
-		<animation property="x" to="0.0554167" duration="1" mode="linear"/>
-		<animation property="opacity" to="1" begin="500" duration="10" mode="linear"/>
-		<animation property="y" to="0.289" begin="500" duration="200" mode="linear"/>
-		<animation property="x" to="0.0765625" begin="700" duration="300" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetX" to="-0.005" duration="50" autoreverse="true" mode="linear"/>
-		<animation property="opacity" to="1" duration="10" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>
-</image>
+
 
 <!-- Animation barre diagonales -->
 <!-- Diago de base qui s'affiche que à l'ouverture -->
-<image name="diagobase1, diagobase2, diagobase3, diagobase4, diagobase5, diagoyellow1, diagoyellow2, diagoyellow3, diagoyellow4, diagoyellow5">
-	<path>./../../art/divers/diago.png</path>
-	<flipX>true</flipX>
-	<origin>0.5 0.5</origin>					
-	<size>0.015625 0.0259259</size>									
-	<color>${baseColor}</color>
-	<zIndex>13</zIndex>
-	<opacity>0</opacity>
-</image>
 
-<image name="diagobase1" extra="static">
-	<pos>0.1192708 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="800" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase2" extra="static">
-	<pos>0.1348958 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="900" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase3" extra="static">
-	<pos>0.1505208 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1000" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase4" extra="static">
-	<pos>0.1661458 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1100" duration="100" mode="linear"/>
-	</storyboard>
-</image>
 
-<image name="diagobase5" extra="static">
-	<pos>0.1817708 0.4324074</pos>									
-	<storyboard>
-		<animation property="opacity" to="1" begin="1200" duration="100" mode="linear"/>
-	</storyboard>
-</image>
+
+
+
+
+
+
 
 <!-- Diago qui clignote à chaque changement -->
-<image name="diagoyellow1" extra="static">
-	<pos>0.1192708 0.4324074</pos>
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1400" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1900" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="100" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="700" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow2" extra="static">
-	<pos>0.1348958 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1500" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2000" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="200" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="800" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow3" extra="static">
-	<pos>0.1505208 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1600" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2100" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="300" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="900" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow4" extra="static">
-	<pos>0.1661458 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1700" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2200" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="400" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1000" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
 
-<image name="diagoyellow5" extra="static">
-	<pos>0.1817708 0.4324074</pos>									
-	<color>FFFF00</color>
-	<zIndex>14</zIndex>
-	<storyboard event="open">
-		<animation property="opacity" to="1" begin="1800" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="2300" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="opacity" to="1" begin="500" duration="100" mode="linear"/>
-		<animation property="opacity" to="0" begin="1100" duration="100" mode="linear"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="10" mode="linear"/>
-	</storyboard>			
-</image>
+
+
+
+
+
 
 <!-- ~~~~~~~~~~~~~~~~~~~~~ -->
 <!--   LOGOS PUBLISHERS    -->
@@ -511,34 +1670,11 @@
 	<visible>false</visible>
 </text>
 
-<image name="publisher_logo" extra="true">
-	<maxSize>0.0822917 0.0564815</maxSize>									
-	<verticalAlignment>bottom</verticalAlignment>
-	<horizontalAlignment>right</horizontalAlignment>
-	<storyboard event="open">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="1" mode="linear"/>
-	</storyboard>
-</image>
+
 
 	
 <!-- on affiche le publisher en texte si on trouve pas de logo -->
-<text name="publisher_text" extra="true">
-	<storyboard event="open">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="activate">
-		<animation property="offsetY" to="-0.1" begin="150" duration="600" mode="easeOut"/>
-	</storyboard>
-	<storyboard event="deactivate">
-		<animation property="opacity" to="0" duration="1" mode="linear"/>
-	</storyboard>
-</text>	
+	
 
 
 
@@ -579,25 +1715,7 @@
 
 
 <!-- Système nécessitant un bureau plus profond -->
-<image name="bureau" if="${system.theme} == 'amstradcpc' 
-					|| 	 ${system.theme} == 'amiga' 
-					|| 	 ${system.theme} == 'amiga500' 
-					|| 	 ${system.theme} == 'amiga1200' 
-					|| 	 ${system.theme} == 'amiga4000' 
-					|| 	 ${system.theme} == 'amigademos' 
-					|| 	 ${system.theme} == 'atari8bit' 
-					|| 	 ${system.theme} == 'atari800' 
-					|| 	 ${system.theme} == 'atari5200' 
-					|| 	 ${system.theme} == 'bbcmicro' 
-					|| 	 ${system.theme} == 'electron' 
-					|| 	 ${system.theme} == 'msx1' 
-					|| 	 ${system.theme} == 'msx' 
-					|| 	 ${system.theme} == 'camplynx' 
-					|| 	 ${system.theme} == 'dreamcast' 
-					|| 	 ${system.theme} == 'fm7' 
-					|| 	 ${system.theme} == 'thomson' 
-					|| 	 ${system.theme} == 'x1' 
-					|| 	 ${system.theme} == 'pet'" extra="true">
+<image name="bureau" if="${system.theme} == 'amstradcpc'       ||   ${system.theme} == 'amiga'       ||   ${system.theme} == 'amiga500'       ||   ${system.theme} == 'amiga1200'       ||   ${system.theme} == 'amiga4000'       ||   ${system.theme} == 'amigademos'       ||   ${system.theme} == 'atari8bit'       ||   ${system.theme} == 'atari800'       ||   ${system.theme} == 'atari5200'       ||   ${system.theme} == 'bbcmicro'       ||   ${system.theme} == 'electron'       ||   ${system.theme} == 'msx1'       ||   ${system.theme} == 'msx'       ||   ${system.theme} == 'camplynx'       ||   ${system.theme} == 'dreamcast'       ||   ${system.theme} == 'fm7'       ||   ${system.theme} == 'thomson'       ||   ${system.theme} == 'x1'       ||   ${system.theme} == 'pet'" extra="true">
 	<path ifSubset="deskType:wood1">${themePath}/art/desk/wood1-wide.png</path>
 	<path ifSubset="deskType:wood2">${themePath}/art/desk/wood2-wide.png</path>
 	<path ifSubset="deskType:wood3">${themePath}/art/desk/wood3-wide.png</path>
@@ -623,14 +1741,7 @@
 
 
 <!-- Système nécessitant un bureau très profond -->
-<image name="bureau" if="${system.theme} == 'atarist' 
-					|| 	 ${system.theme} == 'c20' 
-					|| 	 ${system.theme} == 'c64' 
-					|| 	 ${system.theme} == 'c128' 
-					|| 	 ${system.theme} == 'cplus4' 
-					|| 	 ${system.theme} == 'msx2' 
-					|| 	 ${system.theme} == 'msx2+' 
-					|| 	 ${system.theme} == 'msxturbor'" extra="true">
+<image name="bureau" if="${system.theme} == 'atarist'       ||   ${system.theme} == 'c20'       ||   ${system.theme} == 'c64'       ||   ${system.theme} == 'c128'       ||   ${system.theme} == 'cplus4'       ||   ${system.theme} == 'msx2'       ||   ${system.theme} == 'msx2+'       ||   ${system.theme} == 'msxturbor'" extra="true">
 	<path ifSubset="deskType:wood1">${themePath}/art/desk/wood1-wide.png</path>
 	<path ifSubset="deskType:wood2">${themePath}/art/desk/wood2-wide.png</path>
 	<path ifSubset="deskType:wood3">${themePath}/art/desk/wood3-wide.png</path>
@@ -679,18 +1790,28 @@
 	<path>${themePath}/art/screen/modern.png</path>	
 	<zIndex>32</zIndex>
 	<origin>0.5 0.5</origin>									
-	<size>0.4166667 0.5064815</size>									
-	<pos>0.4778125 0.6030556</pos>									
+	<size>0.4166667 0.5064815</size>
+	<size ifSubset="aspect-ratio:4-3">0.472222260 0.430509275</size>
+	<size ifSubset="aspect-ratio:16-10">0.462963000 0.5064815</size>
+	<size ifSubset="aspect-ratio:21-9">0.317460343 0.5064815</size>									
+	<pos>0.4778125 0.6030556</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.4778125 0.641041713</pos>									
 	<pos ifHelpPrompts="false">0.4778125 0.6230556</pos>
+	<pos ifSubset="aspect-ratio:4-3" ifHelpPrompts="false">0.4778125 0.661041713</pos>
 </image>
 
 <image name="preview_titleshots_collector" extra="true">
 	<path>{game:image}</path>
 	<zIndex>19</zIndex>
 	<origin>0.5 0.5</origin>									
-	<maxSize>0.3901042 0.3925926</maxSize>									
-	<pos>0.4770313 0.5674074</pos>									
+	<maxSize>0.3901042 0.3925926</maxSize>
+	<maxSize ifSubset="aspect-ratio:4-3">0.442118093 0.333703710</maxSize>
+	<maxSize ifSubset="aspect-ratio:16-10">0.433449111 0.3925926</maxSize>
+	<maxSize ifSubset="aspect-ratio:21-9">0.297222248 0.3925926</maxSize>									
+	<pos>0.4770313 0.5674074</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.4770313 0.610740742</pos>									
 	<pos ifHelpPrompts="false">0.4770313 0.5874074</pos>
+	<pos ifSubset="aspect-ratio:4-3" ifHelpPrompts="false">0.4770313 0.630740743</pos>
 </image>
 
 <video name="preview_video_collector" extra="true">
@@ -700,9 +1821,14 @@
 	<delay>1.4</delay>
 	<effect>none</effect>
 	<!-- <loops>2</loops> -->
-	<maxSize>0.3901042 0.3925926</maxSize>									
-	<pos>0.4770313 0.5674074</pos>									
+	<maxSize>0.3901042 0.3925926</maxSize>
+	<maxSize ifSubset="aspect-ratio:4-3">0.442118093 0.333703710</maxSize>
+	<maxSize ifSubset="aspect-ratio:16-10">0.433449111 0.3925926</maxSize>
+	<maxSize ifSubset="aspect-ratio:21-9">0.297222248 0.3925926</maxSize>									
+	<pos>0.4770313 0.5674074</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.4770313 0.610740742</pos>									
 	<pos ifHelpPrompts="false">0.4770313 0.5874074</pos>
+	<pos ifSubset="aspect-ratio:4-3" ifHelpPrompts="false">0.4770313 0.630740743</pos>
 </video>
 
 <!-- fond noir de l'écran -->
@@ -711,9 +1837,14 @@
 	<zIndex>18</zIndex>
 	<color>000000</color>
 	<origin>0.5 0.5</origin>
-	<size>0.395 0.3925926</size>									
-	<pos>0.4770313 0.5674074</pos>									
+	<size>0.395 0.3925926</size>
+	<size ifSubset="aspect-ratio:4-3">0.447666667 0.333703710</size>
+	<size ifSubset="aspect-ratio:16-10">0.438888889 0.3925926</size>
+	<size ifSubset="aspect-ratio:21-9">0.300952381 0.3925926</size>									
+	<pos>0.4770313 0.5674074</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.4770313 0.610740742</pos>									
 	<pos ifHelpPrompts="false">0.4770313 0.5874074</pos>
+	<pos ifSubset="aspect-ratio:4-3" ifHelpPrompts="false">0.4770313 0.630740743</pos>
 </image>
 
 
@@ -770,12 +1901,12 @@
 <!-- animation des figurines  -->
 <image name="figurines,shadow_figurines" ifSubset="figurineAnimation:yes">
 	<storyboard event="activate" repeatAt="10">
-		<animation property="offsetY"  	to="-0.02" 	begin="6000"  duration="300" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="-3" 	begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="3" 		begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-		<animation property="rotation"  to="-3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-		<animation property="offsetX"  	to="0.01"   begin="12000" duration="400" mode="Bump" autoreverse="true"/>
+		<animation property="offsetY" to="-0.02" begin="6000" duration="300" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="-3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+		<animation property="rotation" to="-3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+		<animation property="offsetX" to="0.01" begin="12000" duration="400" mode="Bump" autoreverse="true"/>
 	</storyboard>
 	<storyboard event="deactivate">
 		<animation property="opacity" to="0" duration="1" mode="linear"/>
@@ -786,6 +1917,11 @@
 <image name="figurines,shadow_figurines" ifSubset="figurineDisplay:systemOnly">
 	<path>firstfile(
 	    "${themePath}/art/figurines/" + {game:system:theme} + "-default.png",
+	    "${themePath}/art/figurines/" + {game:system:theme} + ".png")
+	</path>
+	<path ifSubset="customMedia:yes">firstfile(
+	    "${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({game:system:theme}) + ".png",
+		"${themePath}/art/figurines/" + {game:system:theme} + "-default.png",
 	    "${themePath}/art/figurines/" + {game:system:theme} + ".png")
 	</path>
 </image>
@@ -810,6 +1946,15 @@
 	    "${themePath}/art/figurines/" + {game:system:theme} + "-default.png",
 		"${themePath}/art/figurines/" + {game:system:theme} + ".png")
 	</path>
+	<path ifSubset="customMedia:yes">firstfile(
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/gameName/" + lower(${fig_name}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/family/" + lower(${fig_family}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/manual-override/" + lower(${fig_family}) + ".png",
+		"${themePath}/../zzz-DX_Add-On/_inc/figurines/genre/" + lower(${fig_genre}) + ".png",
+	    "${themePath}/../zzz-DX_Add-On/custom_figurine/" + lower({game:system:theme}) + ".png",
+		"${themePath}/art/figurines/" + {game:system:theme} + "-default.png",
+		"${themePath}/art/figurines/" + {game:system:theme} + ".png")
+	</path>
 </image>
 
 <image name="figurines,shadow_figurines" ifSubset="figurineDisplay:none">
@@ -819,6 +1964,7 @@
 <!-- si on est dans amiga demos on affiche d'office la figurine pour toutes les démos -->
 <image name="figurines,shadow_figurines" if="${system.theme} == 'amigademos'">
 	<path>${themePath}/art/figurines/amigademos.png</path>
+	<path ifSubset="customMedia:yes">firstfile("${themePath}/../zzz-DX_Add-On/custom_figurine/amigademos.png", "${themePath}/art/figurines/amigademos.png")</path>
 </image>
 
 
@@ -836,9 +1982,8 @@
 	<pos>0.5 0.5</pos>
 	<minSize>1 1</minSize>
 	<origin>0.5 0.5</origin>
-	<color>000000</color>
-	<colorEnd>727272</colorEnd>
-	<gradientType>horizontal</gradientType>
+	<color>FFFFFF</color>
+	<colorEnd>FFFFFF</colorEnd>
 	<linearSmooth>true</linearSmooth>
 	<zIndex>3</zIndex>
 	<!-- si on trouve pas de fanart on met le legacy par défaut -->
@@ -846,11 +1991,23 @@
 	<default>${themePath}/system/${system.theme}/background.jpg</default>
 	<default>${themePath}/system/${system.theme}/background-grid.jpg</default>
 		<storyboard ifSubset="backgroundMove:yes" repeat="forever">
-				<animation property="scale" from="1.2" to="1.1" duration="15000" autoreverse="true" mode="easeInOut" />
-				<animation property="offsetX" to="-0.05" duration="15000" autoreverse="true" mode="easeInOut" />
+				<animation property="scale" from="1.2" to="1.1" duration="15000" autoreverse="true" mode="easeInOut"/>
+				<animation property="offsetX" to="-0.05" duration="15000" autoreverse="true" mode="easeInOut"/>
 		</storyboard>
 </image>
 	
+<!-- Overlay fanart plein écran : opacité indépendante -->
+<image name="collector_fanart_overlay" extra="true">
+    <path>${themePath}/art/divers/white.png</path>
+    <color>000000</color>
+    <origin>0.5 0.5</origin>
+    <pos>0.5 0.5</pos>
+    <size>1 1</size>
+    <zIndex>3.5</zIndex>
+    <visible>true</visible>
+    <visible ifSubset="roomDisplay:room">!exists("${themePath}/art/room/" + {system:theme} + ".png")</visible>
+</image>
+
 <image name="background-art" ifSubset="backgroundDisplay:legacy" extra="true">
 	<path>${themePath}/system/${system.theme}/background.png</path>
 	<path>${themePath}/system/${system.theme}/background.jpg</path>
@@ -909,7 +2066,11 @@
 		<visible>true</visible>
 		<linearSmooth>true</linearSmooth>
 		<maxSize>0.21 0.457</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.16800000 0.36560000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.1932 0.42044</maxSize>
 		<maxSize ifHelpPrompts="false">0.21 0.475</maxSize>
+		<maxSize ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.16800000 0.38000000</maxSize>
+		<maxSize ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.1932 0.437</maxSize>
 		<pos>0.12 0.691</pos>
 		<pos ifHelpPrompts="false">0.12 0.72</pos>
 		<origin>0.5 0.5</origin>
@@ -963,7 +2124,11 @@
 		<pos>0.12 0.691</pos>
 		<pos ifHelpPrompts="false">0.12 0.73</pos>		
 		<maxSize>0.22 0.457</maxSize>
-		<maxSize ifHelpPrompts="false">0.22 0.475</maxSize>		
+		<maxSize ifSubset="aspect-ratio:4-3">0.17600000 0.36560000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.2024 0.42044</maxSize>
+		<maxSize ifHelpPrompts="false">0.22 0.475</maxSize>
+		<maxSize ifHelpPrompts="false" ifSubset="aspect-ratio:4-3">0.17600000 0.38000000</maxSize>		
+		<maxSize ifHelpPrompts="false" ifSubset="aspect-ratio:16-10">0.2024 0.437</maxSize>
 		<verticalAlignment>center</verticalAlignment>
 		<scale>0.9</scale>
 		<opacity>0</opacity>
@@ -1030,6 +2195,8 @@
 		 <rotation>0</rotation>
          <fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
          <fontSize>0.021</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3">0.017</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0194</fontSize>
          <zIndex>51</zIndex>
          <backgroundColor>ff000000</backgroundColor>
     </datetime>
@@ -1049,9 +2216,11 @@
 		<visible>true</visible>
 		<origin>0 0</origin>
 		<fontSize>0.021</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3">0.018</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0198</fontSize>
 		<fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
 		<forceUppercase>1</forceUppercase>
-		<size>0.48 0.03</size>
+		<size>0.36 0.03</size>
 		<pos>0.235 0.100</pos>
 		<alignment>left</alignment>
 		<singleLineScroll>true</singleLineScroll>
@@ -1059,9 +2228,7 @@
 
 
 <!-- Affiche le nom du system dans les collections -->
-<text name="WhatSystemGAME" if="{system.sortedBy} == 'Collections' || 
-							   ${system.theme} == 'mess' || 
-							   ${system.theme} == 'ports'" extra="true"> 
+<text name="WhatSystemGAME" if="{system.sortedBy} == 'Collections' ||            ${system.theme} == 'mess' ||            ${system.theme} == 'ports'" extra="true"> 
 	<origin>0.5 0.5</origin>									
 	<size>0.4 0.03</size>									
 	<pos>0.5 0.0335</pos>
@@ -1072,6 +2239,8 @@
 	<color>${dataColor}</color>
 	<fontPath>./../../art/fonts/gobold-blocky-regular.otf</fontPath>
 	<fontSize>0.023</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3">0.0195</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0216</fontSize>
 	<linearSmooth>true</linearSmooth>
 	<zIndex>13</zIndex>
 	<storyboard event="open">
@@ -1095,6 +2264,8 @@
 	<pos>0.18 0.055</pos>
 	<fontPath>./../../art/fonts/flatwheat.ttf</fontPath>
 	<fontSize>0.03</fontSize>
+		<fontSize ifSubset="aspect-ratio:4-3">0.0255</fontSize>
+		<fontSize ifSubset="aspect-ratio:16-10">0.0282</fontSize>
 	<origin>0 0</origin>
 	<glowColor>00000035</glowColor>
 	<glowSize>1</glowSize>
@@ -1107,14 +2278,23 @@
 	<verticalAlignment>top</verticalAlignment>
 </text>
 
+<!-- Separation titre / description -->
+<image name="collector_title_separator" extra="true">
+    <path>./../../art/divers/white.png</path>
+    <color>${infoColor}</color>
+    <origin>0 0</origin>
+    <pos>0.18 0.134</pos>
+    <size>0.525 0.000925926</size>
+    <opacity>0.4</opacity>
+    <zIndex>57</zIndex>
+</image>
+
 <text name="description_Id" extra="true">
+		<fontSize ifSubset="aspect-ratio:4-3, descriptionFontSize:auto">0.018</fontSize>
 	<text>{game:desc}</text>
 	<origin>0 0</origin>
 	<color>928e94D0</color>
-	<fontSize>0.021</fontSize>
 	<fontPath>./../../art/fonts/ubuntu.ttf</fontPath>
-	<pos>0.18 0.146</pos>
-	<size>0.525 0.15</size>
 	<linearSmooth>true</linearSmooth>
 	<alignment>left</alignment>
 	<verticalAlignment>top</verticalAlignment>
@@ -1132,12 +2312,22 @@
 <image name="desc_cadre_gauche" extra="true">
 	<size>0.003125 0.237037</size>									
 	<pos>0.1630208 0.0490741</pos>									
+
+	<visible>false</visible>
 </image>
 
 <image name="desc_cadre_haut" extra="true">
-	<size>0.5552083 0.0037037</size>									
-	<pos>0.1661458 0.0490741</pos>	
+	<size>0.5552083 0.0055556</size>									
+	<pos>0.1661458 0.0483333</pos>
 </image>
+	
+	
+
+
+
+
+	
+	
 
 <image name="desc_cadre_bas" extra="true">
 	<size>0.5552083 0.0037037</size>									
@@ -1145,19 +2335,30 @@
 </image>
 
 <image name="desc_cadre_droit" extra="true">
-	<size>0.003125 0.2694444</size>									
-	<pos>0.7182292 0.0490741</pos>									
+	<size>0.003125 0.1072074</size>									
+	<pos>0.7182292 0.0483333</pos>
 </image>
 
 							
+	
+
+
+
+
+<!-- Double bordure intérieure : desc -->
+	
+	
+	
+	
+	
+	
+
 <image name="desc_fond_black" extra="true">
 	<path>./../../art/divers/white.png</path>
-	<color>000000</color>
 	<origin>0 0</origin>
 	<zIndex>5</zIndex>
-	<opacity>0.7</opacity>
-	<size>0.55625 0.2675926</size>									
-	<pos>0.1640625 0.05</pos>									
+	<size>0.5520834 0.2609259</size>									
+	<pos>0.1661458 0.0538889</pos>
 </image>
 
 	
@@ -1167,202 +2368,143 @@
 	
 	<image name="cartridge_ID, cartridge_back" extra="true">
 		<maxSize>0.27 0.27</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.20250000 0.20250000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.243 0.243</maxSize>
 		<pos>-0.19 0.66</pos>
 		<pos ifHelpPrompts="false">-0.19 0.71</pos>
     </image>
 	
 	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'scummvm'" extra="true">
 		<maxSize>0.165 0.236600</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.12375000 0.17745000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.1485 0.21294</maxSize>
 		<pos>-0.2 0.688</pos>
 		<pos ifHelpPrompts="false">-0.2 0.74</pos>		
     </image>
 
 	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'nes'" extra="true">
 		<maxSize>0.15 0.265</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.11250000 0.19875000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.135 0.2385</maxSize>
 		<pos>-0.195 0.655</pos>
 		<pos ifHelpPrompts="false">-0.195 0.705</pos>		
     </image>
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == '3do'
-							|| 	   ${system.theme} == 'dreamcast'
-							|| 	   ${system.theme} == 'neogeocd'
-						    || 	   ${system.theme} == 'pce-cd' 
-							|| 	   ${system.theme} == 'psx'
-							|| 	   ${system.theme} == 'ps2'
-							|| 	   ${system.theme} == 'ps3'
-							|| 	   ${system.theme} == 'ps4'
-							|| 	   ${system.theme} == 'saturn'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == '3do'        ||     ${system.theme} == 'dreamcast'        ||     ${system.theme} == 'neogeocd'           ||     ${system.theme} == 'pce-cd'         ||     ${system.theme} == 'psx'        ||     ${system.theme} == 'ps2'        ||     ${system.theme} == 'ps3'        ||     ${system.theme} == 'ps4'        ||     ${system.theme} == 'saturn'        " extra="true">
 		<maxSize>0.31 0.31</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.23250000 0.23250000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.279 0.279</maxSize>
 		<pos>-0.21 0.61</pos>
 		<pos ifHelpPrompts="false">-0.21 0.66</pos>		
     </image>
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'pce-cd' 
-							|| 	   ${system.theme} == 'wiiu'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'pce-cd'         ||     ${system.theme} == 'wiiu'        " extra="true">
 		<maxSize>0.31 0.31</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.23250000 0.23250000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.279 0.279</maxSize>
 		<pos>-0.225 0.61</pos>
 		<pos ifHelpPrompts="false">-0.225 0.66</pos>		
     </image>
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'megacd'
-							|| 	   ${system.theme} == 'megacd'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'megacd'        ||     ${system.theme} == 'megacd'        " extra="true">
 		<maxSize>0.31 0.31</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.23250000 0.23250000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.279 0.279</maxSize>
 		<pos>-0.22 0.61</pos>
 		<pos ifHelpPrompts="false">-0.22 0.66</pos>		
     </image>
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'amstradcpc'  
-							|| 	   ${system.theme} == 'c64' 
-						    || 	   ${system.theme} == 'pc88' 
-						    || 	   ${system.theme} == 'pet' 
-						    || 	   ${system.theme} == 'thomson' 
-						    || 	   ${system.theme} == 'x1' 
-						    || 	   ${system.theme} == 'x68000' 
-						    || 	   ${system.theme} == 'zxspectrum' 
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'amstradcpc'          ||     ${system.theme} == 'c64'            ||     ${system.theme} == 'pc88'            ||     ${system.theme} == 'pet'            ||     ${system.theme} == 'thomson'            ||     ${system.theme} == 'x1'            ||     ${system.theme} == 'x68000'            ||     ${system.theme} == 'zxspectrum'         " extra="true">
 		<maxSize>0.165 0.236600</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.12375000 0.17745000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.1485 0.21294</maxSize>
 		<pos>-0.25 0.688</pos>
 		<pos ifHelpPrompts="false">-0.25 0.74</pos>		
     </image>
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'atarilynx'  
-						    || 	   ${system.theme} == 'arduboy' 
-						    || 	   ${system.theme} == 'gamate' 
-						    || 	   ${system.theme} == 'gamepock'
-						    || 	   ${system.theme} == 'gx4000'
-						    || 	   ${system.theme} == 'gp32'
-						    || 	   ${system.theme} == 'gmaster'
-							|| 	   ${system.theme} == 'megaduck'
-							|| 	   ${system.theme} == 'ngp'
-							|| 	   ${system.theme} == 'ngpc'
-							|| 	   ${system.theme} == 'pokemini'
-							|| 	   ${system.theme} == 'psp'
-							|| 	   ${system.theme} == 'sgb'
-							|| 	   ${system.theme} == 'sgb-msu1'
-							|| 	   ${system.theme} == 'solarus'
-						    || 	   ${system.theme} == 'virtualboy' 
-							|| 	   ${system.theme} == 'wasm4'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'atarilynx'             ||     ${system.theme} == 'arduboy'            ||     ${system.theme} == 'gamate'            ||     ${system.theme} == 'gamepock'           ||     ${system.theme} == 'gx4000'           ||     ${system.theme} == 'gp32'           ||     ${system.theme} == 'gmaster'        ||     ${system.theme} == 'megaduck'        ||     ${system.theme} == 'ngp'        ||     ${system.theme} == 'ngpc'        ||     ${system.theme} == 'pokemini'        ||     ${system.theme} == 'psp'        ||     ${system.theme} == 'sgb'        ||     ${system.theme} == 'sgb-msu1'        ||     ${system.theme} == 'solarus'           ||     ${system.theme} == 'virtualboy'         ||     ${system.theme} == 'wasm4'        " extra="true">
 		<maxSize>0.169248 0.178002</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.12693600 0.13350150</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.1523232 0.1602018</maxSize>
 		<pos>-0.17 0.75</pos>
 		<pos ifHelpPrompts="false">-0.17 0.79</pos>		
     </image>
 	
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'gb'
-						    || 	   ${system.theme} == 'gb2players'
-						    || 	   ${system.theme} == 'gbc'
-						    || 	   ${system.theme} == 'gbc2players'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'gb'           ||     ${system.theme} == 'gb2players'           ||     ${system.theme} == 'gbc'           ||     ${system.theme} == 'gbc2players'        " extra="true">
 		<maxSize>0.169248 0.178002</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.12693600 0.13350150</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.1523232 0.1602018</maxSize>
 		<pos>-0.15 0.73</pos>
 		<pos ifHelpPrompts="false">-0.15 0.77</pos>		
     </image>
 	
 	
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'atari800'  
-						    || 	   ${system.theme} == 'atari2600' 
-						    || 	   ${system.theme} == 'atari5200' 
-						    || 	   ${system.theme} == 'atari7800' 
-						    || 	   ${system.theme} == 'arcadia' 
-						    || 	   ${system.theme} == 'astrocade' 
-						    || 	   ${system.theme} == 'amiga' 
-						    || 	   ${system.theme} == 'amiga500' 
-						    || 	   ${system.theme} == 'amiga1200' 
-						    || 	   ${system.theme} == 'amiga4000' 
-						    || 	   ${system.theme} == 'colecovision' 
-						    || 	   ${system.theme} == 'channelf' 
-						    || 	   ${system.theme} == 'creativision' 
-						    || 	   ${system.theme} == 'ecwolf' 
-						    || 	   ${system.theme} == 'fds' 
-						    || 	   ${system.theme} == 'fm7' 
-						    || 	   ${system.theme} == 'intellivision' 
-						    || 	   ${system.theme} == 'odyssey2' 
-						    || 	   ${system.theme} == 'pc' 
-						    || 	   ${system.theme} == 'pcengine' 
-						    || 	   ${system.theme} == 'prboom' 
-						    || 	   ${system.theme} == 'pv1000' 
-						    || 	   ${system.theme} == 'supracan' 
-						    || 	   ${system.theme} == 'supergrafx' 
-						    || 	   ${system.theme} == 'xegs'
-						    || 	   ${system.theme} == 'zx81'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'atari800'             ||     ${system.theme} == 'atari2600'            ||     ${system.theme} == 'atari5200'            ||     ${system.theme} == 'atari7800'            ||     ${system.theme} == 'arcadia'            ||     ${system.theme} == 'astrocade'            ||     ${system.theme} == 'amiga'            ||     ${system.theme} == 'amiga500'            ||     ${system.theme} == 'amiga1200'            ||     ${system.theme} == 'amiga4000'            ||     ${system.theme} == 'colecovision'            ||     ${system.theme} == 'channelf'            ||     ${system.theme} == 'creativision'            ||     ${system.theme} == 'ecwolf'            ||     ${system.theme} == 'fds'            ||     ${system.theme} == 'fm7'            ||     ${system.theme} == 'intellivision'            ||     ${system.theme} == 'odyssey2'            ||     ${system.theme} == 'pc'            ||     ${system.theme} == 'pcengine'            ||     ${system.theme} == 'prboom'            ||     ${system.theme} == 'pv1000'            ||     ${system.theme} == 'supracan'            ||     ${system.theme} == 'supergrafx'            ||     ${system.theme} == 'xegs'           ||     ${system.theme} == 'zx81'        " extra="true">
 		<maxSize>0.25 0.23</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.18750000 0.17250000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.225 0.207</maxSize>
 		<pos>-0.19 0.695</pos>
 		<pos ifHelpPrompts="false">-0.19 0.733</pos>		
     </image>
 	
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'atarijaguar'  
-						    || 	   ${system.theme} == 'vectrex'
-						    || 	   ${system.theme} == 'msx' 
-						    || 	   ${system.theme} == 'msx1' 
-						    || 	   ${system.theme} == 'msx2' 
-						    || 	   ${system.theme} == 'neogeo' 
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'atarijaguar'             ||     ${system.theme} == 'vectrex'           ||     ${system.theme} == 'msx'            ||     ${system.theme} == 'msx1'            ||     ${system.theme} == 'msx2'            ||     ${system.theme} == 'neogeo'         " extra="true">
 		<maxSize>0.21 0.21</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.15750000 0.15750000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.189 0.189</maxSize>
 		<pos>-0.19 0.705</pos>
 		<pos ifHelpPrompts="false">-0.19 0.755</pos>		
     </image>
 	
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'snes' 
-						    || 	   ${system.theme} == 'n64'
-						    || 	   ${system.theme} == 'sg-1000' 
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'snes'            ||     ${system.theme} == 'n64'           ||     ${system.theme} == 'sg-1000'         " extra="true">
 		<maxSize>0.21 0.21</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.15750000 0.15750000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.189 0.189</maxSize>
 		<pos>-0.23 0.705</pos>
 		<pos ifHelpPrompts="false">-0.23 0.755</pos>		
     </image>
 	
 	
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'mastersystem' 
-						    || 	   ${system.theme} == 'megadrive' 
-						    || 	   ${system.theme} == 'sega32x' 
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'mastersystem'            ||     ${system.theme} == 'megadrive'            ||     ${system.theme} == 'sega32x'         " extra="true">
 		<maxSize>0.16 0.18</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.12000000 0.13500000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.144 0.162</maxSize>
 		<pos>-0.22 0.745</pos>
 		<pos ifHelpPrompts="false">-0.22 0.795</pos>		
     </image>
 	
 	
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'gamegear'  
-						    || 	   ${system.theme} == 'gc'
-						    || 	   ${system.theme} == 'supervision'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'gamegear'             ||     ${system.theme} == 'gc'           ||     ${system.theme} == 'supervision'        " extra="true">
 		<maxSize>0.19 0.19</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.14250000 0.14250000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.171 0.171</maxSize>
 		<pos>-0.17 0.735</pos>
 		<pos ifHelpPrompts="false">-0.17 0.773</pos>		
     </image>
 	
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'wonderswancolor' 
-						    || 	   ${system.theme} == 'wonderswan'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'wonderswancolor'            ||     ${system.theme} == 'wonderswan'        " extra="true">
 		<maxSize>0.15 0.15</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.11250000 0.11250000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.135 0.135</maxSize>
 		<pos>-0.19 0.765</pos>
 		<pos ifHelpPrompts="false">-0.19 0.815</pos>		
     </image>
 
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'psvita'  
-						    || 	   ${system.theme} == 'gamecom' 
-						    || 	   ${system.theme} == 'switch' 
-						    || 	   ${system.theme} == 'switch2' 
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'psvita'             ||     ${system.theme} == 'gamecom'            ||     ${system.theme} == 'switch'            ||     ${system.theme} == 'switch2'         " extra="true">
 		<maxSize>0.15 0.135</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.11250000 0.10125000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.135 0.1215</maxSize>
 		<pos>-0.13 0.765</pos>
 		<pos ifHelpPrompts="false">-0.13 0.815</pos>		
 		
     </image>
 
 
-	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'gba'  
-						    || 	   ${system.theme} == 'gba2players' 
-						    || 	   ${system.theme} == 'nds' 
-						    || 	   ${system.theme} == '3ds'
-							" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="${system.theme} == 'gba'             ||     ${system.theme} == 'gba2players'            ||     ${system.theme} == 'nds'            ||     ${system.theme} == '3ds'        " extra="true">
 		<maxSize>0.13 0.12</maxSize>
+		<maxSize ifSubset="aspect-ratio:4-3">0.09750000 0.09000000</maxSize>
+		<maxSize ifSubset="aspect-ratio:16-10">0.117 0.108</maxSize>
 		<pos>-0.205 0.765</pos>
 		<pos ifHelpPrompts="false">-0.205 0.815</pos>		
     </image>
@@ -1377,71 +2519,12 @@
 		<scale>0.75</scale>
 		
 		<!-- si système avec un CD on passe direct à un scale à 0.75 -->
-		<scale if="${system.theme} == 'amigacd32' ||
-				   ${system.theme} == 'amigacdtv' ||
-				   ${system.theme} == 'atarijaguarcd' ||
-				   ${system.theme} == 'cdi' ||
-				   ${system.theme} == 'dreamcast' ||
-				   ${system.theme} == 'fmtowns' ||
-				   ${system.theme} == 'neogeocd' ||
-				   ${system.theme} == 'pce-cd' ||
-				   ${system.theme} == 'pcfx' ||
-				   ${system.theme} == 'psx' ||
-				   ${system.theme} == 'saturn' ||
-				   ${system.theme} == 'segacd' ||
-				   ${system.theme} == 'megacd' ||
-				   ${system.theme} == 'snes-msu1' ||
-				   ${system.theme} == 'windows' ||
-				   ${system.theme} == '3do' ||
-				   ${system.theme} == 'daphne' ||
-				   ${system.theme} == 'gc' ||
-				   ${system.theme} == 'naomi' ||
-				   ${system.theme} == 'naomi2' ||
-				   ${system.theme} == 'ps2' ||
-				   ${system.theme} == 'ps3' ||
-				   ${system.theme} == 'singe' ||
-				   ${system.theme} == 'triforce' ||
-				   ${system.theme} == 'wii' ||
-				   ${system.theme} == 'wiiu' ||
-				   ${system.theme} == 'xbox' ||
-				   ${system.theme} == 'xbox360'">0.75</scale>		
+		<scale if="${system.theme} == 'amigacd32' ||        ${system.theme} == 'amigacdtv' ||        ${system.theme} == 'atarijaguarcd' ||        ${system.theme} == 'cdi' ||        ${system.theme} == 'dreamcast' ||        ${system.theme} == 'fmtowns' ||        ${system.theme} == 'neogeocd' ||        ${system.theme} == 'pce-cd' ||        ${system.theme} == 'pcfx' ||        ${system.theme} == 'psx' ||        ${system.theme} == 'saturn' ||        ${system.theme} == 'segacd' ||        ${system.theme} == 'megacd' ||        ${system.theme} == 'snes-msu1' ||        ${system.theme} == 'windows' ||        ${system.theme} == '3do' ||        ${system.theme} == 'daphne' ||        ${system.theme} == 'gc' ||        ${system.theme} == 'naomi' ||        ${system.theme} == 'naomi2' ||        ${system.theme} == 'ps2' ||        ${system.theme} == 'ps3' ||        ${system.theme} == 'singe' ||        ${system.theme} == 'triforce' ||        ${system.theme} == 'wii' ||        ${system.theme} == 'wiiu' ||        ${system.theme} == 'xbox' ||        ${system.theme} == 'xbox360'">0.75</scale>		
 		   
 		<offsetY>-0.15</offsetY>
 		
 		<!-- pour les grosses cartouches ou système ayant un problème de visuels, on change aussi l'animation -->
-		<offsetY if="${system.theme} == 'dreamcast' ||
-					 ${system.theme} == 'snes' ||
-					 ${system.theme} == 'n64' ||
-					 ${system.theme} == 'gba' ||
-					 ${system.theme} == 'wonderswan' ||
-					 ${system.theme} == 'wonderswancolor' ||
-					 ${system.theme} == 'amigacd32' ||
-					 ${system.theme} == 'amigacdtv' ||
-					 ${system.theme} == 'atarijaguarcd' ||
-					 ${system.theme} == 'cdi' ||
-					 ${system.theme} == 'fmtowns' ||
-					 ${system.theme} == 'neogeocd' ||
-					 ${system.theme} == 'pce-cd' ||
-					 ${system.theme} == 'pcfx' ||
-					 ${system.theme} == 'psx' ||
-					 ${system.theme} == 'saturn' ||
-					 ${system.theme} == 'segacd' ||
-					 ${system.theme} == 'megadrive' ||
-					 ${system.theme} == 'megacd' ||
-					 ${system.theme} == 'snes-msu1' ||
-					 ${system.theme} == 'windows' ||
-					 ${system.theme} == '3do' ||
-					 ${system.theme} == 'daphne' ||
-					 ${system.theme} == 'gc' ||
-					 ${system.theme} == 'naomi' ||
-					 ${system.theme} == 'naomi2' ||
-					 ${system.theme} == 'ps2' ||
-					 ${system.theme} == 'ps3' ||
-					 ${system.theme} == 'singe' ||
-					 ${system.theme} == 'triforce' ||
-					 ${system.theme} == 'wiiu' ||
-					 ${system.theme} == 'xbox' ||
-					 ${system.theme} == 'xbox360'">-0.1</offsetY>
+		<offsetY if="${system.theme} == 'dreamcast' ||       ${system.theme} == 'snes' ||       ${system.theme} == 'n64' ||       ${system.theme} == 'gba' ||       ${system.theme} == 'wonderswan' ||       ${system.theme} == 'wonderswancolor' ||       ${system.theme} == 'amigacd32' ||       ${system.theme} == 'amigacdtv' ||       ${system.theme} == 'atarijaguarcd' ||       ${system.theme} == 'cdi' ||       ${system.theme} == 'fmtowns' ||       ${system.theme} == 'neogeocd' ||       ${system.theme} == 'pce-cd' ||       ${system.theme} == 'pcfx' ||       ${system.theme} == 'psx' ||       ${system.theme} == 'saturn' ||       ${system.theme} == 'segacd' ||       ${system.theme} == 'megadrive' ||       ${system.theme} == 'megacd' ||       ${system.theme} == 'snes-msu1' ||       ${system.theme} == 'windows' ||       ${system.theme} == '3do' ||       ${system.theme} == 'daphne' ||       ${system.theme} == 'gc' ||       ${system.theme} == 'naomi' ||       ${system.theme} == 'naomi2' ||       ${system.theme} == 'ps2' ||       ${system.theme} == 'ps3' ||       ${system.theme} == 'singe' ||       ${system.theme} == 'triforce' ||       ${system.theme} == 'wiiu' ||       ${system.theme} == 'xbox' ||       ${system.theme} == 'xbox360'">-0.1</offsetY>
 					 
 		<opacity>0</opacity>
 		<zIndex>8</zIndex>
@@ -1800,10 +2883,7 @@
 	
 	
 	<!-- on masque les cartridges si on est dans une collection -->
-	<image name="cartridge_ID, cartridge_back" if="{system.sortedBy} == 'Collections' || 
-														${system.theme} == 'lcdgames' || 
-														${system.theme} == 'mess' || 
-														${system.theme} == 'ports'" extra="true">
+	<image name="cartridge_ID, cartridge_back" if="{system.sortedBy} == 'Collections' ||                ${system.theme} == 'lcdgames' ||                ${system.theme} == 'mess' ||                ${system.theme} == 'ports'" extra="true">
 		<visible>false</visible>
 	</image>
 	
@@ -1816,6 +2896,82 @@
 
 
 
+
+<image name="cadre_droit" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.3185185</pos>
+ <size>0.0031250 0.0884815</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.0985185</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.7182292 0.2184444</pos>
+ <size>0.0031250 0.1000741</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.16302080 0.31481480</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+</image>
+<image name="collector_top_step" extra="true">
+ <path>${themePath}/art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.0325926</pos>
+ <size>0.003125 0.0212963</size>
+ <zIndex>57</zIndex>
+</image>
 </customView>
 
 
@@ -1828,23 +2984,7 @@
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 
-<customView name="collector" if=" 
-			   ${system.theme} == 'arduboy' 
-			|| ${system.theme} == 'gb' 
-			|| ${system.theme} == 'gb2players' 
-			|| ${system.theme} == 'gbc' 
-			|| ${system.theme} == 'gbc2players' 
-			|| ${system.theme} == 'fm7' 
-			|| ${system.theme} == 'msx' 
-			|| ${system.theme} == 'msx1' 
-			|| ${system.theme} == 'msx2' 
-			|| ${system.theme} == 'msx2+' 
-			|| ${system.theme} == 'msxturbor' 
-			|| ${system.theme} == 'supervision' 
-			|| ${system.theme} == 'vectrex' 
-			|| ${system.theme} == 'wasm4' 
-			|| ${system.theme} == 'x1'
-			" extra="true">	
+<customView name="collector" if="        ${system.theme} == 'arduboy'     || ${system.theme} == 'gb'     || ${system.theme} == 'gb2players'     || ${system.theme} == 'gbc'     || ${system.theme} == 'gbc2players'     || ${system.theme} == 'fm7'     || ${system.theme} == 'msx'     || ${system.theme} == 'msx1'     || ${system.theme} == 'msx2'     || ${system.theme} == 'msx2+'     || ${system.theme} == 'msxturbor'     || ${system.theme} == 'supervision'     || ${system.theme} == 'vectrex'     || ${system.theme} == 'wasm4'     || ${system.theme} == 'x1'    " extra="true">	
 
 		
 
@@ -1857,66 +2997,83 @@
 <!-- on repositionne le nom du système sur le cadre	 -->
 <text name="WhatSystemGAME" extra="static">
 	<pos>0.23 0.0335</pos>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 </text>
 
 <!-- on resize le nom du jeu et on empeche le resize par animation	 -->
 <text name="name_Id" extra="true">
 	 <size>0.265 0.08</size>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 </text>
 	
 
+<rating name="md_rating">
+	<pos>0.348 0.115</pos>
+	<size>0.1 0.03</size>
+</rating>
+
 <text name="genre_Id" extra="true">
-	<size>0.215 0.03</size>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>	
+	<size>0.103 0.03</size>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>	
 </text>
 	
+<image name="collector_title_separator" extra="true">
+    <size>0.268 0.000925926</size>
+</image>
+
 <text name="description_Id" extra="true">
-	<size>0.268 0.24</size>									
-	<pos>0.18 0.135</pos>	
-	<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>		
+	<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+	<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>		
 </text>
 
 	
 <!-- Encadrement de la zone Description, on bloque l'animation pour ces systèmes -->
 <image name="desc_cadre_gauche, desc_cadre_droit, desc_cadre_haut, desc_cadre_bas, desc_fond_black">
-		<storyboard ifSubset="cartridgeDisplay:Show" event="open"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"></storyboard>      
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"></storyboard>
-		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"></storyboard>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="open"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="activatePrev"/>      
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivateNext"/>
+		<storyboard ifSubset="cartridgeDisplay:Show" event="deactivatePrev"/>
 </image>
  
 <image name="desc_cadre_gauche" extra="true">
 	<size>0.003125 0.237037</size>									
 	<pos>0.1630208 0.0490741</pos>									
+
+	<visible>false</visible>
 </image>
 
 <image name="desc_cadre_haut" extra="true">
-	<size>0.3010417 0.0037037</size>									
-	<pos>0.1661458 0.0490741</pos>									
+	<size>0.3010417 0.0055556</size>									
+	<pos>0.1661458 0.0483333</pos>
 </image>
+	
+	
+
+
+
+
+	
+	
 
 <image name="desc_cadre_droit" extra="true">
-	<size>0.0036458 0.3342593</size>									
-	<pos>0.4635417 0.0490741</pos>									
+	<size>0.003125 0.1422074</size>									
+	<pos>0.4640625 0.0483333</pos>
 </image>
 
 <image name="desc_cadre_bas" extra="true">
@@ -1925,8 +3082,8 @@
 </image>
 
 <image name="desc_fond_black" extra="true">
-	<size>0.3010417 0.3305556</size>									
-	<pos>0.1640625 0.0509259</pos>									
+	<size>0.2979167 0.3257407</size>									
+	<pos>0.1661458 0.0538889</pos>
 </image>
 	
 	
@@ -1936,6 +3093,87 @@
 	
 	
 	
+	
+
+
+
+
+<!-- Double bordure intérieure : desc -->
+	
+	
+	
+	
+	
+	
+
+
+<image name="cadre_droit" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.3833333</pos>
+ <size>0.0031250 0.0236667</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.1633333</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.4640625 0.2534444</pos>
+ <size>0.0031250 0.1298889</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.45781250 0.19054070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.45781250 0.19054070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.16302080 0.37962960</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+</image>
 </customView>
 
 
@@ -1947,71 +3185,7 @@
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
 		
-<customView name="collector" if=" 
-               ${system.theme} == 'arcade' 
-			|| ${system.theme} == 'auto-verticalarcade' 
-			|| ${system.theme} == 'auto-lightgun' 
-			|| ${system.theme} == 'auto-wheel' 
-			|| ${system.theme} == 'alphadenshi' 
-			|| ${system.theme} == 'atari' 
-			|| ${system.theme} == 'atlus' 
-			|| ${system.theme} == 'openbor'	
-			|| ${system.theme} == 'banpresto' 
-			|| ${system.theme} == 'capcom' 
-			|| ${system.theme} == 'cave' 
-			|| ${system.theme} == 'centurye' 
-			|| ${system.theme} == 'comad' 
-			|| ${system.theme} == 'cps1' 
-			|| ${system.theme} == 'cps2' 
-			|| ${system.theme} == 'cps3' 
-			|| ${system.theme} == 'dataeast' 
-			|| ${system.theme} == 'eighting' 
-			|| ${system.theme} == 'fbneo' 
-			|| ${system.theme} == 'gaelco' 
-			|| ${system.theme} == 'gottlieb' 
-			|| ${system.theme} == 'hikaru' 
-			|| ${system.theme} == 'igs' 
-			|| ${system.theme} == 'incredibletech' 
-			|| ${system.theme} == 'irem' 
-			|| ${system.theme} == 'jaleco' 
-			|| ${system.theme} == 'kaneko' 
-			|| ${system.theme} == 'konami' 
-			|| ${system.theme} == 'mame' 
-			|| ${system.theme} == 'midway' 
-			|| ${system.theme} == 'mitchell' 
-			|| ${system.theme} == 'model2' 
-			|| ${system.theme} == 'model3' 
-			|| ${system.theme} == 'namco' 
-			|| ${system.theme} == 'neogeo64' 
-			|| ${system.theme} == 'nichibutsu' 
-			|| ${system.theme} == 'nintendo' 
-			|| ${system.theme} == 'nmk' 
-			|| ${system.theme} == 'psikyo' 
-			|| ${system.theme} == 'sammy' 
-			|| ${system.theme} == 'sega' 
-			|| ${system.theme} == 'segastv' 
-			|| ${system.theme} == 'seibukaihatsu' 
-			|| ${system.theme} == 'semicom'
-			|| ${system.theme} == 'snk' 
-			|| ${system.theme} == 'taito' 
-			|| ${system.theme} == 'taitox' 
-			|| ${system.theme} == 'technos' 
-			|| ${system.theme} == 'tecmo' 
-			|| ${system.theme} == 'toaplan' 
-			|| ${system.theme} == 'universal' 
-			|| ${system.theme} == 'visco' 
-			|| ${system.theme} == 'vsc' 
-			|| ${system.theme} == 'williams' 
-			|| ${system.theme} == 'atomiswave' 
-			|| ${system.theme} == 'fbneo' 
-			|| ${system.theme} == 'hbmame' 
-			|| ${system.theme} == 'mame' 
-			|| ${system.theme} == 'teknoparrot' 
-			|| ${system.theme} == 'daphne' 
-			|| ${system.theme} == 'singe' 
-			|| ${system.theme} == 'naomi' 
-			|| ${system.theme} == 'naomi2'
-			" extra="true">		
+<customView name="collector" if="                 ${system.theme} == 'arcade'     || ${system.theme} == 'auto-verticalarcade'     || ${system.theme} == 'auto-lightgun'     || ${system.theme} == 'auto-wheel'     || ${system.theme} == 'alphadenshi'     || ${system.theme} == 'atari'     || ${system.theme} == 'atlus'     || ${system.theme} == 'openbor'     || ${system.theme} == 'banpresto'     || ${system.theme} == 'capcom'     || ${system.theme} == 'cave'     || ${system.theme} == 'centurye'     || ${system.theme} == 'comad'     || ${system.theme} == 'cps1'     || ${system.theme} == 'cps2'     || ${system.theme} == 'cps3'     || ${system.theme} == 'dataeast'     || ${system.theme} == 'eighting'     || ${system.theme} == 'fbneo'     || ${system.theme} == 'gaelco'     || ${system.theme} == 'gottlieb'     || ${system.theme} == 'hikaru'     || ${system.theme} == 'igs'     || ${system.theme} == 'incredibletech'     || ${system.theme} == 'irem'     || ${system.theme} == 'jaleco'     || ${system.theme} == 'kaneko'     || ${system.theme} == 'konami'     || ${system.theme} == 'mame'     || ${system.theme} == 'midway'     || ${system.theme} == 'mitchell'     || ${system.theme} == 'model2'     || ${system.theme} == 'model3'     || ${system.theme} == 'namco'     || ${system.theme} == 'neogeo64'     || ${system.theme} == 'nichibutsu'     || ${system.theme} == 'nintendo'     || ${system.theme} == 'nmk'     || ${system.theme} == 'psikyo'     || ${system.theme} == 'sammy'     || ${system.theme} == 'sega'     || ${system.theme} == 'segastv'     || ${system.theme} == 'seibukaihatsu'     || ${system.theme} == 'semicom'    || ${system.theme} == 'snk'     || ${system.theme} == 'taito'     || ${system.theme} == 'taitox'     || ${system.theme} == 'technos'     || ${system.theme} == 'tecmo'     || ${system.theme} == 'toaplan'     || ${system.theme} == 'universal'     || ${system.theme} == 'visco'     || ${system.theme} == 'vsc'     || ${system.theme} == 'williams'     || ${system.theme} == 'atomiswave'     || ${system.theme} == 'fbneo'     || ${system.theme} == 'hbmame'     || ${system.theme} == 'mame'     || ${system.theme} == 'teknoparrot'     || ${system.theme} == 'daphne'     || ${system.theme} == 'singe'     || ${system.theme} == 'naomi'     || ${system.theme} == 'naomi2'    " extra="true">		
 
 <!-- On coupe le son des md_video si on est dans un système arcade pour éviter le son en double -->
 <video name="md_video">
@@ -2030,6 +3204,11 @@
 
 
 <!-- Fond fanart uniquement dans le mode Fanart -->
+<image name="collector_fanart_overlay" extra="true">
+    <visible ifSubset="barType:fanart">true</visible>
+    <visible ifSubset="barType:classic|modern|artdeco|retro80s|scandinavian|steampunk">false</visible>
+</image>
+
 <image name="background-art, thumbnail-gamecarousel" extra="true">
 	<visible ifSubset="barType:fanart">true</visible>
 	<visible ifSubset="barType:classic|modern|artdeco|retro80s|scandinavian|steampunk">false</visible>
@@ -2045,7 +3224,11 @@
 	<path ifSubset="barType:scandinavian">${themePath}/art/divers/bar_scandinavian.png</path>
 	<path ifSubset="barType:artdeco">${themePath}/art/divers/bar_artdeco.png</path>
 	<pos>0.5 0.5</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.50916667 0.50000000</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.55466667 0.5</pos>
 	<size>1 1</size>
+	<size ifSubset="aspect-ratio:4-3">0.00000000 1.00000000</size>
+	<size ifSubset="aspect-ratio:16-10">0 1</size>
 	<origin>0.5 0.5</origin>
 	<zIndex>3</zIndex>
 </image>
@@ -2054,8 +3237,12 @@
 
 <image name="bar_concept_cadre1_thumbnail" extra="true">
 	<path>${themePath}/art/divers/bar-cadre1.png</path>
-	<size>0.084375 0.3962963</size>									
-	<pos>0.0651042 0.5833333</pos>									
+	<size>0.084375 0.3962963</size>
+	<size ifSubset="aspect-ratio:4-3">0.11250000 0.39629630</size>									
+	<size ifSubset="aspect-ratio:16-10">0.095625 0.3962963</size>
+	<pos>0.0651042 0.5833333</pos>
+	<pos ifSubset="aspect-ratio:4-3">-0.07069440 0.58333330</pos>									
+	<pos ifSubset="aspect-ratio:16-10">0.06178476 0.5833333</pos>
 	<origin>0.5 0.5</origin>
 	<zIndex>1</zIndex> 
 	<visible>!exists({game:thumbnail})</visible>
@@ -2063,8 +3250,12 @@
 
 <image name="bar_concept_cadre2_fanart" extra="true">
 	<path>${themePath}/art/divers/bar-cadre2.png</path>
-	<size>0.1177083 0.2537037</size>									
-	<pos>0.1963542 0.5444444</pos>									
+	<size>0.1177083 0.2537037</size>
+	<size ifSubset="aspect-ratio:4-3">0.15694440 0.25370370</size>									
+	<size ifSubset="aspect-ratio:16-10">0.13340274 0.2537037</size>
+	<pos>0.1963542 0.5444444</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.10430560 0.54444440</pos>									
+	<pos ifSubset="aspect-ratio:16-10">0.21053476 0.5444444</pos>
 	<origin>0.5 0.5</origin>
 	<zIndex>1</zIndex>
 	<visible>!exists({game:fanart})</visible>	
@@ -2076,7 +3267,11 @@
 <image name="thumbnail-arcade" extra="true">
 	<path>{game:thumbnail}</path>
 	<pos>0.0275 0.410</pos>
+	<pos ifSubset="aspect-ratio:4-3">-0.12083333 0.41000000</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.01916667 0.41</pos>
 	<size>0.085 0.350</size>
+	<size ifSubset="aspect-ratio:4-3">0.11333333 0.35000000</size>
+	<size ifSubset="aspect-ratio:16-10">0.09633333 0.35</size>
 	<origin>0 0</origin>
 	<zIndex>2</zIndex>
 
@@ -2104,7 +3299,11 @@
 <image name="fanart-arcade" extra="true">
 	<path>{game:fanart}</path>
 	<pos>0.13 0.45</pos>
+	<pos ifSubset="aspect-ratio:4-3">0.00883333 0.44300000</pos>
+	<pos ifSubset="aspect-ratio:16-10">0.13253333 0.4472</pos>
 	<size>0.160 0.160</size>
+	<size ifSubset="aspect-ratio:4-3">0.22733333 0.18000000</size>
+	<size ifSubset="aspect-ratio:16-10">0.18693333 0.168</size>
 	<origin>0 0</origin>
 	<zIndex>2</zIndex>
 	
@@ -2117,11 +3316,11 @@
 		<basDroit>-70 -10</basDroit>
 		
 		<!-- Perspective 16:10 -->
-		<dimensions 	if="{screen.ratio} == '16/10'">307.2 192</dimensions>
-		<hautGauche 	if="{screen.ratio} == '16/10'">10 -32</hautGauche>
-		<basGauche 		if="{screen.ratio} == '16/10'">7 53</basGauche>
-		<hautDroit 		if="{screen.ratio} == '16/10'">-45 -26</hautDroit>
-		<basDroit 		if="{screen.ratio} == '16/10'">-42 -10</basDroit>
+		<dimensions if="{screen.ratio} == '16/10'">307.2 192</dimensions>
+		<hautGauche if="{screen.ratio} == '16/10'">10 -32</hautGauche>
+		<basGauche if="{screen.ratio} == '16/10'">7 53</basGauche>
+		<hautDroit if="{screen.ratio} == '16/10'">-45 -26</hautDroit>
+		<basDroit if="{screen.ratio} == '16/10'">-42 -10</basDroit>
 	</shader>
 
 </image>	
@@ -2132,23 +3331,29 @@
 	<visible ifSubset="barType:classic|modern|artdeco|retro80s|scandinavian|steampunk">true</visible>
 	<visible ifSubset="barType:fanart">false</visible>
 	<x>0.17</x>
+	<x ifSubset="aspect-ratio:4-3">0.105</x>
+	<x ifSubset="aspect-ratio:16-10">0.19500000</x>
 	<y>0.70</y>
+	<y ifSubset="aspect-ratio:4-3">0.660</y>
+	<y ifSubset="aspect-ratio:16-10">0.684</y>
 	<maxSize>0.07 0.19</maxSize>
+	<maxSize ifSubset="aspect-ratio:4-3">0.085 0.22</maxSize>
+	<maxSize ifSubset="aspect-ratio:16-10">0.076 0.202</maxSize>
 	
 	<maxSize if="{screen.ratio} == '16/10'">0.08 0.20</maxSize>
-	<x if="{screen.ratio} == '16/10'">0.155</x>
+	<x if="{screen.ratio} == '16/10'">0.20600000</x>
 </image>
 
 
 <!-- animation des figurines  moins violente que sur les bureaux -->
 	<image name="figurines,shadow_figurines" ifSubset="figurineAnimation:yes">
 		<storyboard event="activate" repeatAt="10">
-			<animation property="offsetY"  	to="-0.02" 	begin="6000"  duration="300" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="-3" 	begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="3" 		begin="6000"  duration="150" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-			<animation property="rotation"  to="-3"   	begin="12000" duration="200" mode="Bump" autoreverse="true"/>
-			<animation property="offsetX"  	to="0.005"   begin="12000" duration="400" mode="Bump" autoreverse="true"/>
+			<animation property="offsetY" to="-0.02" begin="6000" duration="300" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="-3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="3" begin="6000" duration="150" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+			<animation property="rotation" to="-3" begin="12000" duration="200" mode="Bump" autoreverse="true"/>
+			<animation property="offsetX" to="0.005" begin="12000" duration="400" mode="Bump" autoreverse="true"/>
 		</storyboard>
 	</image>
 
@@ -2160,27 +3365,151 @@
 <!-- Nouvel Encadrement de la zone Description -->
 	 
 	<image name="desc_cadre_droit" extra="true">
-		<h>0.2324074</h>									
-	</image>
+        <visible>false</visible>
+</image>
+<!-- Arcade : segment indépendant pour éviter la bordure héritée derrière le décrochement -->
+<image name="collector_arcade_right_upper" extra="true">
+        <path>./../../art/divers/white.png</path>
+        <color>${baseColor}</color>
+        <origin>0 0</origin>
+        <pos>0.7182292 0.0483333</pos>
+        <size>0.0031250 0.1072074</size>
+        <zIndex>57</zIndex>
+</image>
 	
 	<image name="desc_cadre_bas" extra="true">
-		<y>0.2777778</y>	
+		<y>0.3148148</y>
+		<zIndex ifSubset="aspect-ratio:21-9, add-on.Arcade:no">30</zIndex>	
 		<!-- <pos ifHelpPrompts="false">0.1661458 0.3148148</pos>									 -->
 	</image>
 	
 	<image name="desc_fond_black" extra="true">
-		<y>0.0527778</y>
-		<h>0.225</h>
-	</image>
+		<y>0.0538889</y>
+		<h>0.2609259</h>
+</image>
 	
-	<text name="description_Id" extra="true">
-		<y>0.14</y>
-		<h>0.115</h>
-	</text>
 	
+	
+
+
+
+
+<!-- Double bordure intérieure : desc -->
+	
+	
+	
+	
+	
+	
+
+
+<image name="cadre_droit" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1630208 0.2611111</pos>
+ <pos ifHelpPrompts="false">0.1630208 0.3185185</pos>
+ <size>0.0031250 0.1458889</size>
+ <size ifHelpPrompts="false">0.0031250 0.0884815</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+ <pos ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.1630208 0.3185185</pos>
+ <size ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0031250 0.0884815</size>
+</image>
+
+<image name="collector_info_divider_top" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.0600000</pos>
+ <size>0.0008000 0.1050000</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+</image>
+
+<image name="collector_info_divider_bottom" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.1638000 0.2050000</pos>
+ <size>0.0008000 0.0524074</size>
+ <size ifHelpPrompts="false">0.0008000 0.0985185</size>
+ <opacity>0.45</opacity>
+ <zIndex>57</zIndex>
+ <size ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0008000 0.0985185</size>
+</image>
+
+<image name="collector_info_right_lower" extra="true">
+ <path>./../../art/divers/white.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.7182292 0.2184444</pos>
+ <size>0.0031250 0.0426667</size>
+ <size ifHelpPrompts="false">0.0031250 0.1000741</size>
+ <opacity>1</opacity>
+ <zIndex>57</zIndex>
+ <size ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0031250 0.1000741</size>
+</image>
+
+
+<image name="collector_right_tech" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_right_tech_info" extra="true">
+ <path>${themePath}/art/divers/collector_join_vertical_info.png</path>
+ <color>${infoColor}</color>
+ <origin>0 0</origin>
+ <pos>0.71197920 0.15554070</pos>
+ <size>0.00937500 0.06290370</size>
+ <zIndex>58</zIndex>
+</image>
+
+<image name="collector_inner_tech" extra="true">
+ <path>${themePath}/art/divers/collector_inner_corner.png</path>
+ <color>${baseColor}</color>
+ <origin>0 0</origin>
+ <pos>0.16302080 0.25740740</pos>
+ <pos ifHelpPrompts="false">0.16302080 0.31481480</pos>
+ <size>0.01145833 0.02037037</size>
+ <zIndex>58</zIndex>
+ <pos ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.16302080 0.31481480</pos>
+</image>
 </customView>
 
 
 <include>./include/publishers.xml</include>
+
+<!-- Publisher : position fixe, au-dessus du fond -->
+<customView name="collector">
+    <image name="publisher_logo" extra="true">
+        <origin>0.5 0.5</origin>
+        <pos>${statsPublisherPos}</pos>
+        <maxSize>${statsPublisherMaxSize}</maxSize>
+        <offsetY>0</offsetY>
+        <zIndex>59</zIndex>
+        <opacity>1</opacity>
+        <storyboard event="open"/>
+        <storyboard event="activate"/>
+        <storyboard event="deactivate"/>
+    </image>
+    <text name="publisher_text" extra="true">
+        <origin>0.5 0.5</origin>
+        <pos>${statsPublisherPos}</pos>
+        <size>${statsPublisherTextSize}</size>
+        <alignment>center</alignment>
+        <offsetY>0</offsetY>
+        <zIndex>59</zIndex>
+        <opacity>1</opacity>
+        <storyboard event="open"/>
+        <storyboard event="activate"/>
+        <storyboard event="deactivate"/>
+    </text>
+</customView>
 
 </theme>

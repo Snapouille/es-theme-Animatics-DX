@@ -2109,12 +2109,15 @@
 		</storyboard>	
 		
 		<storyboard ifSubset="boxbackDisplay:Show" event="deactivateNext">
-			<animation property="opacity" to="1" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" duration="1" mode="linear"/>
 		</storyboard>
 		<storyboard ifSubset="boxbackDisplay:Show" event="deactivatePrev">
-			<animation property="opacity" to="1" duration="1" mode="linear"/>
+			<animation property="opacity" to="0" duration="1" mode="linear"/>
 		</storyboard>
 			
+	<storyboard event="deactivate">
+			<animation property="opacity" to="0" duration="1" mode="linear"/>
+		</storyboard>
 	</image>
 	
 	<!-- On affiche le boxback-->	
