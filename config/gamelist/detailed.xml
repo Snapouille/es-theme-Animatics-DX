@@ -2501,7 +2501,6 @@
   </view>
 <view name="detailed" ifSubset="aspect-ratio:21-9" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots'">
     <image name="publisher_logo" extra="true">
-      <path>firstfile("${themePath}/art/publisher/" + lower(${detailed_footer_publi}) + ".png", "${themePath}/art/publisher/" + lower(${detailed_footer_publi}) + ".jpg")</path>
       <visible>true</visible>
       <origin>0.5 0.5</origin>
       <pos>0.257 0.914</pos>
@@ -2521,7 +2520,6 @@
   </view>
 <view name="detailed" ifSubset="aspect-ratio:16-10" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots'">
     <image name="publisher_logo" extra="true">
-      <path>firstfile("${themePath}/art/publisher/" + lower(${detailed_footer_publi}) + ".png", "${themePath}/art/publisher/" + lower(${detailed_footer_publi}) + ".jpg")</path>
       <visible>true</visible>
       <origin>0.5 0.5</origin>
       <pos>0.257 0.914</pos>
@@ -2541,7 +2539,6 @@
   </view>
 <view name="detailed" ifSubset="aspect-ratio:4-3" if="${system.theme} != 'library' &amp;&amp; ${system.theme} != 'screenshots'">
     <image name="publisher_logo" extra="true">
-      <path>firstfile("${themePath}/art/publisher/" + lower(${detailed_footer_publi}) + ".png", "${themePath}/art/publisher/" + lower(${detailed_footer_publi}) + ".jpg")</path>
       <visible>true</visible>
       <origin>0.5 0.5</origin>
       <pos>0.257 0.914</pos>

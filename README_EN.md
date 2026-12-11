@@ -16,7 +16,7 @@
 
 <p align="center">
  <a href="./ChangeLog_EN.md" title="View Changelog">
-    <img src="https://img.shields.io/badge/VERSION-3.0-FFD700?style=for-the-badge" width="240" alt="Version 3.0">
+    <img src="https://img.shields.io/badge/VERSION-3.0.1-FFD700?style=for-the-badge" width="240" alt="Version 3.0.1">
   </a>
 </p>
 

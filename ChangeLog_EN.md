@@ -14,7 +14,11 @@
 
 ## Latest release
 
-<p align="center"><img src="https://img.shields.io/badge/VERSION-3.00-FFD700?style=for-the-badge" alt="Version 3.00"></p>
+<p align="center"><img src="https://img.shields.io/badge/VERSION-3.0.1-FFD700?style=for-the-badge" alt="Version 3.0.1"></p>
+
+## V 3.0.1 - (11 12 2026)
+- Fixed graphical elements in Nelfeplay collections.
+- Fixed the display of historical publisher logos in 21:9, 16:10 and 4:3 aspect ratios.
 
 ## V 3.00 - (10 12 2026)
 - Major version upgrade to v3.00 due to extensive code refactoring and structural improvements.

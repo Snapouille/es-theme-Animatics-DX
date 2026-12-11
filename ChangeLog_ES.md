@@ -14,7 +14,11 @@
 
 ## Última versión
 
-<p align="center"><img src="https://img.shields.io/badge/VERSION-3.00-FFD700?style=for-the-badge" alt="Version 3.00"></p>
+<p align="center"><img src="https://img.shields.io/badge/VERSION-3.0.1-FFD700?style=for-the-badge" alt="Version 3.0.1"></p>
+
+## V 3.0.1 - (11 12 2026)
+- Corrección de los elementos gráficos en las colecciones Nelfeplay.
+- Corrección de la visualización de los logotipos históricos de las editoras en las relaciones de aspecto 21:9, 16:10 y 4:3.
 
 ## V 3.00 - (10 12 2026)
 - Salto a la versión mayor 3.00 debido a una amplia refactorización del código y a mejoras estructurales.
