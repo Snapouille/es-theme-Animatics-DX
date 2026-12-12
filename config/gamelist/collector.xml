@@ -3370,6 +3370,17 @@
 	<image name="desc_cadre_droit" extra="true">
         <visible>false</visible>
 </image>
+<!-- Nelfeplay : hauteur Arcade avec add-on et aide affichée -->
+<text name="description_Id" extra="true" if="${system.theme} == 'nelfeplay-scoring' || ${system.theme} == 'nelfeplay-adventure' || ${system.theme} == 'nelfeplay-multiplayer' || ${system.theme} == 'nelfeplay-challenges'" ifSubset="add-on.Arcade:yes">
+	<h ifHelpPrompts="true">0.105740741</h>
+	<h ifHelpPrompts="true" ifSubset="descriptionFontSize:mini">0.111296297</h>
+	<h ifHelpPrompts="true" ifSubset="descriptionFontSize:small">0.110370371</h>
+	<h ifHelpPrompts="true" ifSubset="descriptionFontSize:medium">0.101111111</h>
+	<h ifHelpPrompts="true" ifSubset="descriptionFontSize:large">0.109444445</h>
+	<h ifHelpPrompts="true" ifSubset="descriptionFontSize:maxi">0.101111111</h>
+	<h ifHelpPrompts="true" ifSubset="descriptionFontSize:auto">0.116851852</h>
+</text>
+
 <!-- Arcade : segment indépendant pour éviter la bordure héritée derrière le décrochement -->
 <image name="collector_arcade_right_upper" extra="true">
         <path>./../../art/divers/white.png</path>
@@ -3383,6 +3394,7 @@
 	<image name="desc_cadre_bas" extra="true">
 		<y>0.3148148</y>
 		<zIndex ifSubset="aspect-ratio:21-9, add-on.Arcade:no">30</zIndex>	
+		<zIndex ifSubset="add-on.Arcade:no" ifHelpPrompts="true">30</zIndex>
 		<!-- <pos ifHelpPrompts="false">0.1661458 0.3148148</pos>									 -->
 	</image>
 	
@@ -3417,7 +3429,9 @@
  <opacity>1</opacity>
  <zIndex>57</zIndex>
  <pos ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.1630208 0.3185185</pos>
+ <pos ifSubset="aspect-ratio:16-9, add-on.Arcade:no" ifHelpPrompts="true" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.1630208 0.3185185</pos>
  <size ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0031250 0.0884815</size>
+ <size ifSubset="aspect-ratio:16-9, add-on.Arcade:no" ifHelpPrompts="true" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0031250 0.0884815</size>
 </image>
 
 <image name="collector_info_divider_top" extra="true">
@@ -3440,6 +3454,7 @@
  <opacity>0.45</opacity>
  <zIndex>57</zIndex>
  <size ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0008000 0.0985185</size>
+ <size ifSubset="aspect-ratio:16-9, add-on.Arcade:no" ifHelpPrompts="true" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0008000 0.0985185</size>
 </image>
 
 <image name="collector_info_right_lower" extra="true">
@@ -3452,6 +3467,7 @@
  <opacity>1</opacity>
  <zIndex>57</zIndex>
  <size ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0031250 0.1000741</size>
+ <size ifSubset="aspect-ratio:16-9, add-on.Arcade:no" ifHelpPrompts="true" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.0031250 0.1000741</size>
 </image>
 
 
@@ -3482,6 +3498,7 @@
  <size>0.01145833 0.02037037</size>
  <zIndex>58</zIndex>
  <pos ifSubset="aspect-ratio:4-3|16-10|21-9, add-on.Arcade:no" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.16302080 0.31481480</pos>
+ <pos ifSubset="aspect-ratio:16-9, add-on.Arcade:no" ifHelpPrompts="true" if="${system.theme} != 'auto-wheel' &amp;&amp; ${system.theme} != 'auto-lightgun' &amp;&amp; ${system.theme} != 'teknoparrot'">0.16302080 0.31481480</pos>
 </image>
 </customView>
 

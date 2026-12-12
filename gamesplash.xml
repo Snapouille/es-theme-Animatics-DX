@@ -24,7 +24,7 @@ originally based on: "carbon"
 		<zIndex>2</zIndex>
 	</image>
 	<image name="bg_marquee" extra="true">
-		<visible>exists({game:fanart})</visible>
+		<visible>exists({game:marquee})</visible>
 		<origin>0.5 0.5</origin>
 		<pos>0.5 0.1</pos>
 		<maxSize>0.2 0.15</maxSize>
@@ -34,7 +34,7 @@ originally based on: "carbon"
 	<image name="background-default" extra="true">
 		<visible>!exists({game:fanart})</visible>
 		<linearSmooth>true</linearSmooth>
-		<path>./art/divers/splash.png</path>
+		<path>./art/divers/signature.jpg</path>
 		<origin>0.5 0.5</origin>
 		<pos>0.5 0.5</pos>
 		<size>1 1</size>
@@ -53,7 +53,7 @@ originally based on: "carbon"
       <!-- <backgroundColor>000000FF</backgroundColor> -->
     <!-- </splash> -->
 	<text name="label">
-		<visible>!exists({game:fanart})</visible>
+		<visible>!exists({game:marquee})</visible>
 		<color>FFFFFF</color>
 		<alignment>center</alignment>
 		<fontPath>./art/fonts/charge-vector.otf</fontPath>
