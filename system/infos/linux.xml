@@ -1,53 +1,71 @@
-<!--
-Theme: Animatix-DX for Retrobat / Batocera / Emuelec
-author: Snapouille
-license: creative commons CC-BY-NC-SA
-originally based on: "carbon"
--->
-
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Linux / Tux for Animatics-DX 3.0.1 by Snapouille. New entries and artwork, CC BY-NC-SA 4.0. -->
 <theme>
-<formatVersion>7</formatVersion>
-<view name="system">
+  <formatVersion>7</formatVersion>
+  <view name="system">
+    <text name="system_description" extra="true"><text>In 1991, while studying in Helsinki, Linus Torvalds began writing the Linux kernel on his 386 PC. He shared the source code online, and programmers around the world joined in. Today Linux powers Batocera and SteamOS, the operating system on the Steam Deck. The classic platformer SuperTux runs natively on Linux.</text></text>
+    <text name="system_description" extra="true" lang="es"><text>En 1991, mientras estudiaba en Helsinki, Linus Torvalds empezó a programar el núcleo de Linux en su PC 386. Publicó el código en Internet y pronto recibió aportaciones de todo el mundo. Hoy Linux es la base de Batocera y de SteamOS, el sistema de la Steam Deck. Entre sus juegos nativos destaca el clásico de plataformas SuperTux.</text></text>
+    <text name="system_description" extra="true" lang="fr"><text>En 1991, alors étudiant à Helsinki, Linus Torvalds commence à écrire un noyau pour son PC 386. Il publie son code sur Internet et des programmeurs du monde entier le rejoignent. Linux est aujourd’hui au cœur de Batocera et de SteamOS, le système du Steam Deck.</text></text>
+    <text name="system_description" extra="true" lang="de"><text>1991 begann der Student Linus Torvalds in Helsinki, einen Betriebssystemkern für seinen 386er-PC zu schreiben. Er stellte den Quellcode ins Netz und Menschen aus aller Welt halfen mit. Heute bildet Linux die Grundlage für Batocera und SteamOS auf dem Steam Deck.</text></text>
+    <text name="system_description" extra="true" lang="it"><text>Nel 1991, mentre studiava a Helsinki, Linus Torvalds iniziò a scrivere un kernel per il suo PC 386. Pubblicò il codice su Internet e ricevette contributi da tutto il mondo. Oggi Linux è alla base di Batocera e di SteamOS, il sistema operativo di Steam Deck.</text></text>
+    <text name="system_description" extra="true" lang="pt"><text>Em 1991, enquanto estudava em Helsínquia, Linus Torvalds começou a escrever um núcleo para o seu PC 386. Partilhou o código na Internet e recebeu contribuições de todo o mundo. Hoje, o Linux está na base do Batocera e do SteamOS, o sistema operativo do Steam Deck.</text></text>
+    <text name="system_description" extra="true" lang="nl"><text>In 1991 begon Linus Torvalds als student in Helsinki een kernel te schrijven voor zijn 386-pc. Hij deelde de code online en programmeurs uit de hele wereld hielpen mee. Tegenwoordig vormt Linux de basis van Batocera en van SteamOS op het Steam Deck.</text></text>
+    <text name="system_description" extra="true" lang="pl"><text>W 1991 roku Linus Torvalds, student z Helsinek, zaczął pisać jądro systemu dla swojego komputera z procesorem 386. Udostępnił kod w sieci i dołączyli do niego programiści z całego świata. Dziś Linux jest podstawą Batocery i SteamOS, systemu konsoli Steam Deck.</text></text>
+    <text name="system_description" extra="true" lang="ja"><text>1991年、ヘルシンキの学生だったリーナス・トーバルズは、自分の386パソコン用にカーネルを書き始めました。ソースコードをネットで公開すると、世界中から開発者が集まりました。現在、LinuxはBatoceraやSteam DeckのOSであるSteamOSの基盤になっています。</text></text>
+    <text name="system_description" extra="true" lang="ru"><text>В 1991 году студент из Хельсинки Линус Торвальдс начал писать ядро для своего компьютера с процессором 386. Он опубликовал код в сети, и к работе подключились программисты со всего мира. Сегодня Linux лежит в основе Batocera и SteamOS на Steam Deck.</text></text>
 
-<text name="system_description" extra="true">
-<text>Linux is an operating system, like Windows and Mac OS, that allows programs to be run on a computer and other devices. Linux can be freely modified and distributed.</text>
-</text>
+    <text name="figurine_title, figurine_title_mask" extra="true"><text>&#160;&#160;Tux (1996)&#160;&#160;</text></text>
+    <text name="figurine_desc" extra="true"><text>Why is Tux smiling? Linus Torvalds imagined a contented penguin after a feast of herring. In 1996, Larry Ewing gave the Linux mascot its familiar face. Years later, Tux took the wheel in SuperTuxKart.
+Fun fact — Ewing did most of the drawing with a mouse and GIMP 0.54 on a 50 MHz 486 DX2.</text></text>
+    <text name="figurine_desc" extra="true" lang="es"><text>¿Por qué sonríe Tux? Linus Torvalds se imaginaba a un pingüino feliz después de un buen atracón de arenques. En 1996, Larry Ewing le puso cara a la mascota de Linux. Años después, Tux se puso al volante en SuperTuxKart.
+¿Sabías que Ewing hizo casi todo el dibujo con un ratón y GIMP 0.54 en un 486 DX2 a 50 MHz?</text></text>
+    <text name="figurine_desc" extra="true" lang="fr"><text>Pourquoi ce sourire ? Linus Torvalds imaginait un manchot repu après un festin de harengs. En 1996, Larry Ewing a donné son visage à Tux, la mascotte de Linux. Plus tard, Tux a pris le volant dans SuperTuxKart.
+Le saviez-vous ? Ewing a dessiné l’essentiel de Tux à la souris avec GIMP 0.54 sur un 486 DX2 à 50 MHz.</text></text>
+    <text name="figurine_desc" extra="true" lang="de"><text>Warum lächelt Tux? Linus Torvalds stellte sich einen Pinguin vor, der sich an Heringen satt gefressen hatte. Larry Ewing zeichnete 1996 das Linux-Maskottchen. Später saß Tux in SuperTuxKart am Steuer.
+Schon gewusst? Ewing zeichnete Tux größtenteils mit der Maus und GIMP 0.54 auf einem 486 DX2 mit 50 MHz.</text></text>
+    <text name="figurine_desc" extra="true" lang="it"><text>Perché Tux sorride? Linus Torvalds immaginava un pinguino felice dopo una scorpacciata di aringhe. Nel 1996 Larry Ewing diede un volto alla mascotte di Linux. Anni dopo, Tux si mise al volante in SuperTuxKart.
+Una curiosità — Ewing realizzò gran parte del disegno con il mouse e GIMP 0.54 su un 486 DX2 a 50 MHz.</text></text>
+    <text name="figurine_desc" extra="true" lang="pt"><text>Porque sorri o Tux? Linus Torvalds imaginou um pinguim feliz depois de uma bela refeição de arenques. Em 1996, Larry Ewing deu rosto à mascote do Linux. Anos depois, Tux assumiu o volante em SuperTuxKart.
+Sabia que Ewing fez quase todo o desenho com um rato e o GIMP 0.54 num 486 DX2 a 50 MHz?</text></text>
+    <text name="figurine_desc" extra="true" lang="nl"><text>Waarom glimlacht Tux? Linus Torvalds had een tevreden pinguïn in gedachten die zich had volgegeten aan haring. In 1996 gaf Larry Ewing de Linux-mascotte een gezicht. Later kroop Tux achter het stuur in SuperTuxKart.
+Wist je dat Ewing bijna alles met de muis tekende in GIMP 0.54 op een 486 DX2 van 50 MHz?</text></text>
+    <text name="figurine_desc" extra="true" lang="pl"><text>Dlaczego Tux się uśmiecha? Linus Torvalds wyobrażał sobie szczęśliwego pingwina najedzonego śledziami. W 1996 roku Larry Ewing nadał maskotce Linuksa jej charakterystyczny wygląd. Później Tux zasiadł za kierownicą w SuperTuxKart.
+Czy wiesz, że Ewing narysował większość postaci myszką w programie GIMP 0.54 na komputerze z procesorem 486 DX2 50 MHz?</text></text>
+    <text name="figurine_desc" extra="true" lang="ja"><text>タックスはなぜ笑っているのでしょう？ リーナス・トーバルズが思い描いたのは、ニシンをお腹いっぱい食べて満足したペンギンでした。1996年にラリー・ユーイングが描いたこのLinuxのマスコットは、後にSuperTuxKartでハンドルを握ります。
+豆知識　原画の大部分は、50 MHzの486 DX2とGIMP 0.54を使い、マウスで描かれました。</text></text>
+    <text name="figurine_desc" extra="true" lang="ru"><text>Почему Тукс улыбается? Линус Торвальдс представлял себе довольного пингвина, наевшегося селёдки. В 1996 году Ларри Юинг нарисовал талисман Linux. Позже Тукс сел за руль в SuperTuxKart.
+Любопытный факт — большую часть рисунка Юинг выполнил мышью в GIMP 0.54 на компьютере с процессором 486 DX2 с частотой 50 МГц.</text></text>
+  </view>
 
-<text name="system_description" extra="true" lang="fr">
-<text>Linux est un système d'exploitation, comme Windows et Mac OS, qui permet d'exécuter des programmes sur un ordinateur et d'autres appareils. Linux peut être librement modifié et distribué.</text>
-</text>
-
-<text name="system_description" extra="true" lang="de">
-<text>Linux ist wie Windows und Mac OS ein Betriebssystem, mit dem Programme auf einem Computer und anderen Geräten ausgeführt werden können. Linux kann frei verändert und verteilt werden.</text>
-</text>
-
-<text name="system_description" extra="true" lang="es">
-<text>Linux es un sistema operativo, como Windows y Mac OS, que permite ejecutar programas en un ordenador y otros dispositivos. Linux puede modificarse y distribuirse libremente.</text>
-</text>
-
-<text name="system_description" extra="true" lang="it">
-<text>Linux è un sistema operativo, come Windows e Mac OS, che consente di eseguire programmi su un computer e su altri dispositivi. Linux può essere modificato e distribuito liberamente.</text>
-</text>
-
-<text name="system_description" extra="true" lang="ja">
-<text>Linuxは、WindowsやMac OSと同様に、コンピュータなどでプログラムを実行することができるOSです。Linuxは、自由に改変して配布することができます。</text>
-</text>
-
-<text name="system_description" extra="true" lang="nl">
-<text>Linux is een besturingssysteem, zoals Windows en Mac OS, waarmee programma's kunnen worden uitgevoerd op een computer en andere apparaten. Linux kan vrij worden aangepast en gedistribueerd.</text>
-</text>
-
-<text name="system_description" extra="true" lang="pl">
-<text>Linux to system operacyjny, podobnie jak Windows i Mac OS, który umożliwia uruchamianie programów na komputerze i innych urządzeniach. Linux może być dowolnie modyfikowany i rozpowszechniany.</text>
-</text>
-
-<text name="system_description" extra="true" lang="pt">
-<text>Linux é um sistema operativo, como Windows e Mac OS, que permite que os programas sejam executados num computador e outros dispositivos. O Linux pode ser livremente modificado e distribuído.</text>
-</text>
-
-<text name="system_description" extra="true" lang="ru">
-<text>Linux - это операционная система, подобно Windows и Mac OS, которая позволяет запускать программы на компьютере и других устройствах. Linux можно свободно модифицировать и распространять.</text>
-</text>
-
-</view>
+  <!-- The Linux entry may have no release year or manufacturer in ES. Keep the four header layouts from Animatics-DX. -->
+  <view name="system" ifSubset="SystemView:figurines,system-description:Show">
+    <text name="desc_new_year" extra="true"><visible>true</visible><text>1991</text></text>
+    <image name="desc_new_date_icon" extra="true"><visible>true</visible></image>
+    <text name="desc_new_manufacturer" extra="true">
+      <visible>true</visible><text>Linus Torvalds</text>
+		<pos>0.8400000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6897500 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6436698 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4972802 0.0880000</pos>
+    </text>
+    <image name="desc_new_manufacturer_icon" extra="true">
+      <visible>true</visible>
+		<pos>0.8210000 0.0840000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide">0.6683750 0.0855000</pos>
+		<pos ifSubset="user-logo:none,user-username:none">0.6215025 0.0860000</pos>
+		<pos ifSubset="system-consoles:Hide,system-controllers:Hide,user-logo:none,user-username:none">0.4719475 0.0880000</pos>
+    </image>
+    <image name="desc_new_manufacturer_logo" extra="true"><visible>false</visible></image>
+    <image name="desc_new_country_flag" extra="true">
+      <path>${themePath}/art/flags/fi.svg</path>
+      <visible>true</visible>
+    </image>
+  </view>
+  <!-- Linux only. Reuse the theme fade as a neutral alpha mask for the active colour. -->
+  <view name="system" ifSubset="SystemView:figurines,systembackground:smooth wallpaper">
+    <image name="overlay_figurine" extra="true">
+      <path>${themePath}/system/linux/degradado.png</path>
+      <color>${baseColor}</color>
+    </image>
+  </view>
 </theme>
