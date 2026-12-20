@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Linux. Static avatar for the Snap Legacy layout in Animatics-DX 3.0.1. -->
+<theme>
+  <formatVersion>7</formatVersion>
+  <view name="system">
+    <image name="avatar" extra="static">
+      <path>${themePath}/art/figurines/linux.png</path>
+      <origin>0.5 1</origin>
+      <pos>0.495 0.865</pos>
+      <maxSize>0.265 0.47</maxSize>
+      <linearSmooth>true</linearSmooth>
+      <zIndex>180</zIndex>
+    </image>
+  </view>
+</theme>
