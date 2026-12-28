@@ -1,0 +1,29 @@
+<!-- point-and-click -->
+
+
+<theme>
+	<formatVersion>7</formatVersion>
+
+	<view name="system">
+		<image name="avatar" extra="static">
+			<origin>0 0</origin>
+			<pos>0.4 -0.09</pos>
+			<size>0.29375 0.9092593</size>
+			<scale>0.92</scale>
+			<opacity>0</opacity>
+
+			<storyboard>
+				<!-- fondu sur place -->
+				<animation property="opacity" from="0" to="1" begin="700" duration="1800" mode="EaseInOut"/>
+				<animation property="scale" from="0.92" to="1" begin="700" duration="2200" mode="EaseOut"/>
+
+				<!-- leger flottement -->
+				<animation property="y" from="-0.09" to="-0.096" begin="3000" duration="3000" autoreverse="true" repeat="forever" mode="EaseInOut"/>
+
+				<!-- lueur de bougie -->
+				<animation property="color" from="FFFFFFFF" to="FFE9CCFF" begin="3000" duration="1700" autoreverse="true" repeat="forever" mode="EaseInOut"/>
+			</storyboard>
+		</image>
+	</view>
+
+</theme>
